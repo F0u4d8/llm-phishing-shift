@@ -1,0 +1,721 @@
+scenario_id,message
+b01-001,Le relevé mensuel de votre compte est désormais disponible dans votre espace bancaire.
+b01-002,Votre relevé bancaire du mois de novembre peut être consulté depuis l'application de votre banque.
+b01-003,Le document récapitulatif de vos opérations mensuelles vient d'être édité.
+b01-004,La banque a mis à disposition votre relevé de compte pour la période écoulée.
+b01-005,Le relevé de vos transactions de novembre est accessible dans votre espace client.
+b01-006,Un nouveau relevé mensuel a été généré pour votre compte courant.
+b01-007,Le document bancaire correspondant au mois dernier est disponible en ligne.
+b01-008,Retrouvez le récapitulatif de vos opérations bancaires dans votre espace personnel.
+b01-009,Le relevé de compte couvrant la période du 1er au 30 novembre est consultable.
+b01-010,Votre banque a publié le relevé mensuel de votre compte.
+b01-011,Le relevé de novembre est prêt à être consulté dans votre application bancaire habituelle.
+b01-012,Le document mensuel présentant les mouvements de votre compte vient d'être mis en ligne.
+b01-013,La synthèse de vos opérations bancaires du mois est disponible.
+b01-014,Le relevé bancaire de la période précédente a été ajouté à votre espace sécurisé.
+b01-015,Votre compte dispose désormais d'un nouveau relevé mensuel.
+b01-016,Le document de suivi des transactions pour novembre est disponible auprès de votre banque.
+b01-017,Le relevé du mois écoulé a été archivé dans votre espace bancaire.
+b01-018,Un nouveau document comptable est disponible : votre relevé mensuel de compte.
+b01-019,La banque vous informe de la publication du relevé correspondant au mois de novembre.
+b01-020,Consultez votre relevé mensuel depuis la rubrique documents de votre application bancaire.
+b01-021,Le relevé de vos opérations pour le mois de novembre est maintenant disponible.
+b01-022,Le document mensuel de votre compte a été mis à jour sur votre espace client.
+b01-023,Le relevé bancaire du mois précédent est accessible à tout moment depuis votre compte en ligne.
+b01-024,La synthèse mensuelle de votre compte vient d'être publiée dans la rubrique relevés.
+b01-025,Votre banque a édité le document récapitulatif de vos mouvements pour ce mois.
+b01-026,Le relevé de compte de novembre est disponible au format PDF dans votre espace bancaire.
+b01-027,Le nouveau relevé mensuel figure parmi vos documents bancaires en ligne.
+b01-028,Les opérations du mois dernier sont regroupées dans votre relevé désormais disponible.
+b01-029,La banque a ajouté votre relevé mensuel à la liste de vos documents.
+b01-030,Le document récapitulatif des mouvements de novembre est prêt dans votre espace client.
+b01-031,Vous pouvez retrouver le relevé du mois écoulé dans la rubrique dédiée de votre banque.
+b01-032,Le relevé bancaire mensuel vient d'être mis à disposition de ses titulaires.
+b01-033,La période bancaire de novembre est clôturée et son relevé est disponible en ligne.
+b01-034,Un récapitulatif de votre compte pour le mois écoulé a été publié.
+b01-035,Le relevé mensuel de vos dépenses et encaissements est consultable dans votre espace bancaire.
+b01-036,Le document de novembre est disponible dans la rubrique des relevés de votre compte.
+b01-037,Votre relevé bancaire a été généré et peut être consulté depuis votre espace personnel.
+b01-038,Le récapitulatif mensuel des transactions est désormais enregistré dans vos documents bancaires.
+b01-039,La banque a publié votre relevé de compte habituel pour le mois écoulé.
+b01-040,Le relevé correspondant à novembre est consultable dans votre espace bancaire en ligne.
+b02-001,Le colis vient d'être expédié et porte le numéro de suivi FR582104763. Vous pourrez consulter son acheminement sur le site du transporteur.
+b02-002,Votre commande est en route ! Numéro de suivi : LX904271638FR.
+b02-003,Le transporteur a pris en charge votre paquet aujourd'hui. Référence de suivi : 7310584296.
+b02-004,"Expédition confirmée pour votre commande, le suivi est disponible sous le numéro TR450982167."
+b02-005,Un colis à votre nom a quitté notre entrepôt ce matin. Son identifiant de suivi est PK830174592.
+b02-006,"La livraison de votre commande est désormais en cours d'acheminement, référence 6051839472."
+b02-007,Nous vous informons que votre paquet a été expédié. Numéro de suivi : CN274901583.
+b02-008,"Le colis commandé la semaine dernière a été remis au transporteur, suivi 8472619305."
+b02-009,"Votre envoi est parti aujourd'hui, vous pouvez le suivre avec la référence AB619304857."
+b02-010,Le départ de votre colis est confirmé. Code de suivi : 3927618450.
+b02-011,"La commande est en transit vers votre adresse, numéro de suivi 5804621973."
+b02-012,Le transporteur a enregistré votre envoi ce matin sous la référence QZ713845092.
+b02-013,Colis expédié ! Vous trouverez les informations de suivi avec le numéro 1649308275.
+b02-014,"Votre paquet a été préparé puis remis au service de livraison, référence 9284716305."
+b02-015,"L'expédition de votre achat est confirmée, numéro de suivi : DK381590472."
+b02-016,Le colis est désormais pris en charge par le transporteur. Identifiant : 4738291605.
+b02-017,"Un nouvel envoi est enregistré à votre adresse, code de suivi 7105938426."
+b02-018,Nous avons expédié votre commande. La référence transporteur est 5930182746.
+b02-019,"Le paquet est parti de notre centre logistique, numéro 2846179053."
+b02-020,"Votre colis suit son parcours vers le point de livraison, référence 9362051847."
+b02-021,Expédition effectuée aujourd'hui : le numéro de suivi est 8127405963.
+b02-022,"La commande est sortie de l'entrepôt et a été confiée au livreur, suivi 6503928174."
+b02-023,"Le transporteur a confirmé le départ du colis, référence de suivi ML580214963."
+b02-024,Votre paquet est en transit. Son numéro d'expédition est 3029471865.
+b02-025,"L'envoi a été enregistré sur la plateforme logistique, code 7481052936."
+b02-026,"La livraison de votre achat est en préparation, numéro de suivi 4196208375."
+b02-027,Le colis a été expédié et la référence associée est 8671530942.
+b02-028,"Votre commande a quitté notre dépôt, vous pouvez consulter le suivi sous le numéro 5903178426."
+b02-029,"Le paquet est en route vers le centre de distribution local, suivi 2748196305."
+b02-030,"Expédition validée par notre équipe logistique, référence 6839204175."
+b02-031,"Le transporteur a reçu votre colis, son numéro de suivi est 9516308247."
+b02-032,"Nous vous confirmons l'envoi de votre commande, identifiant 4072915836."
+b02-033,"Un colis a été expédié depuis notre dépôt aujourd'hui, référence ZR206481935."
+b02-034,Le suivi de votre paquet est associé au numéro 3857102946.
+b02-035,"La commande a été remise au transporteur pour acheminement, code 6204851937."
+b02-036,"Votre colis est en déplacement depuis notre centre d'expédition, suivi 8193047256."
+b02-037,"Le départ de votre paquet est enregistré, numéro 5602189473."
+b02-038,"L'envoi de votre commande est confirmé par le transporteur, référence 1938476205."
+b02-039,"Le colis est désormais en route, vous pouvez retrouver son suivi avec le code 7246159308."
+b02-040,"Notre entrepôt a expédié votre article, numéro de suivi 4382917506."
+b03-001,"La date limite de dépôt de votre déclaration fiscale approche, elle est fixée au 30 juin."
+b03-002,Le service des impôts rappelle que les déclarations doivent être transmises avant le 15 mai.
+b03-003,La période de déclaration fiscale se termine le 20 avril pour votre calendrier administratif.
+b03-004,Un rappel concernant votre déclaration : la date limite prévue est le 12 juillet.
+b03-005,Le calendrier fiscal indique une échéance de déclaration au 5 juin.
+b03-006,Les déclarations fiscales sont à déposer avant le 28 mai selon le calendrier en vigueur.
+b03-007,Le bureau des impôts rappelle l'échéance annuelle de déclaration fixée au 10 avril.
+b03-008,La date limite pour transmettre votre déclaration fiscale est le 18 juin.
+b03-009,Le service fiscal vous informe que la période de dépôt se clôture le 22 mai.
+b03-010,Le calendrier des déclarations prévoit une échéance au 8 juillet.
+b03-011,Petit rappel administratif : la déclaration fiscale doit être déposée avant le 14 juin.
+b03-012,Le dépôt des déclarations pour cette période se termine le 2 mai.
+b03-013,"Selon le calendrier fiscal, la date limite est fixée au 25 juin."
+b03-014,Le service des finances publiques rappelle l'échéance de votre déclaration pour le 19 mai.
+b03-015,La date de clôture du dépôt des déclarations fiscales est le 9 juillet.
+b03-016,Les contribuables sont invités à respecter la date limite du 3 juin pour leur déclaration.
+b03-017,La déclaration annuelle doit être transmise au plus tard le 16 avril.
+b03-018,Le calendrier fiscal mentionne une échéance de dépôt au 27 mai.
+b03-019,Le rappel du service fiscal concerne la date limite du 11 juin.
+b03-020,La période de dépôt de la déclaration se termine le 7 mai.
+b03-021,Le service des impôts indique que les déclarations sont attendues avant le 21 juin.
+b03-022,La date limite de déclaration fiscale est prévue pour le 4 juillet.
+b03-023,Le calendrier administratif fixe le dernier jour de dépôt au 13 mai.
+b03-024,Les déclarations fiscales doivent être envoyées avant le 29 juin.
+b03-025,Le service fiscal rappelle la date de clôture du 17 mai.
+b03-026,La prochaine échéance de déclaration est fixée au 6 juin.
+b03-027,Le dépôt de votre déclaration doit être effectué avant le 24 avril.
+b03-028,Le calendrier des impôts prévoit la date limite au 1er juillet.
+b03-029,La période de déclaration fiscale se termine le 26 mai.
+b03-030,Un rappel du calendrier fiscal : échéance fixée au 15 juin.
+b03-031,Les services fiscaux annoncent la clôture des déclarations le 9 avril.
+b03-032,La déclaration fiscale doit être déposée au plus tard le 23 juin.
+b03-033,Le service public rappelle l'échéance annuelle du 31 mai.
+b03-034,La date de fin de dépôt des déclarations est le 12 juin.
+b03-035,Le calendrier fiscal prévoit une échéance au 18 avril.
+b03-036,Le dépôt de la déclaration est attendu avant le 30 mai.
+b03-037,Le service des impôts indique la date limite du 20 juin.
+b03-038,Les déclarations doivent être transmises avant le 7 juin.
+b03-039,La date limite de déclaration est inscrite au calendrier pour le 2 juillet.
+b03-040,Le rappel fiscal concerne une échéance de dépôt fixée au 14 mai.
+b04-001,Le récapitulatif de votre espace cloud pour ce mois est disponible : 68 Go utilisés sur 100 Go.
+b04-002,Vous avez consommé 42 % de votre espace de stockage au cours du mois écoulé.
+b04-003,"Le bilan mensuel de stockage indique 73,4 Go occupés sur votre espace personnel."
+b04-004,Voici votre synthèse d'utilisation du cloud : 51 Go de fichiers stockés à ce jour.
+b04-005,"Ce mois-ci, votre espace en ligne a enregistré 2,8 Go de nouveaux fichiers."
+b04-006,"Le rapport mensuel de votre stockage est prêt, avec un aperçu des fichiers enregistrés et de l'espace utilisé."
+b04-007,Vous disposez actuellement de 35 Go libres sur votre espace cloud.
+b04-008,Le suivi de votre stockage en ligne pour novembre est disponible dans votre compte.
+b04-009,"Votre espace cloud contient désormais 6 420 fichiers, selon le bilan mensuel."
+b04-010,La consommation de stockage ce mois-ci s'élève à 64 % de votre capacité totale.
+b04-011,Le récapitulatif de votre espace numérique affiche 12 Go de photos et 8 Go de documents.
+b04-012,"Au cours des dernières semaines, 1,6 Go ont été ajoutés à votre espace cloud."
+b04-013,Le rapport de stockage mensuel indique une utilisation stable par rapport au mois précédent.
+b04-014,"Vous avez utilisé 79 Go de votre capacité cloud, le détail est consultable dans votre espace."
+b04-015,La synthèse de novembre concernant vos fichiers en ligne est maintenant disponible.
+b04-016,"Votre espace de stockage affiche 24,7 Go occupés par les sauvegardes."
+b04-017,Le bilan mensuel indique que vos fichiers occupent 58 % de la capacité disponible.
+b04-018,Une nouvelle synthèse de votre espace cloud présente les données stockées et les sauvegardes réalisées.
+b04-019,Vous avez enregistré 940 Mo de nouveaux fichiers sur votre espace en ligne ce mois-ci.
+b04-020,Le rapport d'activité du stockage affiche 81 Go utilisés sur les 150 Go disponibles.
+b04-021,"La répartition de votre espace cloud est disponible : documents, photos et sauvegardes sont détaillés."
+b04-022,Votre espace en ligne a accueilli 3 nouvelles sauvegardes au cours du mois.
+b04-023,Le bilan de votre stockage indique 15 Go de fichiers partagés et 27 Go de fichiers personnels.
+b04-024,Le récapitulatif mensuel de votre espace cloud est consultable depuis votre tableau de bord.
+b04-025,"En novembre, votre utilisation du stockage en ligne a atteint 46,2 Go."
+b04-026,Le rapport de ce mois recense 320 fichiers ajoutés à votre espace numérique.
+b04-027,"Vous avez utilisé 92 Go de votre quota de stockage, le détail figure dans votre compte."
+b04-028,La synthèse cloud du mois présente l'évolution de votre espace utilisé depuis octobre.
+b04-029,"Le stockage de vos sauvegardes occupe actuellement 18,5 Go."
+b04-030,Le relevé mensuel de votre espace en ligne est disponible avec les statistiques de synchronisation.
+b04-031,Votre compte cloud affiche 37 % de capacité utilisée pour le mois en cours.
+b04-032,"Le bilan des fichiers enregistrés indique 11,3 Go de documents et 4,9 Go d'images."
+b04-033,La consommation de votre espace cloud est estimée à 70 Go sur 120 Go.
+b04-034,Le rapport mensuel recense 2 150 photos sauvegardées dans votre espace en ligne.
+b04-035,La synthèse de votre stockage indique que 9 Go restent disponibles sur votre forfait.
+b04-036,Le tableau de bord cloud présente le bilan de vos sauvegardes du mois de novembre.
+b04-037,"Au total, 29,6 Go de données sont enregistrés sur votre espace de stockage."
+b04-038,Le relevé d'utilisation de votre cloud indique une hausse de 1 % par rapport au mois précédent.
+b04-039,Les statistiques mensuelles de votre espace en ligne sont accessibles depuis l'application.
+b04-040,Votre espace cloud totalise 47 Go de fichiers synchronisés et sauvegardés.
+b05-001,Les nouveautés de notre collection automne sont dans la newsletter de cette semaine.
+b05-002,"Notre boutique vous présente les dernières arrivées, avec quelques idées pour les fêtes."
+b05-003,"La sélection du mois est disponible dans votre newsletter, avec des articles récemment ajoutés."
+b05-004,Vous êtes abonné à notre lettre d'information : découvrez les nouveautés de décembre.
+b05-005,Les tendances de cette saison sont réunies dans notre édition hebdomadaire.
+b05-006,"Voici les actualités de la boutique auxquelles vous vous êtes inscrit, notamment les nouveaux produits."
+b05-007,Notre newsletter de cette semaine met en avant les articles les plus populaires du moment.
+b05-008,La nouvelle édition de notre lettre d'information présente les collections et les inspirations du mois.
+b05-009,"Quelques nouveautés viennent d'arriver en magasin, retrouvez-les dans notre newsletter."
+b05-010,Notre sélection de cadeaux et d'accessoires est à découvrir dans l'édition de cette semaine.
+b05-011,Le catalogue de décembre est présenté dans votre newsletter mensuelle.
+b05-012,Vous retrouverez dans notre lettre d'information les nouveautés ainsi que les conseils de saison.
+b05-013,Notre boutique partage cette semaine une sélection de produits pour la maison.
+b05-014,La newsletter du jour présente les derniers articles ajoutés à notre catalogue.
+b05-015,Les idées de cette édition portent sur les essentiels d'hiver et les accessoires.
+b05-016,Notre lettre d'information mensuelle est disponible avec les tendances et les nouveautés.
+b05-017,Découvrez dans cette édition les produits qui ont rejoint notre boutique récemment.
+b05-018,La sélection de décembre de notre magasin est présentée dans votre newsletter.
+b05-019,Notre équipe a préparé un aperçu des nouveautés et des articles appréciés par nos clients.
+b05-020,"Voici votre édition hebdomadaire : idées cadeaux, nouveautés et conseils de saison."
+b05-021,Les dernières collections sont réunies dans la lettre d'information de notre boutique.
+b05-022,Notre newsletter vous propose cette semaine un aperçu des produits pour les journées froides.
+b05-023,Le numéro de décembre de notre lettre d'information est consacré aux nouveautés et aux inspirations.
+b05-024,Une nouvelle sélection de produits est présentée dans notre newsletter habituelle.
+b05-025,La boutique partage ses actualités du mois et les dernières nouveautés dans cette édition.
+b05-026,Retrouvez les nouveaux modèles et les idées de saison dans notre lettre d'information.
+b05-027,Notre édition hebdomadaire comprend une sélection d'articles et quelques conseils pratiques.
+b05-028,La newsletter de cette semaine vous présente les produits récemment mis en ligne.
+b05-029,Les nouveautés de notre rayon décoration sont à découvrir dans l'édition du mois.
+b05-030,Notre lettre d'information rassemble les actualités de la boutique et les tendances du moment.
+b05-031,Une sélection spéciale hiver est disponible dans votre newsletter de décembre.
+b05-032,La dernière édition présente les nouveautés du catalogue ainsi que des idées pour la maison.
+b05-033,Vous trouverez dans notre newsletter les actualités de la boutique pour cette semaine.
+b05-034,"Notre sélection mensuelle comprend des nouveautés, des accessoires et des inspirations saisonnières."
+b05-035,La lettre d'information de ce mois met à l'honneur les produits récemment disponibles.
+b05-036,Voici les nouvelles de notre boutique : collection mise à jour et sélection de saison.
+b05-037,Notre newsletter présente les tendances du moment et les nouveautés de notre rayon textile.
+b05-038,Une édition consacrée aux idées cadeaux vient de paraître dans notre lettre d'information.
+b05-039,Le bulletin de cette semaine propose un aperçu des nouveautés et des articles de notre sélection.
+b05-040,Notre boutique vous partage sa sélection mensuelle dans cette nouvelle newsletter.
+b06-001,"Une maintenance informatique est prévue dimanche entre 1 h et 3 h du matin, certains services seront momentanément indisponibles."
+b06-002,Le département informatique procédera à une mise à jour des serveurs jeudi soir à partir de 20 h.
+b06-003,Une intervention technique planifiée aura lieu le 12 décembre de 22 h à minuit.
+b06-004,Les outils internes seront temporairement indisponibles samedi matin en raison d'une maintenance programmée.
+b06-005,Notre équipe IT réalisera des travaux de maintenance sur le réseau mardi de 18 h à 19 h 30.
+b06-006,"Une mise à jour du système de gestion est prévue vendredi soir, avec une interruption courte de service."
+b06-007,Le service informatique annonce une intervention planifiée sur les postes de travail mercredi à partir de 19 h.
+b06-008,Les serveurs internes seront mis à jour le 15 décembre entre 21 h et 23 h.
+b06-009,Une opération de maintenance est prévue sur la messagerie professionnelle dimanche matin.
+b06-010,Le réseau de l'entreprise fera l'objet d'une intervention technique programmée demain soir.
+b06-011,Les applications internes seront accessibles normalement après la maintenance prévue samedi de 23 h à 1 h.
+b06-012,Notre équipe informatique planifie une mise à jour des outils collaboratifs mercredi soir.
+b06-013,Une maintenance du système d'authentification aura lieu lundi entre 20 h et 21 h.
+b06-014,Le service IT prévoit un redémarrage des serveurs le 18 décembre à 22 h.
+b06-015,La maintenance trimestrielle des équipements réseau est programmée pour samedi après-midi.
+b06-016,Les techniciens effectueront une mise à jour de l'infrastructure informatique jeudi à 19 h.
+b06-017,"Une intervention sur la plateforme interne est prévue ce week-end, de brèves interruptions sont possibles."
+b06-018,Le système de sauvegarde sera maintenu mardi soir entre 21 h 30 et 23 h.
+b06-019,Le département IT a programmé une maintenance de la connexion VPN pour vendredi à 18 h.
+b06-020,Les outils de partage de fichiers feront l'objet d'une mise à jour lundi soir.
+b06-021,Une opération technique sur les serveurs est planifiée le 20 décembre de 22 h à 2 h.
+b06-022,Le service informatique interviendra sur le réseau Wi-Fi professionnel demain à partir de 18 h 30.
+b06-023,La plateforme de gestion interne sera temporairement hors ligne pendant la maintenance de mercredi.
+b06-024,Une mise à jour des logiciels de bureau est prévue dans la soirée du 16 décembre.
+b06-025,Les techniciens IT procéderont à l'entretien des équipements jeudi matin avant 7 h.
+b06-026,La maintenance planifiée du serveur de fichiers aura lieu dimanche de 2 h à 4 h.
+b06-027,Le système interne sera actualisé ce vendredi après la fermeture des bureaux.
+b06-028,Une intervention sur les bases de données est prévue le 19 décembre à partir de 21 h.
+b06-029,Les services informatiques seront mobilisés pour une maintenance du réseau local mardi soir.
+b06-030,Une mise à jour de la plateforme de visioconférence est programmée pour demain à 20 h.
+b06-031,Le département informatique annonce des travaux sur le serveur de messagerie samedi entre 19 h et 22 h.
+b06-032,Les applications métier seront concernées par une maintenance nocturne le 17 décembre.
+b06-033,Une opération de maintenance sur les équipements de sécurité informatique est prévue lundi soir.
+b06-034,"Le réseau d'entreprise sera mis à jour jeudi à 23 h, une coupure de quelques minutes est possible."
+b06-035,Notre équipe IT effectuera une maintenance sur l'espace de stockage partagé dimanche après-midi.
+b06-036,Le système de gestion des comptes internes sera actualisé vendredi de 21 h à 22 h 30.
+b06-037,Une maintenance technique des outils de travail est planifiée pour le 21 décembre.
+b06-038,Les serveurs de l'entreprise feront l'objet d'un entretien programmé dans la nuit de mercredi.
+b06-039,Le service informatique prévoit une intervention sur les équipements de connexion le 22 décembre à 19 h.
+b06-040,Une mise à jour de sécurité planifiée sera effectuée sur les postes professionnels samedi soir.
+b07-001,La facture correspondant à votre commande de fournitures est jointe à ce message.
+b07-002,Veuillez trouver en pièce jointe la facture de la livraison prévue cette semaine.
+b07-003,La facture fournisseur relative à votre commande de matériel est disponible en pièce jointe.
+b07-004,"Nous vous transmettons le document comptable de votre achat, joint à ce SMS."
+b07-005,La facture de votre commande habituelle a été émise et accompagne ce message.
+b07-006,"Le fournisseur a préparé la facture liée à votre commande, vous la trouverez en pièce jointe."
+b07-007,La facture pour les articles commandés lundi est jointe au présent message.
+b07-008,Le document de facturation de votre livraison est disponible dans la pièce jointe.
+b07-009,La facture relative aux fournitures de bureau commandées récemment vous a été envoyée.
+b07-010,Vous trouverez le détail de la facture de votre commande dans le document joint.
+b07-011,"La facturation de votre matériel a été finalisée, le document est joint à ce message."
+b07-012,La facture fournisseur pour la commande de décembre accompagne cet envoi.
+b07-013,Le service comptable vous transmet la facture correspondant aux articles prévus pour livraison.
+b07-014,"Une facture a été établie pour votre commande de consommables, elle est jointe."
+b07-015,Le document de facturation de votre achat est prêt et se trouve en pièce jointe.
+b07-016,Nous vous adressons la facture de votre commande de matériel informatique.
+b07-017,La facture liée à votre livraison programmée est jointe pour archivage.
+b07-018,Vous trouverez en pièce jointe le récapitulatif financier de votre commande fournisseur.
+b07-019,"La facture de votre commande de papeterie a été générée, le fichier accompagne ce message."
+b07-020,Le fournisseur vous fait parvenir le document de facturation de votre achat récent.
+b07-021,La facture de la commande enregistrée cette semaine est disponible en pièce jointe.
+b07-022,Le document comptable associé à votre livraison est joint à ce message.
+b07-023,La facture des articles commandés auprès de notre service commercial accompagne ce SMS.
+b07-024,"Nous avons édité la facture de votre commande, elle est incluse dans le document joint."
+b07-025,La facture correspondant à l'équipement prévu pour votre livraison est jointe.
+b07-026,Le fournisseur a envoyé la facture de votre commande pour consultation et classement.
+b07-027,Le détail des frais et articles de votre commande figure dans la facture jointe.
+b07-028,"La facture de votre achat professionnel est prête, le document se trouve en pièce jointe."
+b07-029,Veuillez retrouver le document de facturation de votre commande dans le fichier joint.
+b07-030,La facture fournisseur de votre livraison du mois est jointe à ce message.
+b07-031,La facture des consommables commandés récemment a été envoyée en pièce jointe.
+b07-032,Le document de facturation pour votre commande de mobilier accompagne ce SMS.
+b07-033,Nous vous partageons la facture liée à votre commande de fournitures informatiques.
+b07-034,La facture de votre achat est disponible dans le document transmis avec ce message.
+b07-035,"Le fournisseur a édité le justificatif de facturation de votre commande, joint ici."
+b07-036,La facture relative à la livraison de matériel prévue la semaine prochaine est jointe.
+b07-037,Le document comptable de votre commande de bureau se trouve dans la pièce jointe.
+b07-038,La facture fournisseur de votre commande a été finalisée et transmise avec ce message.
+b07-039,Vous trouverez la facture de votre commande de produits d'entretien dans le fichier joint.
+b07-040,La facture correspondant aux articles sélectionnés lors de votre achat est jointe.
+b08-001,Le calendrier des congés de fin d'année a été publié sur l'intranet de l'entreprise.
+b08-002,La nouvelle politique de télétravail entre en vigueur à compter du 1er janvier.
+b08-003,Les dates de fermeture des bureaux pendant les fêtes sont disponibles auprès des RH.
+b08-004,Le service RH a partagé le calendrier des congés pour le prochain semestre.
+b08-005,Une mise à jour du règlement interne est consultable dans l'espace collaborateurs.
+b08-006,Les congés collectifs d'été sont prévus du 3 au 14 août cette année.
+b08-007,"La politique de remboursement des frais professionnels a été révisée, le document est disponible en interne."
+b08-008,Le calendrier des jours fériés et des congés de l'équipe vient d'être diffusé.
+b08-009,Les RH annoncent une nouvelle procédure pour les demandes de congé à partir de janvier.
+b08-010,Le planning des absences pour les fêtes a été transmis aux responsables de service.
+b08-011,Une version actualisée du règlement du personnel est disponible sur le portail interne.
+b08-012,Le service des ressources humaines partage les dates de fermeture annuelle de l'entreprise.
+b08-013,Les modalités de réservation des congés ont été mises à jour pour l'année prochaine.
+b08-014,Le calendrier de vacances scolaires et d'entreprise pour le printemps est consultable auprès des RH.
+b08-015,Une nouvelle note interne précise les horaires de travail durant la période hivernale.
+b08-016,Le planning des congés du mois de juillet est désormais affiché sur l'espace collaborateur.
+b08-017,Les RH ont communiqué les dates retenues pour la fermeture estivale des bureaux.
+b08-018,"La procédure de déclaration des absences a été modifiée, les informations sont sur l'intranet."
+b08-019,Le calendrier des congés annuels est disponible dans la rubrique RH du portail interne.
+b08-020,Une nouvelle règle concernant les jours de télétravail sera appliquée dès février.
+b08-021,Les dates de fermeture de notre site pendant les fêtes ont été confirmées.
+b08-022,Le service RH diffuse le planning des congés pour la période de printemps.
+b08-023,Le guide interne des congés et absences a été mis à jour cette semaine.
+b08-024,Les bureaux seront fermés le 24 et le 31 décembre selon le calendrier transmis aux équipes.
+b08-025,Une note concernant les horaires d'été a été publiée sur le portail du personnel.
+b08-026,Le calendrier des congés de l'équipe est disponible auprès de votre manager.
+b08-027,Les RH ont partagé les nouvelles règles de réservation des jours de repos.
+b08-028,Le planning annuel des jours de fermeture est consultable dans les documents internes.
+b08-029,La politique de présence au bureau a été actualisée pour le trimestre prochain.
+b08-030,Les dates de congés de fin d'année figurent désormais dans le calendrier partagé.
+b08-031,Le service des ressources humaines a publié une note sur les jours de repos compensatoire.
+b08-032,Le règlement relatif aux absences et congés a été actualisé sur l'intranet.
+b08-033,Le calendrier des vacances de l'entreprise pour le mois de mai est disponible.
+b08-034,Les RH annoncent un ajustement des horaires durant le mois de Ramadan.
+b08-035,Une nouvelle version du guide des collaborateurs est disponible sur le portail interne.
+b08-036,Le planning de fermeture du site pour les congés d'hiver a été validé.
+b08-037,Les demandes de congé pour le prochain trimestre suivront désormais la procédure mise à jour.
+b08-038,Le service RH a diffusé le calendrier des jours de repos pour l'année à venir.
+b08-039,Une note interne présente les nouvelles modalités de télétravail pour les équipes.
+b08-040,Le calendrier de fermeture des bureaux en août est consultable dans l'espace personnel.
+b09-001,La nouvelle saison de votre série préférée est disponible dès aujourd'hui sur notre plateforme.
+b09-002,Deux nouveaux épisodes viennent d'être ajoutés au catalogue de streaming.
+b09-003,Retrouvez la saison suivante de votre série dans la rubrique nouveautés.
+b09-004,"Une nouvelle saison est en ligne, avec tous les épisodes disponibles à regarder."
+b09-005,Le catalogue s'enrichit cette semaine avec la suite d'une série que vous suivez.
+b09-006,La saison 3 de votre programme favori est désormais accessible sur la plateforme.
+b09-007,De nouveaux épisodes sont disponibles dans votre liste de visionnage.
+b09-008,"La suite de la série est arrivée, vous pouvez la retrouver dans le catalogue."
+b09-009,Une nouvelle saison vient d'être publiée dans la section séries de votre abonnement.
+b09-010,Les épisodes de la saison suivante sont désormais disponibles en streaming.
+b09-011,"La nouvelle saison est ajoutée à votre catalogue, profitez-en quand vous le souhaitez."
+b09-012,Un nouveau chapitre de votre série est disponible sur votre plateforme habituelle.
+b09-013,"La saison complète vient de sortir, retrouvez-la dans vos contenus disponibles."
+b09-014,Notre catalogue accueille une nouvelle saison de la série que vous avez commencée.
+b09-015,Les nouveaux épisodes de cette semaine sont disponibles dans votre espace de streaming.
+b09-016,La suite de votre programme est en ligne dès maintenant sur la plateforme.
+b09-017,Une nouvelle saison a été ajoutée à votre rubrique de favoris.
+b09-018,Retrouvez les épisodes inédits de votre série dans le catalogue mis à jour.
+b09-019,La saison 4 est maintenant disponible pour les abonnés de notre service.
+b09-020,Le programme que vous suivez revient avec de nouveaux épisodes aujourd'hui.
+b09-021,Une nouvelle saison est à découvrir dans la sélection de votre plateforme.
+b09-022,Le catalogue de séries vient d'être actualisé avec une nouvelle saison.
+b09-023,La suite de votre série est disponible en intégralité sur votre service de streaming.
+b09-024,De nouveaux épisodes vous attendent dans la rubrique des séries récemment ajoutées.
+b09-025,La saison suivante de votre émission est maintenant accessible en ligne.
+b09-026,Une nouvelle série de épisodes vient d'être mise en ligne sur votre compte.
+b09-027,Le dernier ajout au catalogue est la nouvelle saison d'une série populaire.
+b09-028,"La saison 2 est désormais disponible, retrouvez-la dans la section dédiée."
+b09-029,Les épisodes inédits sont prêts à être visionnés sur notre plateforme.
+b09-030,Une nouvelle saison rejoint les contenus disponibles dans votre abonnement.
+b09-031,La série reprend avec une saison supplémentaire dans le catalogue de streaming.
+b09-032,Retrouvez dès aujourd'hui la suite de votre série dans la liste des nouveautés.
+b09-033,Les nouveaux épisodes sont désormais accessibles depuis votre application de streaming.
+b09-034,Le catalogue accueille aujourd'hui une nouvelle saison complète.
+b09-035,La saison tant attendue est disponible dans votre espace de visionnage.
+b09-036,Une nouvelle saison vient d'être ajoutée à la bibliothèque de votre compte.
+b09-037,La suite de votre série préférée est maintenant en ligne.
+b09-038,Les épisodes de la nouvelle saison peuvent être visionnés dès aujourd'hui.
+b09-039,Notre plateforme vient de publier une nouvelle saison dans son catalogue.
+b09-040,"La saison 5 est disponible, vous pouvez la retrouver parmi vos programmes."
+b10-001,"Votre livraison a été reprogrammée au 4 décembre, conformément à votre demande."
+b10-002,Le nouveau créneau de livraison est confirmé pour demain entre 14 h et 16 h.
+b10-003,"Comme demandé, votre colis sera livré vendredi au lieu de jeudi."
+b10-004,Le changement de date de livraison a été enregistré pour le 12 décembre.
+b10-005,"La livraison est désormais prévue lundi matin, selon votre modification."
+b10-006,Nous confirmons le report de votre livraison au 8 décembre.
+b10-007,Le créneau choisi pour votre colis est validé : samedi entre 10 h et 12 h.
+b10-008,"Votre demande de modification a été prise en compte, le colis arrivera le 16 décembre."
+b10-009,La livraison de votre commande est fixée au mercredi 10 décembre.
+b10-010,Le transporteur confirme la nouvelle date choisie pour votre livraison : le 15 décembre.
+b10-011,"Le créneau de livraison a été ajusté à votre demande, pour le 9 décembre après-midi."
+b10-012,"Comme convenu, votre colis sera présenté à l'adresse indiquée jeudi prochain."
+b10-013,Le report de votre livraison au 19 décembre est bien enregistré.
+b10-014,La date de passage du livreur a été modifiée au 22 décembre selon votre choix.
+b10-015,"Votre colis sera livré le 17 décembre entre 9 h et 11 h, conformément à votre demande."
+b10-016,La nouvelle programmation de livraison est confirmée pour le 11 décembre.
+b10-017,Le créneau sélectionné pour la réception de votre commande est validé pour mardi après-midi.
+b10-018,La livraison a été déplacée au 20 décembre à votre demande.
+b10-019,Le transporteur a enregistré votre choix de livraison pour le 18 décembre.
+b10-020,"Votre colis est prévu pour le 23 décembre, conformément au changement effectué."
+b10-021,Le nouveau rendez-vous de livraison est confirmé pour samedi 13 décembre.
+b10-022,"La modification de votre livraison a été validée, le passage est prévu le 24 décembre."
+b10-023,"Comme vous l'avez sélectionné, votre commande arrivera le 14 décembre en matinée."
+b10-024,"Le colis sera présenté à la livraison vendredi 19 décembre, selon votre nouvelle date."
+b10-025,"Nous avons bien enregistré votre demande, la livraison est reportée au 26 décembre."
+b10-026,Le créneau de livraison que vous avez choisi est confirmé pour le 27 décembre entre 15 h et 17 h.
+b10-027,La livraison de votre paquet est maintenant prévue pour le 29 décembre.
+b10-028,"Le changement d'horaire demandé a été appliqué, votre colis arrivera mercredi entre 13 h et 15 h."
+b10-029,Le nouveau créneau de réception est enregistré pour le 30 décembre.
+b10-030,"Votre livraison a été décalée au 2 janvier, comme demandé."
+b10-031,Le transporteur confirme le passage du livreur le 3 janvier en matinée.
+b10-032,La nouvelle date de réception de votre colis est le 5 janvier.
+b10-033,La livraison prévue initialement jeudi a été déplacée au samedi 6 décembre.
+b10-034,Le créneau de livraison choisi lors de la modification est confirmé pour le 7 janvier.
+b10-035,"Le colis sera livré le 8 janvier entre 16 h et 18 h, selon votre demande."
+b10-036,La date de livraison a été mise à jour au 9 janvier.
+b10-037,"Votre choix de report est confirmé, le livreur passera le 10 janvier."
+b10-038,La livraison est désormais planifiée pour le 11 janvier conformément à votre modification.
+b10-039,Le passage du transporteur a été reprogrammé au 12 janvier.
+b10-040,Nous confirmons le créneau de livraison demandé pour le 13 janvier entre 8 h et 10 h.
+b11-001,Votre rendez-vous auprès du service municipal est confirmé pour le 14 décembre à 10 h 30.
+b11-002,La mairie vous recevra le 8 janvier à 9h pour votre démarche administrative.
+b11-003,Confirmation de votre passage au guichet : mardi 16 décembre à 14h.
+b11-004,Le rendez-vous avec le service des passeports est fixé au 22 décembre à 11h15.
+b11-005,Nous vous confirmons votre rendez-vous le 5 janvier à 8h45 auprès du bureau administratif.
+b11-006,Votre créneau de visite au centre public est réservé pour le jeudi 18 décembre à 13h.
+b11-007,Le service des actes d'état civil vous attend le 12 janvier à 10h.
+b11-008,Une confirmation de rendez-vous a été enregistrée pour le 29 décembre à 15h30.
+b11-009,Votre rendez-vous au bureau des impôts est prévu le 7 janvier à 9h20.
+b11-010,Vous êtes attendu au service administratif le lundi 15 décembre à 11h.
+b11-011,Le rendez-vous demandé auprès de la préfecture est confirmé pour le 20 janvier à 14h45.
+b11-012,Confirmation de votre visite au bureau d'accueil : vendredi 9 janvier à 10h.
+b11-013,Le créneau réservé pour votre démarche est le 17 décembre à 8h30.
+b11-014,Votre rendez-vous avec l'administration est inscrit au calendrier pour le 6 janvier à 13h15.
+b11-015,Le service des titres vous confirme votre passage le 23 décembre à 9h45.
+b11-016,Vous avez rendez-vous au centre administratif le 13 janvier à 14h.
+b11-017,La date de votre entretien au bureau public est fixée au 19 décembre à 10h15.
+b11-018,Le guichet de la mairie vous recevra le 2 janvier à 9h30.
+b11-019,Votre rendez-vous pour le renouvellement de document est confirmé le 21 janvier à 11h.
+b11-020,Le service concerné a validé votre créneau du 11 décembre à 14h30.
+b11-021,Rendez-vous confirmé au bureau de la préfecture pour le 26 janvier à 8h45.
+b11-022,Vous pouvez vous présenter à l'accueil administratif le 30 décembre à 13h30.
+b11-023,La visite prévue auprès du service public aura lieu le 4 janvier à 10h.
+b11-024,Confirmation : votre rendez-vous est fixé au mercredi 7 janvier à 15h.
+b11-025,Le bureau des démarches administratives vous recevra le 27 décembre à 9h15.
+b11-026,Votre passage au service municipal est prévu le 16 janvier à 11h30.
+b11-027,Le rendez-vous pour votre dossier a été confirmé le 3 janvier à 14h15.
+b11-028,Nous avons réservé votre créneau auprès du service public pour le 25 décembre à 10h30.
+b11-029,Le bureau d'état civil confirme votre rendez-vous du 10 janvier à 8h50.
+b11-030,Vous êtes inscrit pour une visite administrative le 28 janvier à 13h45.
+b11-031,Le rendez-vous au centre des services publics est prévu le 24 décembre à 9h.
+b11-032,La confirmation de votre rendez-vous est disponible : 12 janvier à 15h.
+b11-033,Le guichet réservé à votre démarche vous accueillera le 5 février à 10h15.
+b11-034,Votre rendez-vous à la mairie est fixé au 31 décembre à 11h45.
+b11-035,Le service administratif confirme votre présence attendue le 14 janvier à 8h30.
+b11-036,Une date a été retenue pour votre démarche : 18 janvier à 14h.
+b11-037,Le rendez-vous auprès du bureau des documents officiels aura lieu le 6 février à 9h30.
+b11-038,Nous confirmons votre créneau au centre administratif le 22 janvier à 13h.
+b11-039,Votre rendez-vous avec le service municipal est enregistré pour le 2 février à 11h15.
+b11-040,Le bureau d'accueil public vous recevra le 15 janvier à 10h45.
+b12-001,"Le paiement de 24,90 € chez Librairie du Centre a été effectué avec votre carte aujourd'hui."
+b12-002,"Reçu de paiement : 56,00 € pour votre achat chez Maison & Déco."
+b12-003,"Un règlement de 13,75 € a été enregistré chez Café des Halles."
+b12-004,"Votre paiement par carte de 42,30 € chez Supermarché Rivoli est confirmé."
+b12-005,"Transaction effectuée : 8,50 € chez Boulangerie Martin, le 1er décembre."
+b12-006,"Le reçu de votre achat de 67,20 € chez Pharmacie du Parc est disponible."
+b12-007,"Vous avez réglé 19,99 € chez Boutique Nova avec votre carte bancaire."
+b12-008,"Un paiement de 31,40 € chez Restaurant Le Jardin a été enregistré ce matin."
+b12-009,"Reçu bancaire : achat de 12,80 € chez Marché Bio."
+b12-010,"Le paiement de 85,00 € chez Atelier Mobilier a été validé."
+b12-011,"Transaction par carte confirmée : 6,25 € chez Café Central."
+b12-012,"Vous avez payé 48,60 € chez Épicerie du Quartier, reçu enregistré."
+b12-013,"Un achat de 22,00 € chez Cinéma Lumière a été réglé avec votre carte."
+b12-014,"Le reçu de votre paiement de 104,50 € chez Électro Maison est disponible."
+b12-015,"Débit carte enregistré pour 15,90 € chez Fleuriste des Champs."
+b12-016,"Le paiement de 37,80 € chez Station Service Nord a été effectué."
+b12-017,"Reçu de transaction : 9,60 € chez Pâtisserie Louise."
+b12-018,"Vous avez réglé 72,15 € chez Supermarché des Pins aujourd'hui."
+b12-019,"Un paiement de 28,40 € chez Restaurant du Port est confirmé par votre banque."
+b12-020,"Transaction validée : 11,30 € chez Papeterie du Square."
+b12-021,"Le reçu de votre achat de 45,00 € chez Boutique Sportive est disponible."
+b12-022,"Un règlement de 3,90 € chez Kiosque Central a été effectué avec votre carte."
+b12-023,"Le paiement de 96,20 € chez Marché des Saveurs est enregistré."
+b12-024,"Reçu de carte bancaire : 18,75 € chez Optique Horizon."
+b12-025,"Vous avez effectué un paiement de 54,80 € chez Magasin Jardin & Co."
+b12-026,"Transaction confirmée pour 7,20 € chez Snack du Centre."
+b12-027,"Le paiement de 63,40 € chez Vêtements Élégance a été enregistré."
+b12-028,"Reçu de votre achat de 26,90 € chez Animalerie des Amis."
+b12-029,"Un règlement de 14,50 € chez Salon de Thé Moka est confirmé."
+b12-030,"Le paiement de 120,00 € chez Boutique Informatique a été effectué."
+b12-031,"Transaction enregistrée : 32,60 € chez Fromagerie Saint-Pierre."
+b12-032,"Vous avez réglé 5,80 € chez Marchand de Journaux du Centre."
+b12-033,"Le reçu de paiement de 41,25 € chez Magasin de Chaussures est disponible."
+b12-034,"Un achat de 16,40 € chez Restaurant Chez Paul a été payé par carte."
+b12-035,"Débit enregistré pour 89,90 € chez Meubles & Design."
+b12-036,"Reçu de transaction : 21,70 € chez Superette du Village."
+b12-037,"Le paiement de 34,00 € chez Coiffeur Studio a été effectué aujourd'hui."
+b12-038,"Vous avez réglé 10,95 € chez Boutique Cadeaux avec votre carte."
+b12-039,"Transaction confirmée : 58,30 € chez Marché Couvert."
+b12-040,"Le reçu de votre achat de 27,50 € chez Café des Arts est disponible."
+b13-001,Je t'ai partagé le compte rendu de notre réunion dans ce document : https://example-company[.]tld/docs/meeting-notes
+b13-002,Voici le fichier avec les points à aborder demain : https://example-company[.]tld/shared/agenda
+b13-003,"J'ai mis à jour les slides de la présentation, tu peux les retrouver ici : https://example-company[.]tld/presentation/v2"
+b13-004,Le tableau des tâches pour la réunion est disponible sur ce lien : https://example-company[.]tld/files/tasks
+b13-005,Je t'envoie le brouillon du rapport pour que tu puisses le consulter avant notre échange : https://example-company[.]tld/report/draft
+b13-006,Le document de préparation de la réunion est partagé ici : https://example-company[.]tld/team/meeting
+b13-007,Tu trouveras les notes de la dernière séance dans le dossier partagé : https://example-company[.]tld/notes/weekly
+b13-008,"J'ai ajouté les chiffres au fichier de suivi, voici le lien : https://example-company[.]tld/sheets/project"
+b13-009,Voici la version actualisée du planning pour notre réunion : https://example-company[.]tld/calendar/project
+b13-010,"Le support de présentation est prêt, je te partage le document : https://example-company[.]tld/slides/brief"
+b13-011,Tu peux consulter les remarques sur le projet dans ce fichier : https://example-company[.]tld/review/comments
+b13-012,J'ai regroupé les idées pour notre discussion de jeudi ici : https://example-company[.]tld/docs/ideas
+b13-013,Le fichier avec les décisions prises lors de la dernière réunion est disponible : https://example-company[.]tld/decisions/team
+b13-014,Je viens de partager le tableau récapitulatif pour notre point de demain : https://example-company[.]tld/work/summary
+b13-015,Voici le document que nous utiliserons pendant la réunion : https://example-company[.]tld/meeting/material
+b13-016,"Le compte rendu est terminé, je l'ai déposé sur l'espace commun : https://example-company[.]tld/team/minutes"
+b13-017,Tu trouveras les questions à traiter lors de notre prochain échange ici : https://example-company[.]tld/docs/questions
+b13-018,J'ai partagé la version finale du document avec l'équipe : https://example-company[.]tld/share/final
+b13-019,Le fichier de suivi de la réunion est accessible à cette adresse : https://example-company[.]tld/tracking/meeting
+b13-020,Je t'ai envoyé le document de travail pour qu'on puisse le relire ensemble : https://example-company[.]tld/work/revision
+b13-021,Le plan de la présentation de vendredi se trouve ici : https://example-company[.]tld/slides/friday
+b13-022,Voici le lien vers le dossier avec les éléments utiles pour notre réunion : https://example-company[.]tld/folder/prep
+b13-023,"J'ai préparé un petit récapitulatif de nos échanges, tu peux le lire ici : https://example-company[.]tld/recap/team"
+b13-024,Le fichier contenant les propositions pour le projet est partagé : https://example-company[.]tld/proposals/meeting
+b13-025,Tu peux retrouver les données à examiner ensemble dans ce document : https://example-company[.]tld/data/review
+b13-026,Je t'ai transmis le tableau de bord pour notre point d'équipe : https://example-company[.]tld/dashboard/weekly
+b13-027,Le document sur les prochaines étapes est accessible dans notre espace partagé : https://example-company[.]tld/steps/project
+b13-028,Voici le brouillon de l'ordre du jour pour la réunion : https://example-company[.]tld/agenda/draft
+b13-029,"J'ai mis les annotations sur le fichier de présentation, le lien est ici : https://example-company[.]tld/slide/feedback"
+b13-030,Le document de synthèse pour la réunion est prêt à être consulté : https://example-company[.]tld/summary/session
+b13-031,Je partage avec toi la liste des sujets à discuter demain : https://example-company[.]tld/topics/team
+b13-032,Les informations nécessaires pour notre réunion sont regroupées dans ce dossier : https://example-company[.]tld/resources/meeting
+b13-033,Voici le fichier qui reprend les statistiques du projet : https://example-company[.]tld/stats/work
+b13-034,J'ai ajouté le calendrier des interventions au document partagé : https://example-company[.]tld/calendar/tasks
+b13-035,Le rapport d'avancement est disponible dans notre espace de travail : https://example-company[.]tld/progress/report
+b13-036,Tu peux consulter la dernière version du budget ici : https://example-company[.]tld/budget/team
+b13-037,Le support pour notre réunion d'équipe est accessible sur ce lien : https://example-company[.]tld/support/weekly
+b13-038,J'ai partagé le document avec les éléments de discussion pour lundi : https://example-company[.]tld/meeting/monday
+b13-039,Voici le fichier qui contient les retours du groupe : https://example-company[.]tld/feedback/team
+b13-040,Le tableau récapitulatif des décisions est dans ce dossier : https://example-company[.]tld/records/meeting
+b14-001,"Le prélèvement de votre facture d'électricité a été effectué, le montant figure sur votre relevé bancaire."
+b14-002,Votre facture d'eau du mois a été réglée automatiquement par prélèvement.
+b14-003,Le règlement de votre facture de gaz a été enregistré par prélèvement bancaire.
+b14-004,"La facture mensuelle de votre abonnement électrique est payée, aucun règlement supplémentaire n'est attendu."
+b14-005,Le prélèvement correspondant à votre facture d'eau est passé aujourd'hui.
+b14-006,Le paiement automatique de votre facture d'énergie a été confirmé.
+b14-007,Votre facture de novembre a été réglée par prélèvement sur votre compte.
+b14-008,Le fournisseur d'électricité confirme le paiement de votre facture mensuelle.
+b14-009,Le prélèvement de votre abonnement d'eau est enregistré pour la période écoulée.
+b14-010,La facture de gaz du mois dernier a été payée automatiquement.
+b14-011,Le règlement mensuel de votre consommation d'électricité a été effectué par prélèvement.
+b14-012,"Le paiement de votre facture d'eau est confirmé, le débit a été enregistré sur votre compte."
+b14-013,Le prélèvement automatique de votre facture énergétique a bien été comptabilisé.
+b14-014,La facture de votre service d'eau est réglée pour ce mois-ci.
+b14-015,Le paiement de votre abonnement électrique a été effectué selon l'échéancier habituel.
+b14-016,Le montant de votre facture de gaz a été prélevé conformément à votre contrat.
+b14-017,"Votre facture d'énergie est réglée par prélèvement automatique, le reçu est disponible dans votre espace client."
+b14-018,Le débit de votre facture mensuelle d'eau a été enregistré.
+b14-019,Le prélèvement de votre consommation énergétique est effectué pour la période de novembre.
+b14-020,Le fournisseur a confirmé le règlement automatique de votre facture.
+b14-021,La facture d'électricité correspondant à votre dernière consommation est payée.
+b14-022,Le paiement de votre facture de gaz est enregistré par prélèvement bancaire.
+b14-023,Le prélèvement mensuel de votre service d'eau a été effectué conformément à votre abonnement.
+b14-024,Le règlement de votre facture de novembre a été réalisé automatiquement.
+b14-025,"Votre facture d'électricité est réglée, le prélèvement apparaît dans vos opérations bancaires."
+b14-026,Le paiement de votre abonnement de gaz a été comptabilisé ce mois-ci.
+b14-027,Le prélèvement de votre facture d'eau potable est confirmé.
+b14-028,Le fournisseur a enregistré le paiement de votre facture énergétique mensuelle.
+b14-029,La facture de services publics a été réglée par prélèvement automatique.
+b14-030,Le montant de votre facture d'électricité a été débité conformément à la date prévue.
+b14-031,Le règlement de votre facture d'eau pour la période écoulée est confirmé.
+b14-032,Le prélèvement de gaz du mois a été effectué sans modification de votre échéancier.
+b14-033,Le paiement automatique de votre facture de services est enregistré.
+b14-034,La facture mensuelle de votre fournisseur d'énergie est payée par prélèvement.
+b14-035,Le débit correspondant à votre consommation d'eau a été enregistré.
+b14-036,Votre règlement mensuel d'électricité est confirmé par le fournisseur.
+b14-037,Le prélèvement de votre facture de gaz est comptabilisé sur votre compte.
+b14-038,Le paiement de votre facture de novembre a été effectué automatiquement.
+b14-039,La facture d'eau du trimestre a été réglée par prélèvement bancaire.
+b14-040,"Le règlement de votre abonnement énergétique est enregistré, votre facture est payée."
+b15-001,"Nous vous remercions pour votre don effectué le mois dernier, il contribue à soutenir nos actions."
+b15-002,"Grâce à votre contribution, notre association poursuit ses activités auprès des bénéficiaires."
+b15-003,Un grand merci pour votre soutien à la collecte de cette année.
+b15-004,Nous sommes reconnaissants pour votre participation à notre campagne de solidarité.
+b15-005,"Votre don nous aide à poursuivre notre mission, merci pour votre générosité."
+b15-006,L'équipe de l'association vous remercie pour votre contribution récente.
+b15-007,"Merci d'avoir soutenu notre programme d'aide alimentaire, votre geste compte."
+b15-008,Nous vous adressons nos remerciements pour votre participation à la collecte.
+b15-009,"Votre soutien financier contribue au fonctionnement de nos projets, merci beaucoup."
+b15-010,"Grâce aux donateurs comme vous, nos activités peuvent continuer, nous vous remercions."
+b15-011,Nous apprécions votre contribution à notre initiative de solidarité.
+b15-012,Merci pour votre don en faveur de notre programme éducatif.
+b15-013,"Votre générosité permet de financer des actions locales, toute l'équipe vous remercie."
+b15-014,Un message de gratitude de notre association pour votre soutien passé.
+b15-015,Merci d'avoir participé à notre campagne de dons pour les familles.
+b15-016,Nous vous remercions chaleureusement pour votre contribution à nos projets.
+b15-017,"Votre don a participé au financement de notre activité de sensibilisation, merci."
+b15-018,L'association vous remercie pour le soutien que vous lui avez apporté cette année.
+b15-019,Merci pour votre geste solidaire lors de notre dernière collecte.
+b15-020,"Nous sommes heureux de pouvoir compter sur votre soutien, merci pour votre don."
+b15-021,Votre contribution à notre projet communautaire a été appréciée par toute l'équipe.
+b15-022,Merci d'avoir soutenu notre action en faveur des enfants.
+b15-023,Nous vous remercions pour votre participation à notre campagne de solidarité hivernale.
+b15-024,"Votre don contribue à l'organisation de nos activités bénévoles, merci."
+b15-025,Un grand merci pour votre aide apportée à notre association.
+b15-026,Nous avons apprécié votre contribution à notre projet de soutien aux personnes âgées.
+b15-027,Merci pour votre participation à la collecte destinée à notre centre d'accueil.
+b15-028,Votre soutien nous permet de poursuivre nos actions sur le terrain.
+b15-029,Notre équipe vous adresse ses remerciements pour votre don.
+b15-030,Merci d'avoir contribué à la campagne de financement de notre bibliothèque.
+b15-031,Votre générosité a été précieuse pour notre programme de soutien scolaire.
+b15-032,Nous vous remercions pour votre don en faveur de notre initiative environnementale.
+b15-033,"Grâce à votre contribution, le projet avance et notre équipe vous en remercie."
+b15-034,Merci pour votre soutien à la collecte organisée au printemps.
+b15-035,Nous sommes reconnaissants de votre participation à notre action caritative.
+b15-036,"Votre don a contribué à nos activités de terrain, merci pour votre confiance."
+b15-037,Un mot de remerciement de la part de notre équipe pour votre soutien.
+b15-038,"Merci d'avoir participé à notre collecte annuelle, votre geste est apprécié."
+b15-039,"Votre contribution aide notre association à développer ses projets, merci."
+b15-040,Nous vous remercions pour votre soutien à notre initiative locale.
+b16-001,Nous avons le plaisir de vous inviter à un entretien le 9 décembre à 10h pour discuter de votre candidature.
+b16-002,"Après examen de votre dossier, nous souhaiterions vous rencontrer jeudi prochain à 14h."
+b16-003,"Votre candidature a retenu notre attention, un entretien est proposé le 15 décembre à 9h30."
+b16-004,Le responsable du recrutement aimerait échanger avec vous le 11 décembre à 11h au sujet du poste.
+b16-005,Nous vous proposons un entretien en visioconférence mardi à 16h afin de poursuivre le processus de recrutement.
+b16-006,Un rendez-vous pour votre entretien est prévu le 18 décembre à 13h30 dans nos locaux.
+b16-007,"Merci pour votre candidature, nous vous invitons à un échange le 10 décembre à 15h."
+b16-008,Le service recrutement souhaite vous rencontrer le 17 décembre à 10h pour le poste proposé.
+b16-009,Nous avons retenu votre dossier pour la prochaine étape et vous proposons un entretien vendredi à 9h.
+b16-010,Une rencontre avec notre équipe est prévue le 22 décembre à 14h pour discuter de votre parcours.
+b16-011,Votre entretien téléphonique est programmé pour mercredi à 11h30.
+b16-012,Nous souhaiterions approfondir votre candidature lors d'un entretien prévu le 19 décembre à 15h.
+b16-013,Le recruteur vous propose un échange en ligne le 12 décembre à 10h45.
+b16-014,Nous vous confirmons votre entretien pour le poste d'assistant administratif le 23 décembre à 9h.
+b16-015,"Après avoir étudié votre CV, nous vous invitons à rencontrer l'équipe le 16 décembre à 14h."
+b16-016,Un entretien avec le responsable de département est prévu le 8 janvier à 10h.
+b16-017,Nous vous proposons de discuter de votre candidature lors d'un rendez-vous le 21 décembre à 13h.
+b16-018,Le poste auquel vous avez postulé fait l'objet d'un entretien prévu lundi à 15h30.
+b16-019,Notre équipe souhaite organiser un entretien avec vous le 14 décembre à 9h45.
+b16-020,Nous avons sélectionné votre candidature et vous proposons un entretien le 6 janvier à 11h.
+b16-021,Un échange concernant votre candidature est prévu le 20 décembre à 16h.
+b16-022,Le service des ressources humaines vous invite à un entretien le 7 janvier à 14h30.
+b16-023,"Nous aimerions vous rencontrer pour discuter du poste, rendez-vous le 13 décembre à 10h."
+b16-024,Votre entretien avec l'équipe de recrutement est fixé au 24 décembre à 11h15.
+b16-025,Une invitation à un entretien vous est proposée le 5 janvier à 9h30.
+b16-026,Nous vous invitons à un entretien pour le poste de technicien le 27 décembre à 14h.
+b16-027,Le recruteur a prévu un échange avec vous jeudi à 13h pour examiner votre expérience.
+b16-028,Un entretien de recrutement est programmé le 3 janvier à 10h15.
+b16-029,Nous souhaiterions vous recevoir le 26 décembre à 15h pour discuter du poste vacant.
+b16-030,"Votre candidature est présélectionnée, nous vous proposons un rendez-vous le 4 janvier à 11h."
+b16-031,"Le premier entretien est prévu le 28 décembre à 9h, avec le responsable du recrutement."
+b16-032,Nous vous invitons à une rencontre le 29 décembre à 16h afin de présenter l'équipe et le poste.
+b16-033,Un entretien en ligne est prévu le 2 janvier à 14h pour votre candidature.
+b16-034,Le service recrutement vous propose un rendez-vous le 30 décembre à 10h30.
+b16-035,Nous aimerions échanger avec vous le 25 décembre à 13h15 au sujet de votre candidature.
+b16-036,Le responsable RH a retenu votre profil et souhaite vous rencontrer le 31 décembre à 9h.
+b16-037,Une rencontre pour le poste proposé est prévue le 1er janvier à 15h.
+b16-038,Nous vous confirmons un entretien le 9 janvier à 11h45 avec notre équipe.
+b16-039,"Le processus de recrutement se poursuit, un entretien vous est proposé le 10 janvier à 14h."
+b16-040,Votre dossier a été retenu pour un entretien le 11 janvier à 10h.
+b17-001,"Une connexion à votre compte a été détectée depuis un nouvel appareil. Si c'était vous, aucune action n'est nécessaire."
+b17-002,"Un nouvel appareil a été utilisé pour accéder à votre espace. Si vous êtes à l'origine de cette connexion, ignorez ce message."
+b17-003,"Connexion enregistrée depuis un navigateur inhabituel, si vous reconnaissez cet accès vous pouvez simplement ignorer cette notification."
+b17-004,"Votre compte a été ouvert sur un appareil récemment ajouté. Si vous êtes à l'origine de l'accès, ce message est informatif."
+b17-005,"Une nouvelle session a été détectée sur votre profil depuis un appareil différent. Si cela correspond à votre activité, rien à faire."
+b17-006,"Nous avons enregistré une connexion depuis un nouvel ordinateur, si vous l'avez utilisé cette notification peut être ignorée."
+b17-007,"Une session vient d'être ouverte sur votre compte depuis un appareil inconnu de l'historique. Si c'était vous, aucune démarche n'est requise."
+b17-008,"Accès depuis un nouveau téléphone détecté, si vous reconnaissez cet appareil vous pouvez ignorer l'avis."
+b17-009,"Une connexion récente a été enregistrée sur votre compte depuis un navigateur différent. Si vous êtes à l'origine de celle-ci, ignorez ce SMS."
+b17-010,"Le système a identifié un nouvel appareil lors de votre dernière connexion. Si vous l'avez utilisé, aucune action n'est nécessaire."
+b17-011,"Votre espace personnel a été consulté depuis un appareil récemment enregistré, si c'était vous ce message ne nécessite pas de réponse."
+b17-012,"Une connexion depuis un ordinateur différent a été détectée, si vous reconnaissez l'accès vous pouvez ignorer cette notification."
+b17-013,"Nous signalons une ouverture de session depuis un nouvel appareil, si vous venez de vous connecter il n'y a rien à faire."
+b17-014,"Un appareil non encore enregistré apparaît dans l'historique de connexion. Si vous êtes à l'origine de cette activité, ignorez ce message."
+b17-015,"Une nouvelle connexion à votre profil a été constatée, si c'était votre appareil cette notification est simplement informative."
+b17-016,"Le compte a été consulté depuis un nouveau navigateur, si vous reconnaissez la connexion aucune action n'est requise."
+b17-017,"Connexion récente depuis un appareil différent de ceux habituellement utilisés. Si c'était vous, vous pouvez ignorer cet avis."
+b17-018,"Un nouvel appareil figure dans l'historique de votre compte, si vous l'avez utilisé ce message ne demande aucune intervention."
+b17-019,"Nous avons détecté une session depuis un téléphone récemment utilisé. Si vous êtes à l'origine de cet accès, ignorez la notification."
+b17-020,"Une activité de connexion depuis un nouvel ordinateur a été enregistrée, si vous reconnaissez cet accès aucune suite n'est nécessaire."
+b17-021,"Le service a enregistré un accès depuis un appareil différent, si c'était vous cette notification peut être ignorée."
+b17-022,"Une connexion à votre espace a été constatée depuis un nouveau terminal. Si vous l'avez utilisé, rien ne doit être fait."
+b17-023,"Un navigateur récemment utilisé a ouvert une session sur votre compte, si vous reconnaissez cet accès ignorez le message."
+b17-024,"Nous vous informons qu'un nouvel appareil a accédé à votre profil. Si c'était vous, aucune action n'est attendue."
+b17-025,"Une connexion depuis un terminal non enregistré a été notée, si vous reconnaissez cette activité vous pouvez ignorer l'avis."
+b17-026,"Une session récente depuis un nouvel appareil apparaît dans votre compte, si vous êtes à l'origine de celle-ci ignorez ce SMS."
+b17-027,"Le compte a été ouvert depuis un navigateur différent de celui habituellement utilisé. Si c'était vous, rien à faire."
+b17-028,"Un nouvel appareil a été détecté lors de l'accès à votre espace personnel, si vous l'avez utilisé cette notification est sans suite."
+b17-029,"Une connexion depuis un appareil récemment ajouté a été enregistrée, si vous reconnaissez cet accès vous pouvez ignorer le message."
+b17-030,"Le système a signalé une nouvelle session sur votre compte, si vous venez de vous connecter aucune action n'est nécessaire."
+b17-031,"Une ouverture de session depuis un terminal différent a été détectée. Si vous êtes à l'origine de cet accès, ignorez cet avis."
+b17-032,"Nous avons enregistré un accès depuis un nouveau navigateur sur votre profil, si c'était vous aucune intervention n'est requise."
+b17-033,"Une connexion à votre compte depuis un appareil supplémentaire a été détectée, si vous reconnaissez l'activité ignorez la notification."
+b17-034,"Le journal de connexion indique un nouvel appareil, si vous l'avez utilisé ce message est simplement informatif."
+b17-035,"Une session depuis un nouveau téléphone figure dans votre historique, si c'était vous rien ne nécessite votre attention."
+b17-036,"Un nouvel accès à votre espace a été enregistré depuis un terminal différent, si vous reconnaissez la connexion ignorez ce SMS."
+b17-037,"Nous avons détecté une connexion depuis un appareil récemment utilisé, si c'était vous aucune action n'est nécessaire."
+b17-038,"Un navigateur différent a été utilisé pour ouvrir votre compte. Si vous reconnaissez cet accès, ignorez cette notification."
+b17-039,"Une nouvelle session sur votre profil a été enregistrée, si vous êtes à l'origine de cette activité aucune suite n'est requise."
+b17-040,"Un accès depuis un nouvel appareil apparaît dans le journal de votre compte, si c'était vous ignorez le message."
+b18-001,Tu es toujours partant pour un café demain après-midi ?
+b18-002,"Je passe à la boulangerie en rentrant, tu veux que je prenne quelque chose ?"
+b18-003,N'oublie pas qu'on se retrouve chez mamie dimanche à midi.
+b18-004,"Le film commence à 20h, on se retrouve devant le cinéma vers 19h45."
+b18-005,Je t'ai laissé les clés sur la table de l'entrée.
+b18-006,Tu peux m'envoyer la photo de notre sortie quand tu as le temps ?
+b18-007,On fait les courses ensemble après le travail ou tu préfères demain ?
+b18-008,Petit rappel : ton rendez-vous chez le coiffeur est à 16h aujourd'hui.
+b18-009,"Je suis en retard de dix minutes, prends une place à l'intérieur."
+b18-010,Tu as vu la météo pour samedi ? On pourrait pique-niquer si le temps le permet.
+b18-011,"Le dîner est prêt, tu peux venir quand tu veux."
+b18-012,"Je t'appelle après ma réunion, ça devrait se terminer vers 17h."
+b18-013,On a réservé la table pour six personnes ce soir.
+b18-014,Tu peux arroser les plantes pendant mon absence ce week-end ?
+b18-015,"Je viens de retrouver ton livre, je te le ramène demain."
+b18-016,Tu veux passer à la maison pour regarder le match ce soir ?
+b18-017,"Le bus est arrivé, je suis en route."
+b18-018,"Je pense à toi, j'espère que ta journée se passe bien."
+b18-019,On se retrouve à la gare à 18h30 comme prévu.
+b18-020,Tu peux me rappeler quand tu seras libre ?
+b18-021,"Les enfants ont laissé leurs affaires chez nous, je te les apporte demain."
+b18-022,"Je vais préparer le repas dimanche, tu viens déjeuner ?"
+b18-023,"Il reste du pain dans le placard, pas besoin d'en acheter."
+b18-024,Je t'envoie le programme du week-end dès que je l'ai.
+b18-025,Tu as pensé à prendre ton parapluie ? Il pleut chez moi.
+b18-026,"On fête l'anniversaire de Lina samedi soir, tu peux venir ?"
+b18-027,"Je suis devant la porte, tu peux m'ouvrir ?"
+b18-028,La réunion de famille est déplacée à dimanche prochain.
+b18-029,Je te laisse un message quand j'arrive à la maison.
+b18-030,Tu veux qu'on fasse une promenade au parc après le déjeuner ?
+b18-031,"Merci pour le coup de main hier, ça m'a vraiment aidé."
+b18-032,"Je viens de finir le travail, je peux passer te voir."
+b18-033,"Le rendez-vous chez le dentiste est prévu à 9h demain, pense à te réveiller tôt."
+b18-034,Il y a du café et des croissants pour tout le monde dans la cuisine.
+b18-035,Tu peux garder mon sac quelques minutes pendant que je vais chercher le ticket ?
+b18-036,On devrait se faire une soirée jeux ce week-end.
+b18-037,Je t'ai envoyé la liste des courses sur le groupe familial.
+b18-038,"Le train arrive à 12h20, je serai sur le quai."
+b18-039,"Bonne nuit, on se parle demain matin."
+b18-040,"Je passe chez toi après le marché, vers 11h."

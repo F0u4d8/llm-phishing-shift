@@ -1,0 +1,721 @@
+scenario_id,message
+b01-001,Your monthly statement for account ending 4821 is now available in the app.
+b01-002,"Hi, your February statement is ready to view online at your convenience."
+b01-003,A new monthly statement has been posted to your account portal.
+b01-004,Your statement for the period ending March 31 is now available.
+b01-005,Reminder: your monthly account statement can be downloaded from online banking.
+b01-006,Your latest statement is available. Log in to your account to review it.
+b01-007,"Hello, your April statement has been generated and is ready in the app."
+b01-008,Your monthly summary is now posted and available for download.
+b01-009,Your bank statement for May is ready to view in your online account.
+b01-010,A new statement is available. You can access it anytime through the app.
+b01-011,Your account statement for Q2 has been posted to your profile.
+b01-012,Your June statement is now available in online banking.
+b01-013,Monthly statement ready: view it securely in the app whenever convenient.
+b01-014,"Your statement is available online now, no action required."
+b01-015,"Hi, your July account statement has been published to your portal."
+b01-016,Your latest monthly statement is ready for review in your account.
+b01-017,Your August statement is now available to download from online banking.
+b01-018,A new statement has been added to your account documents.
+b01-019,Your September statement is ready to view in the mobile app.
+b01-020,Your monthly statement is available now in your secure account area.
+b01-021,"Hello, your October statement has been posted and is ready to view."
+b01-022,Your account summary for November is now available online.
+b01-023,Your December statement is ready in the app at your convenience.
+b01-024,Your statement is now available; find it under Documents in online banking.
+b01-025,"Hi, your latest bank statement has been generated and posted."
+b01-026,Your monthly account statement is ready — view it anytime in the app.
+b01-027,Your statement for this month is now available in your online account.
+b01-028,A new monthly statement is waiting in your secure document center.
+b01-029,Your statement is ready to download from the banking portal.
+b01-030,Your latest statement has been posted; no action needed.
+b01-031,Your account statement is now available in the app for review.
+b01-032,"Hello, your monthly statement has been published to online banking."
+b01-033,Your statement is available to view now in your account documents.
+b01-034,Your monthly summary statement is ready in the app whenever you need it.
+b01-035,Your new statement has been posted and can be downloaded anytime.
+b01-036,Your statement for the current period is now available online.
+b01-037,"Hi, your bank statement is ready to view in your secure portal."
+b01-038,Your latest monthly statement has been added to your account.
+b01-039,Your statement is now available; access it through online banking.
+b01-040,Your monthly statement is ready and waiting in your account documents.
+b02-001,Your parcel has shipped. Track it with number 1Z8A2B3C4D5E6F7G.
+b02-002,"Good news, your package is on its way. Tracking: 9400111899223344556677."
+b02-003,Your order has been dispatched. Track at https://example-company[.]tld/t/123.
+b02-004,Your parcel is in transit. Tracking number: TRK884512003.
+b02-005,Your shipment is on the way; track it at https://example-company[.]tld/t/456.
+b02-006,Your package has shipped. Use tracking code 7745-8890-2231 to follow it.
+b02-007,"Hi, your order shipped today. Tracking number is 1Z999AA10123456784."
+b02-008,Your parcel left the warehouse. Track progress at https://example-company[.]tld/t/789.
+b02-009,Your delivery is on its way. Tracking: SHIP123456789.
+b02-010,Your item has shipped; follow it with tracking number 556677889900.
+b02-011,Your package is en route. Track it here: https://example-company[.]tld/t/321.
+b02-012,Good news: your parcel shipped. Tracking ID: PKG-2024-8871.
+b02-013,Your order is on the move. Track at https://example-company[.]tld/t/654.
+b02-014,Your shipment has left the depot. Tracking number: 1Z5X7Y9W2V3U4T5S.
+b02-015,Your parcel is on its way. Track with code 33001122334455.
+b02-016,Your package shipped and is expected soon. Tracking: TRK998877665.
+b02-017,"Hi, your order has been dispatched. Track it at https://example-company[.]tld/t/987."
+b02-018,Your delivery is in transit. Tracking number: 1Z4A6B8C0D2E4F6G.
+b02-019,Your parcel has shipped. Follow it with tracking code 445566778899.
+b02-020,Your order is on its way; track here: https://example-company[.]tld/t/147.
+b02-021,Your package has been handed to the carrier. Tracking: SHIP778899001.
+b02-022,Your shipment is en route. Tracking number: 667788990011.
+b02-023,Your parcel shipped today. Track it at https://example-company[.]tld/t/258.
+b02-024,Your order is in transit. Use tracking ID PKG-2024-3390 to follow it.
+b02-025,Your package is on the way. Tracking: 1Z1A3B5C7D9E1F3G.
+b02-026,"Hi, your parcel has shipped. Track with number TRK112233445."
+b02-027,Your delivery is on the move. Track at https://example-company[.]tld/t/369.
+b02-028,Your shipment shipped and is in transit. Tracking code: 778899001122.
+b02-029,Your parcel is en route to you. Tracking number: 99001122334455.
+b02-030,Your order has shipped. Follow it at https://example-company[.]tld/t/741.
+b02-031,Your package is on its way. Tracking ID: PKG-2024-5521.
+b02-032,"Good news, your parcel shipped. Tracking number: 1Z2B4C6D8E0F2G4H."
+b02-033,Your shipment is in transit. Track it at https://example-company[.]tld/t/852.
+b02-034,Your order left the facility. Tracking code: SHIP445566778.
+b02-035,Your parcel is on the way; track with number TRK556677889.
+b02-036,"Hi, your package shipped today. Track at https://example-company[.]tld/t/963."
+b02-037,Your delivery is en route. Tracking number: 11223344556677.
+b02-038,Your shipment has shipped. Follow it with code 1Z3C5D7E9F1G3H5J.
+b02-039,Your parcel is in transit to you. Track here: https://example-company[.]tld/t/159.
+b02-040,Your order is on its way. Tracking ID: PKG-2024-7712.
+b03-001,Reminder: the tax filing deadline is April 15. File online when ready.
+b03-002,"Hi, this is a reminder that your tax return deadline is approaching."
+b03-003,"Tax office: the filing deadline for this year is June 30, 2024."
+b03-004,Reminder: your annual tax filing is due by April 15 this year.
+b03-005,This is a friendly reminder that the tax filing deadline is April 15.
+b03-006,Tax office notice: filing deadline is May 31. No action needed today.
+b03-007,Reminder: individual tax returns are due April 15. File at your convenience.
+b03-008,"Hi, the deadline to file your taxes is April 15, 2024."
+b03-009,Tax office: remember the filing deadline is April 15. Plan ahead.
+b03-010,Reminder: your tax filing deadline this year falls on April 15.
+b03-011,Tax office reminder: the filing deadline is June 30 for this period.
+b03-012,"Hi, just a reminder that the tax filing deadline is April 15."
+b03-013,Tax office: the annual filing deadline is approaching on April 15.
+b03-014,Reminder: tax returns for this year are due by April 15.
+b03-015,This is a reminder from the tax office that filing is due April 15.
+b03-016,"Hi, the tax filing deadline is April 15; file whenever you're ready."
+b03-017,Tax office: your filing deadline is May 31 this year. Mark your calendar.
+b03-018,Reminder: the deadline for tax filing is April 15. No rush today.
+b03-019,Tax office notice: filing deadline for this year is April 15.
+b03-020,"Hi, a reminder that the tax return deadline is April 15."
+b03-021,Tax office: the filing deadline this year is June 30. Please note.
+b03-022,Reminder: individual tax filing is due April 15 this year.
+b03-023,Tax office: filing deadline is April 15; file online at your convenience.
+b03-024,"Hi, just a reminder that your tax filing deadline is April 15."
+b03-025,Tax office reminder: the annual return deadline is April 15.
+b03-026,Reminder: tax filing for this period is due by April 15.
+b03-027,Tax office: the filing deadline is May 31. This is only a reminder.
+b03-028,"Hi, the tax office reminds you the filing deadline is April 15."
+b03-029,Reminder: your annual tax return is due April 15 this year.
+b03-030,Tax office notice: the filing deadline is April 15. No action needed now.
+b03-031,"Hi, a friendly reminder that the tax filing deadline is April 15."
+b03-032,Tax office: remember your filing deadline is June 30 this year.
+b03-033,Reminder: the tax return deadline is April 15; file when convenient.
+b03-034,Tax office: the individual filing deadline is April 15 this year.
+b03-035,"Hi, this is a reminder that the tax filing deadline is April 15."
+b03-036,Tax office reminder: filing is due April 15. Plan accordingly.
+b03-037,Reminder: your tax filing deadline is May 31 this period.
+b03-038,"Tax office: the annual filing deadline is April 15, 2024."
+b03-039,"Hi, just a reminder the tax filing deadline is April 15 this year."
+b03-040,Tax office notice: your filing deadline is April 15. File at your own pace.
+b04-001,Your cloud storage usage this month is 42 GB of 100 GB.
+b04-002,Monthly summary: you are using 18 GB of your 50 GB storage plan.
+b04-003,"Hi, your storage usage for this month is 65 GB of 200 GB."
+b04-004,Cloud storage update: 7.5 GB used out of 15 GB this month.
+b04-005,Your monthly storage summary: 33 GB used of 100 GB available.
+b04-006,This month you have used 12 GB of your 25 GB storage plan.
+b04-007,Storage summary: 88 GB of 200 GB used this month.
+b04-008,"Hi, your cloud usage this month is 4.2 GB of 10 GB."
+b04-009,Monthly report: you are using 51 GB of your 100 GB plan.
+b04-010,Your storage usage summary: 27 GB used out of 50 GB.
+b04-011,Cloud update: this month you used 9 GB of 20 GB storage.
+b04-012,Your monthly storage summary shows 74 GB used of 150 GB.
+b04-013,"Hi, your cloud storage usage is 15 GB of 30 GB this month."
+b04-014,Storage summary for the month: 3.1 GB used of 5 GB.
+b04-015,Your usage this month: 96 GB of 200 GB storage.
+b04-016,Monthly cloud report: 22 GB used out of 100 GB.
+b04-017,"Hi, you have used 8 GB of your 25 GB storage this month."
+b04-018,Storage summary: 45 GB of 75 GB used this month.
+b04-019,Your cloud storage usage summary: 61 GB of 100 GB.
+b04-020,Monthly update: 2.4 GB used of your 15 GB plan.
+b04-021,"Hi, your storage usage this month is 19 GB of 50 GB."
+b04-022,Cloud summary: 130 GB used of 200 GB this month.
+b04-023,Your monthly storage report: 6.8 GB used of 10 GB.
+b04-024,Storage usage this month: 38 GB out of 100 GB.
+b04-025,"Hi, your cloud plan shows 11 GB used of 20 GB this month."
+b04-026,Monthly summary: you have used 55 GB of your 100 GB storage.
+b04-027,Your storage usage report: 1.2 GB of 5 GB used this month.
+b04-028,Cloud update: 84 GB used out of 150 GB this month.
+b04-029,"Hi, this month you are using 29 GB of 50 GB storage."
+b04-030,Your monthly cloud summary: 72 GB used of 100 GB.
+b04-031,Storage summary: 5.6 GB used of your 15 GB plan this month.
+b04-032,"Hi, your usage report shows 16 GB of 30 GB used."
+b04-033,Monthly storage update: 48 GB used out of 75 GB.
+b04-034,Your cloud usage this month is 92 GB of 200 GB.
+b04-035,Storage report: 3.9 GB used of 10 GB this month.
+b04-036,"Hi, you have used 24 GB of your 50 GB cloud storage."
+b04-037,Monthly summary: 67 GB used of your 100 GB plan.
+b04-038,Your storage usage this month is 13 GB of 25 GB.
+b04-039,Cloud update: 106 GB used out of 150 GB this month.
+b04-040,"Hi, your monthly storage summary shows 35 GB used of 100 GB."
+b05-001,Hi! Our spring collection is here — enjoy 15% off this week with code SPRING15.
+b05-002,New arrivals just landed at our shop. Take a look when you have a moment.
+b05-003,Thanks for subscribing! Here's what's new this month at our store.
+b05-004,Our weekend sale starts now — up to 20% off selected items.
+b05-005,"Hi there, our latest catalog is out with fresh picks for the season."
+b05-006,Members only: early access to our new line starts today.
+b05-007,Just a heads-up: our biggest sale of the year begins Friday.
+b05-008,We've restocked your favorite items — come browse anytime.
+b05-009,"Our monthly newsletter is here with news, offers, and a look ahead."
+b05-010,"Hi! Free shipping on all orders this weekend, no code needed."
+b05-011,"New season, new styles — our latest drop is now live online."
+b05-012,Thank you for being a subscriber. Here's a little 10% treat for you.
+b05-013,Our summer sale is live — shop your favorites before they're gone.
+b05-014,"Hi, we've added new colors to our best-selling range."
+b05-015,Just for you: an exclusive preview of next month's collection.
+b05-016,Our store turns ten this week — celebrate with us and save 25%.
+b05-017,"Hi there, our gift guide is out in time for the holidays."
+b05-018,We've refreshed our website — take a look at the new layout.
+b05-019,"This week only: buy one, get one half price on selected items."
+b05-020,Hi! Our autumn edit has arrived with cozy new pieces.
+b05-021,Thanks for subscribing — here's your welcome offer of 10% off.
+b05-022,Our clearance event starts tomorrow with up to 40% off.
+b05-023,"Hi, we've got a special bundle deal on this month's favorites."
+b05-024,New in: limited-edition items now available while stocks last.
+b05-025,Our loyalty members get double points this weekend only.
+b05-026,"Hi there, take a look at our new arrivals in the online shop."
+b05-027,Our holiday opening hours are now posted on the website.
+b05-028,"This month's newsletter: fresh arrivals, tips, and a subscriber perk."
+b05-029,Hi! Our new homeware range launches today — have a browse.
+b05-030,We're celebrating our anniversary with 20% off storewide.
+b05-031,Just dropped: our collaboration collection is now available.
+b05-032,"Hi, our end-of-season sale begins Friday with big savings."
+b05-033,Thanks for being with us — here's an early look at our next sale.
+b05-034,Our latest lookbook is out with styling ideas for the season.
+b05-035,"Hi there, free returns are now available on all online orders."
+b05-036,Our new store in the city center opens this Saturday.
+b05-037,This weekend only: spend over 50 and get a free gift.
+b05-038,Hi! Our back-in-stock alert: your size is available again.
+b05-039,Our monthly roundup is here with our favorite picks for you.
+b05-040,"Hi, we've extended our sale by popular demand — one more week."
+b06-001,IT notice: planned maintenance this Saturday from 8 to 10 PM. Services may be briefly unavailable.
+b06-002,Reminder: servers will undergo maintenance tonight between 11 PM and 1 AM.
+b06-003,"IT department: email will be unavailable during maintenance on Sunday, 6 to 8 AM."
+b06-004,Planned downtime: the intranet will be offline Saturday 9 PM to midnight.
+b06-005,"Hi all, IT maintenance is scheduled for Wednesday from 7 to 9 PM."
+b06-006,"Heads-up: the VPN will have a maintenance window this Friday, 10 PM to midnight."
+b06-007,IT notice: the file server will be updated Saturday 10 PM to 1 AM.
+b06-008,"Reminder: planned maintenance on the HR portal this Sunday, 5 to 7 AM."
+b06-009,"IT department: network maintenance is scheduled Thursday, 8 to 10 PM."
+b06-010,"Please note: the print service will be down for maintenance Friday, 6 to 8 AM."
+b06-011,"Hi team, a maintenance window is planned for the CRM system on Saturday night."
+b06-012,"IT notice: the payroll system will be briefly unavailable Sunday, 4 to 6 AM."
+b06-013,"Reminder: routine server maintenance this Saturday, 9 PM to midnight."
+b06-014,"Planned maintenance: the shared drive will be offline Tuesday, 10 PM to midnight."
+b06-015,"IT department: the Wi-Fi will be upgraded Saturday, 7 to 9 AM."
+b06-016,"Heads-up: the reporting tool will have maintenance Sunday, 6 to 8 AM."
+b06-017,"IT notice: scheduled maintenance on the login portal Thursday, 11 PM to 1 AM."
+b06-018,"Reminder: database maintenance is planned for Saturday, 8 to 11 PM."
+b06-019,"Hi all, the phone system will be unavailable during maintenance Sunday morning."
+b06-020,IT department: planned upgrade of the backup system this Friday night.
+b06-021,"Please note: the wiki will be offline for maintenance Tuesday, 9 to 11 PM."
+b06-022,IT notice: a maintenance window is scheduled for the expense tool on Saturday.
+b06-023,"Reminder: the mail gateway will be updated Sunday, 3 to 5 AM."
+b06-024,"Planned downtime: the project tracker will be offline Wednesday, 10 PM to midnight."
+b06-025,"IT department: network switch maintenance is planned for Saturday, 6 to 8 AM."
+b06-026,Heads-up: the time-tracking system will have maintenance Thursday night.
+b06-027,IT notice: scheduled maintenance on the file-sharing service this weekend.
+b06-028,"Reminder: the meeting-room booking system will be down Sunday, 5 to 7 AM."
+b06-029,"Hi team, server maintenance is planned for Friday, 9 PM to midnight."
+b06-030,"IT department: the internal chat tool will be updated Saturday, 10 PM to 1 AM."
+b06-031,"Please note: planned maintenance on the HR system this Sunday, 6 to 8 AM."
+b06-032,"IT notice: the asset database will be offline Tuesday, 9 to 11 PM."
+b06-033,"Reminder: firewall maintenance is scheduled Saturday, 7 to 9 AM."
+b06-034,Planned maintenance: the reporting dashboard will be down Sunday morning.
+b06-035,"IT department: the customer portal will undergo maintenance Friday, 10 PM to midnight."
+b06-036,"Heads-up: storage maintenance is planned for Saturday, 8 PM to 11 PM."
+b06-037,"IT notice: the calendar service will be updated Sunday, 4 to 6 AM."
+b06-038,Reminder: a maintenance window for the identity service is set for Thursday night.
+b06-039,"Hi all, planned maintenance on the finance system this Saturday, 9 PM to 1 AM."
+b06-040,"IT department: the VPN gateway will be upgraded Sunday, 5 to 7 AM."
+b07-001,"Hi, attached is the supplier invoice for your expected order PO-4471. Let us know if anything looks off."
+b07-002,Please find attached invoice INV-2024-3391 for the order we discussed.
+b07-003,"Supplier invoice attached for order PO-8823, as expected this week."
+b07-004,"Hi team, the invoice for your recent order is attached for your records."
+b07-005,Attached: supplier invoice for the expected delivery arriving Thursday.
+b07-006,Here's the invoice for order PO-5567; payment terms are as agreed.
+b07-007,"Hi, the invoice for your confirmed order is attached for processing."
+b07-008,Please see the attached invoice INV-7712 covering your recent order.
+b07-009,Supplier invoice for PO-9910 is attached; let us know if you need anything.
+b07-010,"Hi, attached is the invoice for the order scheduled to ship Friday."
+b07-011,Invoice INV-2204 for your expected order is attached for your records.
+b07-012,Please find the supplier invoice attached for order PO-6634.
+b07-013,"Hi, the invoice for your recent purchase order is attached here."
+b07-014,Attached is invoice INV-5589 for the expected delivery next week.
+b07-015,"Supplier invoice for PO-1123 is attached, matching the order details."
+b07-016,"Hi team, please find attached the invoice for your confirmed order."
+b07-017,Attached: invoice INV-3345 for the order arriving Monday.
+b07-018,"Here's the supplier invoice for PO-7788, as expected this month."
+b07-019,"Hi, the invoice for your order is attached for your accounting records."
+b07-020,Please see attached invoice INV-9901 for the expected order.
+b07-021,Supplier invoice for PO-4455 is attached; reference is on the document.
+b07-022,"Hi, attached is the invoice covering your recent order PO-6612."
+b07-023,Invoice INV-1178 for the expected delivery is attached for review.
+b07-024,Please find attached the supplier invoice for your confirmed order.
+b07-025,"Hi team, the invoice for order PO-8899 is attached as expected."
+b07-026,Attached: invoice INV-4422 for the order shipping this week.
+b07-027,Supplier invoice for PO-3355 is attached for your records.
+b07-028,"Hi, please see the attached invoice for your recent order."
+b07-029,Attached is invoice INV-6677 for the expected delivery on Friday.
+b07-030,"Here's the supplier invoice for PO-2211, matching your order."
+b07-031,"Hi, the invoice for your expected order is attached for processing."
+b07-032,Please find attached invoice INV-8833 for the order confirmed last week.
+b07-033,Supplier invoice for PO-7744 is attached; details are as agreed.
+b07-034,"Hi team, attached is the invoice for your order PO-5599."
+b07-035,Attached: invoice INV-2244 for the expected shipment this month.
+b07-036,Please see the supplier invoice attached for your recent order.
+b07-037,"Hi, the invoice for order PO-3311 is attached for your records."
+b07-038,Attached is invoice INV-7766 for the expected delivery next Tuesday.
+b07-039,Supplier invoice for PO-9922 is attached as expected this week.
+b07-040,"Hi, please find the attached invoice for your confirmed order PO-1144."
+b08-001,HR notice: the holiday schedule for this year is now available on the intranet.
+b08-002,"Hi all, we've updated the remote work policy; please review it when you can."
+b08-003,HR reminder: the office will be closed on the upcoming public holiday.
+b08-004,New internal policy on expenses has been published; please take a look.
+b08-005,HR update: holiday leave requests should be submitted by the end of the month.
+b08-006,"Hi team, the updated dress code policy is now on the HR portal."
+b08-007,HR notice: the annual holiday calendar has been posted to the intranet.
+b08-008,Please note the new travel policy takes effect next month.
+b08-009,HR reminder: the summer holiday schedule is now confirmed.
+b08-010,"Hi all, a revised leave policy is available for review on the portal."
+b08-011,HR update: office hours will change slightly during the holiday period.
+b08-012,New policy: flexible working guidelines are now in effect. Details on the intranet.
+b08-013,HR notice: the winter holiday schedule has been published.
+b08-014,"Hi team, please review the updated health and safety policy when convenient."
+b08-015,HR reminder: the public holiday next week means the office will be closed.
+b08-016,An updated code of conduct policy is now available on the HR portal.
+b08-017,HR update: the holiday rota for December is now posted.
+b08-018,"Hi all, the new internal communications policy is on the intranet."
+b08-019,HR notice: holiday entitlement details have been updated on the portal.
+b08-020,Please review the revised expenses policy at your earliest convenience.
+b08-021,HR reminder: the office closure dates for the holidays are confirmed.
+b08-022,"Hi team, an updated IT usage policy has been published internally."
+b08-023,HR update: the annual leave carry-over policy has been revised.
+b08-024,New internal policy on meeting etiquette is now available on the portal.
+b08-025,HR notice: the holiday schedule for next quarter is now on the intranet.
+b08-026,"Hi all, please take a moment to review the updated security policy."
+b08-027,HR reminder: the office will close early on the day before the holiday.
+b08-028,An updated parental leave policy is now available on the HR portal.
+b08-029,HR update: the new sustainability policy is published on the intranet.
+b08-030,"Hi team, the holiday closure plan has been posted for your reference."
+b08-031,HR notice: the revised overtime policy takes effect from next month.
+b08-032,Please review the new data handling policy when you have a moment.
+b08-033,HR reminder: holiday leave balances can be checked on the portal.
+b08-034,"Hi all, an updated workplace policy is now available internally."
+b08-035,HR update: the public holiday schedule for next year is now published.
+b08-036,New internal policy: the updated expenses process is on the HR portal.
+b08-037,HR notice: the office holiday hours are now confirmed on the intranet.
+b08-038,"Hi team, please review the refreshed remote work guidelines."
+b08-039,HR update: the annual holiday schedule has been added to the portal.
+b08-040,An updated internal travel policy is now available for review.
+b09-001,Season 3 of your favorite show is now available to stream.
+b09-002,"Hi, the new season of that series you watch just dropped — enjoy!"
+b09-003,New season alert: all episodes of season 2 are now streaming.
+b09-004,Your show's latest season is here and ready to binge.
+b09-005,"Hi there, season 4 is now available on your streaming service."
+b09-006,The new season of your series has arrived — start watching anytime.
+b09-007,Good news: the next season of your show is now streaming.
+b09-008,"Hi, the latest season just landed on the platform for you to enjoy."
+b09-009,Season 5 of your favorite series is now available to watch.
+b09-010,"Your subscribed show returns with a new season, now streaming."
+b09-011,"Hi, all episodes of the new season are available now."
+b09-012,New season available: continue your series from where you left off.
+b09-013,The wait is over — the new season of your show is streaming now.
+b09-014,"Hi there, season 2 of that drama you like is now available."
+b09-015,Your show's new season just arrived — all episodes ready to watch.
+b09-016,Season 6 is now streaming on your service — enjoy the new episodes.
+b09-017,"Hi, the latest season of your favorite series is now available."
+b09-018,New episodes: the full new season is now streaming for you.
+b09-019,Your series returns — the new season is available to stream now.
+b09-020,"Hi there, season 3 just dropped on the platform — happy watching."
+b09-021,"The new season of your show is live now, all episodes available."
+b09-022,"Hi, your favorite series has a new season streaming today."
+b09-023,Season 4 is now available on your streaming service — dive in.
+b09-024,New season now streaming: catch up on your show anytime.
+b09-025,"Hi, the next season of your series is available to watch now."
+b09-026,Your show's latest season just arrived on the platform.
+b09-027,"Season 2 is now streaming, with all new episodes ready."
+b09-028,"Hi there, the new season of that comedy you watch is now available."
+b09-029,New season available now: your series continues on the platform.
+b09-030,"Hi, all episodes of season 3 are now streaming for you."
+b09-031,Your favorite show is back — the new season is streaming now.
+b09-032,New season just landed: start watching your series today.
+b09-033,"Hi, the latest season of your show is now on the platform."
+b09-034,Season 5 is now available — all episodes ready to stream.
+b09-035,"Your series returns with new episodes, now streaming."
+b09-036,"Hi there, the new season is live — enjoy whenever you like."
+b09-037,New season available: continue your show on the streaming service.
+b09-038,"Hi, season 4 of your favorite series just dropped."
+b09-039,"Your show's new season is now streaming, all episodes available."
+b09-040,New episodes are here — the latest season is ready to watch.
+b10-001,"Hi, your delivery has been rescheduled to Thursday between 9 AM and 12 PM as requested."
+b10-002,"Confirmed: your delivery is moved to Saturday, 2 to 5 PM, per your request."
+b10-003,Your reschedule is confirmed — the parcel will arrive Monday afternoon.
+b10-004,"Thanks, we've rescheduled your delivery to Wednesday, 10 AM to 1 PM."
+b10-005,"Delivery rescheduled as requested: new slot is Friday, 1 to 4 PM."
+b10-006,"Hi, your request to move the delivery has been confirmed for Tuesday morning."
+b10-007,"Confirmed: your parcel will now arrive Thursday, 3 to 6 PM."
+b10-008,"Your delivery has been rescheduled to next Monday, 9 AM to 12 PM."
+b10-009,Thanks for your request — the new delivery slot is Saturday morning.
+b10-010,Reschedule confirmed: your order will arrive Friday between 11 AM and 2 PM.
+b10-011,"Hi, we've moved your delivery to Wednesday afternoon as you asked."
+b10-012,"Your new delivery date is confirmed: Tuesday, 8 AM to 11 AM."
+b10-013,"Confirmed: the delivery has been rescheduled to Sunday, 10 AM to 1 PM."
+b10-014,"Thanks, your parcel is now scheduled for Thursday evening, 5 to 8 PM."
+b10-015,"Delivery updated as requested: new slot is Monday, 2 to 5 PM."
+b10-016,"Hi, your reschedule request is confirmed for Friday afternoon."
+b10-017,"Confirmed: your delivery will now arrive Wednesday, 9 AM to 12 PM."
+b10-018,"Your delivery has been moved to Saturday, 11 AM to 2 PM, as requested."
+b10-019,"Thanks for confirming — the new slot is Thursday, 1 to 4 PM."
+b10-020,"Reschedule confirmed: your parcel arrives Tuesday, 3 to 6 PM."
+b10-021,"Hi, we've confirmed your new delivery time for Monday morning."
+b10-022,"Your delivery is rescheduled to Friday, 10 AM to 1 PM, per your request."
+b10-023,Confirmed: the parcel will now arrive Saturday afternoon.
+b10-024,"Thanks, your delivery has been moved to Wednesday, 2 to 5 PM."
+b10-025,"Reschedule confirmed for Sunday, 9 AM to 12 PM, as requested."
+b10-026,"Hi, your new delivery slot is confirmed for Thursday morning."
+b10-027,"Confirmed: your order will arrive Monday, 11 AM to 2 PM."
+b10-028,"Your reschedule request has been processed — new slot is Friday, 3 to 6 PM."
+b10-029,"Thanks, the delivery is now set for Tuesday, 1 to 4 PM."
+b10-030,Reschedule confirmed: your parcel arrives Wednesday morning as requested.
+b10-031,"Hi, we've updated your delivery to Saturday, 8 to 11 AM."
+b10-032,"Confirmed: the new delivery time is Thursday, 4 to 7 PM."
+b10-033,"Your delivery has been rescheduled to Monday afternoon, as you asked."
+b10-034,"Thanks for your request — the parcel now arrives Friday, 9 AM to 12 PM."
+b10-035,"Reschedule confirmed: new slot is Sunday, 2 to 5 PM."
+b10-036,"Hi, your delivery is now confirmed for Tuesday, 10 AM to 1 PM."
+b10-037,"Confirmed: your parcel will arrive Thursday, 1 to 4 PM, as requested."
+b10-038,"Your reschedule is confirmed for Saturday morning, 9 to 12 AM."
+b10-039,"Thanks, we've moved your delivery to Wednesday, 3 to 6 PM."
+b10-040,"Reschedule confirmed: your order arrives Monday, 8 to 11 AM."
+b11-001,Your appointment at the government office is confirmed for March 12 at 10:30 AM.
+b11-002,Confirmed: your visit to the licensing office is on April 3 at 9:00 AM.
+b11-003,"Hi, your appointment is confirmed for Monday, May 6, at 11:15 AM."
+b11-004,Government office: your appointment on June 18 at 2:00 PM is confirmed.
+b11-005,Your scheduled visit is confirmed for July 9 at 9:45 AM.
+b11-006,Confirmed: your appointment at the registry office is August 21 at 1:30 PM.
+b11-007,"Hi, your appointment is booked for September 4 at 10:00 AM."
+b11-008,Government office: your visit on October 15 at 3:15 PM is confirmed.
+b11-009,Your appointment is confirmed for November 7 at 8:30 AM.
+b11-010,Confirmed: your visit to the municipal office is December 2 at 11:00 AM.
+b11-011,"Hi, your appointment at the tax office is confirmed for March 25 at 9:30 AM."
+b11-012,Government office: your appointment on April 17 at 2:45 PM is confirmed.
+b11-013,Your visit is confirmed for May 22 at 10:15 AM.
+b11-014,Confirmed: your appointment at the passport office is June 5 at 1:00 PM.
+b11-015,"Hi, your scheduled appointment is confirmed for July 19 at 9:00 AM."
+b11-016,Government office: your visit on August 8 at 11:30 AM is confirmed.
+b11-017,Your appointment is booked for September 16 at 3:00 PM.
+b11-018,Confirmed: your visit to the records office is October 3 at 10:45 AM.
+b11-019,"Hi, your appointment at the benefits office is November 21 at 1:15 PM."
+b11-020,Government office: your visit on December 9 at 8:45 AM is confirmed.
+b11-021,Your appointment is confirmed for January 14 at 2:30 PM.
+b11-022,Confirmed: your visit to the housing office is February 6 at 9:15 AM.
+b11-023,"Hi, your appointment at the civil registry is March 3 at 10:00 AM."
+b11-024,Government office: your visit on April 28 at 3:30 PM is confirmed.
+b11-025,Your appointment is booked for May 13 at 11:45 AM.
+b11-026,Confirmed: your visit to the immigration office is June 24 at 1:00 PM.
+b11-027,"Hi, your appointment is confirmed for July 2 at 8:15 AM."
+b11-028,Government office: your visit on August 19 at 2:00 PM is confirmed.
+b11-029,Your appointment is confirmed for September 30 at 10:30 AM.
+b11-030,Confirmed: your visit to the motor office is October 22 at 9:00 AM.
+b11-031,"Hi, your appointment at the social services office is November 11 at 1:45 PM."
+b11-032,Government office: your visit on December 16 at 3:15 PM is confirmed.
+b11-033,Your appointment is booked for January 8 at 9:30 AM.
+b11-034,Confirmed: your visit to the planning office is February 20 at 11:00 AM.
+b11-035,"Hi, your appointment is confirmed for March 17 at 2:15 PM."
+b11-036,Government office: your visit on April 9 at 10:00 AM is confirmed.
+b11-037,Your appointment is confirmed for May 27 at 1:30 PM.
+b11-038,Confirmed: your visit to the licensing office is June 11 at 8:45 AM.
+b11-039,"Hi, your appointment at the tax office is confirmed for July 23 at 3:00 PM."
+b11-040,Government office: your visit on August 14 at 11:15 AM is confirmed.
+b12-001,Receipt: your card payment of 24.50 at Green Grocer was approved. Thanks!
+b12-002,"Hi, your purchase of 12.99 at Corner Cafe was paid by card. Thank you."
+b12-003,Card payment confirmed: 56.00 at Book Haven. Receipt available in the app.
+b12-004,Thanks for your purchase — 8.75 was charged to your card at City Pharmacy.
+b12-005,Receipt: your card was charged 42.30 at Northside Deli today.
+b12-006,"Hi, your payment of 15.20 at Metro Coffee was successful."
+b12-007,Card payment approved: 89.99 at Tech Corner. Thanks for shopping.
+b12-008,Receipt: 33.40 paid by card at Riverside Market. Have a good day.
+b12-009,Thanks! Your card payment of 6.50 at the bakery went through.
+b12-010,"Hi, a card payment of 120.00 at Home Supplies was approved."
+b12-011,Receipt: your purchase of 19.99 at Sports Store was paid by card.
+b12-012,Card payment confirmed: 74.25 at Family Diner. Thank you.
+b12-013,Thanks for your purchase — 27.80 was charged at City Books today.
+b12-014,"Hi, your card payment of 9.99 at Stream Plus was successful."
+b12-015,Receipt: 64.10 paid by card at Garden Center. Thanks for visiting.
+b12-016,Card payment approved: 18.60 at Corner Deli. Have a nice day.
+b12-017,Thanks! Your payment of 250.00 at Furniture World went through.
+b12-018,"Hi, a card payment of 3.75 at Vending Co was approved."
+b12-019,Receipt: your purchase of 47.30 at Outdoor Gear was paid by card.
+b12-020,Card payment confirmed: 21.15 at Tea House. Thank you.
+b12-021,Thanks for your purchase — 110.00 was charged at Appliance Store.
+b12-022,"Hi, your card payment of 5.60 at Corner Store was successful."
+b12-023,Receipt: 36.75 paid by card at Pet Supplies. Thanks for shopping.
+b12-024,Card payment approved: 14.40 at Sandwich Bar. Have a good day.
+b12-025,Thanks! Your payment of 79.99 at Shoe Shop went through.
+b12-026,"Hi, a card payment of 22.00 at Nail Salon was approved."
+b12-027,Receipt: your purchase of 8.20 at Newsstand was paid by card.
+b12-028,Card payment confirmed: 95.50 at Electronics Hub. Thank you.
+b12-029,Thanks for your purchase — 41.60 was charged at Bike Store.
+b12-030,"Hi, your card payment of 17.85 at Sushi Bar was successful."
+b12-031,Receipt: 52.00 paid by card at Home Decor. Thanks for visiting.
+b12-032,Card payment approved: 29.99 at Toy Shop. Have a nice day.
+b12-033,Thanks! Your payment of 13.25 at Coffee Roasters went through.
+b12-034,"Hi, a card payment of 68.40 at Clothing Co was approved."
+b12-035,Receipt: your purchase of 7.10 at Fruit Stand was paid by card.
+b12-036,Card payment confirmed: 140.00 at Travel Agency. Thank you.
+b12-037,Thanks for your purchase — 34.95 was charged at Hardware Store.
+b12-038,"Hi, your card payment of 11.50 at Juice Bar was successful."
+b12-039,Receipt: 83.20 paid by card at Music Shop. Thanks for shopping.
+b12-040,Card payment approved: 26.70 at Stationery Store. Have a good day.
+b13-001,"Hi, here's the document for our 10 AM meeting: https://example-company[.]tld/t/123"
+b13-002,Sharing the agenda for tomorrow's call: https://example-company[.]tld/t/456
+b13-003,Here's the deck for our meeting at 2 PM: https://example-company[.]tld/t/789
+b13-004,"Hi team, the notes from today's meeting are here: https://example-company[.]tld/t/321"
+b13-005,Link to the project doc for our sync: https://example-company[.]tld/t/654
+b13-006,Here's the file we'll review in the meeting: https://example-company[.]tld/t/987
+b13-007,"Hi, the meeting link and agenda are here: https://example-company[.]tld/t/147"
+b13-008,Sharing the spreadsheet for our 3 PM discussion: https://example-company[.]tld/t/258
+b13-009,Here's the doc for our catch-up later: https://example-company[.]tld/t/369
+b13-010,"Hi, I've shared the meeting materials here: https://example-company[.]tld/t/741"
+b13-011,Link to the presentation for our meeting: https://example-company[.]tld/t/852
+b13-012,Here's the shared doc we'll use in the call: https://example-company[.]tld/t/963
+b13-013,"Hi team, the meeting minutes are here: https://example-company[.]tld/t/159"
+b13-014,Sharing the report for our 11 AM meeting: https://example-company[.]tld/t/357
+b13-015,Here's the link to the meeting notes: https://example-company[.]tld/t/951
+b13-016,"Hi, the doc for our review session is here: https://example-company[.]tld/t/753"
+b13-017,Link to the shared file for tomorrow's meeting: https://example-company[.]tld/t/486
+b13-018,Here's the agenda doc for our sync: https://example-company[.]tld/t/624
+b13-019,"Hi, I've put the meeting materials here: https://example-company[.]tld/t/835"
+b13-020,Sharing the doc we'll go through at 4 PM: https://example-company[.]tld/t/297
+b13-021,Here's the link to the project brief for our meeting: https://example-company[.]tld/t/618
+b13-022,"Hi team, the shared notes for the call are here: https://example-company[.]tld/t/529"
+b13-023,"Link to the meeting doc, see you at 9: https://example-company[.]tld/t/814"
+b13-024,Here's the file for our discussion this afternoon: https://example-company[.]tld/t/372
+b13-025,"Hi, sharing the doc for our 1 PM meeting: https://example-company[.]tld/t/946"
+b13-026,Link to the spreadsheet we'll review: https://example-company[.]tld/t/283
+b13-027,Here's the meeting agenda and notes: https://example-company[.]tld/t/715
+b13-028,"Hi, the presentation for our meeting is here: https://example-company[.]tld/t/468"
+b13-029,Sharing the doc for our weekly sync: https://example-company[.]tld/t/591
+b13-030,Here's the link to the meeting materials: https://example-company[.]tld/t/837
+b13-031,"Hi team, the doc for our 10:30 meeting is here: https://example-company[.]tld/t/264"
+b13-032,Link to the shared file for our call: https://example-company[.]tld/t/749
+b13-033,Here's the notes doc for our meeting later: https://example-company[.]tld/t/382
+b13-034,"Hi, I've shared the agenda here: https://example-company[.]tld/t/615"
+b13-035,Sharing the deck for our 2:30 meeting: https://example-company[.]tld/t/928
+b13-036,Here's the link to the project doc for our sync: https://example-company[.]tld/t/173
+b13-037,"Hi, the meeting notes and next steps are here: https://example-company[.]tld/t/546"
+b13-038,Link to the file we'll use in tomorrow's meeting: https://example-company[.]tld/t/891
+b13-039,Here's the shared doc for our discussion: https://example-company[.]tld/t/427
+b13-040,"Hi team, the meeting materials are here: https://example-company[.]tld/t/673"
+b14-001,Your electricity bill of 64.20 has been paid by direct debit. No action needed.
+b14-002,"Hi, your water bill was paid automatically by direct debit today."
+b14-003,"Utility bill issued: 48.75 for gas, paid by direct debit. Nothing to do."
+b14-004,Your monthly electricity bill of 72.10 was paid by direct debit.
+b14-005,"Hi, your broadband bill of 39.99 has been paid by direct debit."
+b14-006,Utility notice: your bill of 55.30 was paid automatically. No action needed.
+b14-007,Your gas bill of 81.40 was paid by direct debit as usual.
+b14-008,"Hi, your water bill of 33.60 has been paid by direct debit."
+b14-009,"Utility bill issued: 90.15 for electricity, paid by direct debit."
+b14-010,Your bill of 29.50 was paid by direct debit; no action required.
+b14-011,"Hi, your monthly utility bill of 67.80 was paid automatically."
+b14-012,Your electricity bill of 74.25 has been paid by direct debit today.
+b14-013,Utility notice: your gas bill of 58.90 was paid by direct debit.
+b14-014,"Hi, your water bill of 41.30 has been paid automatically. No action needed."
+b14-015,Your broadband bill of 44.99 was paid by direct debit as scheduled.
+b14-016,"Utility bill issued: 86.70 for electricity, paid by direct debit."
+b14-017,"Hi, your bill of 52.40 was paid automatically by direct debit."
+b14-018,Your gas bill of 63.15 has been paid by direct debit. Nothing to do.
+b14-019,Utility notice: your water bill of 37.85 was paid by direct debit.
+b14-020,"Hi, your monthly electricity bill of 79.60 was paid automatically."
+b14-021,Your broadband bill of 35.00 has been paid by direct debit.
+b14-022,"Utility bill issued: 91.20 for gas, paid by direct debit."
+b14-023,"Hi, your bill of 46.50 was paid by direct debit. No action needed."
+b14-024,Your water bill of 28.75 has been paid by direct debit today.
+b14-025,Utility notice: your electricity bill of 69.30 was paid automatically.
+b14-026,"Hi, your gas bill of 57.10 has been paid by direct debit."
+b14-027,Your monthly utility bill of 83.45 was paid by direct debit.
+b14-028,"Utility bill issued: 40.60 for water, paid by direct debit."
+b14-029,"Hi, your electricity bill of 76.90 was paid automatically. No action needed."
+b14-030,Your broadband bill of 42.00 has been paid by direct debit.
+b14-031,Utility notice: your gas bill of 61.75 was paid by direct debit.
+b14-032,"Hi, your water bill of 34.20 was paid automatically today."
+b14-033,Your monthly electricity bill of 88.10 was paid by direct debit.
+b14-034,"Utility bill issued: 49.95 for gas, paid by direct debit."
+b14-035,"Hi, your bill of 53.60 has been paid by direct debit. Nothing to do."
+b14-036,Your water bill of 31.40 was paid by direct debit as scheduled.
+b14-037,Utility notice: your broadband bill of 38.50 was paid automatically.
+b14-038,"Hi, your electricity bill of 71.25 has been paid by direct debit."
+b14-039,Your gas bill of 66.80 was paid by direct debit. No action needed.
+b14-040,"Utility bill issued: 45.30 for water, paid by direct debit."
+b15-001,Thank you for your generous donation last month — it truly makes a difference.
+b15-002,"Hi, thanks so much for supporting our cause. Your donation helps us continue."
+b15-003,We're grateful for your recent donation. Thank you for your kindness.
+b15-004,Thank you for your past donation — your support means the world to us.
+b15-005,"Hi, a heartfelt thank-you for your donation. It goes a long way."
+b15-006,Your generosity helps us do more. Thank you for your recent gift.
+b15-007,Thank you for donating to our charity — we couldn't do it without you.
+b15-008,"Hi, we're so grateful for your support. Thank you for your donation."
+b15-009,Thanks for your kind donation last quarter — it's making an impact.
+b15-010,We appreciate your generosity. Thank you for supporting our work.
+b15-011,"Hi, thank you for your past gift. Your support keeps our programs running."
+b15-012,A big thank-you for your recent donation — we're truly grateful.
+b15-013,Your donation means a lot to those we serve. Thank you.
+b15-014,"Hi, thanks for your continued support and your recent donation."
+b15-015,We're grateful for your kindness. Thank you for donating to our cause.
+b15-016,Thank you for your generous gift — it helps us help others.
+b15-017,"Hi, a warm thank-you for your donation last month. We appreciate you."
+b15-018,Your support makes our work possible. Thank you for your past donation.
+b15-019,Thank you for donating — your generosity inspires us every day.
+b15-020,"Hi, we're thankful for your recent contribution. It really helps."
+b15-021,Thanks so much for your past donation and your ongoing support.
+b15-022,Your gift makes a real difference. Thank you for your generosity.
+b15-023,"Hi, thank you for supporting our charity with your recent donation."
+b15-024,We're grateful for your donation — thank you for being part of our mission.
+b15-025,Thank you for your kind support. Your past donation is much appreciated.
+b15-026,"Hi, a sincere thank-you for your donation. It means a great deal."
+b15-027,Your generosity helps us continue our work. Thank you so much.
+b15-028,Thanks for your recent gift — we're truly grateful for your support.
+b15-029,"Hi, thank you for donating to our cause. Your kindness matters."
+b15-030,We appreciate your past donation more than words can say. Thank you.
+b15-031,Thank you for your support — your donation helps us make progress.
+b15-032,"Hi, we're so thankful for your generosity and your recent donation."
+b15-033,Your donation is appreciated. Thank you for supporting our charity.
+b15-034,Thanks a lot for your past gift — it's put to good use.
+b15-035,"Hi, a big thank-you for your donation and your continued kindness."
+b15-036,We're grateful for your contribution. Thank you for your generosity.
+b15-037,Thank you for your recent donation — your support keeps us going.
+b15-038,"Hi, thanks for your past donation. We truly appreciate your kindness."
+b15-039,Your generosity means so much. Thank you for supporting our work.
+b15-040,Thank you for your donation — we're grateful for supporters like you.
+b16-001,"Hi, we'd like to invite you to an interview on March 14 at 10 AM. Does that work?"
+b16-002,Congratulations — you've been selected for an interview. Are you available Tuesday at 2 PM?
+b16-003,We're pleased to invite you for an interview next Monday at 11 AM.
+b16-004,"Hi, thanks for applying. We'd like to schedule an interview; does Thursday work?"
+b16-005,Interview invitation: would Wednesday at 3 PM suit you for a chat?
+b16-006,"Hi, we were impressed by your application and would like to meet. How's Friday at 9 AM?"
+b16-007,You're invited to an interview on April 2 at 1 PM. Please let us know if that suits.
+b16-008,"Hi, we'd love to invite you for an interview. Are you free Thursday at 10 AM?"
+b16-009,Interview invitation: our team would like to meet you on Monday at 4 PM.
+b16-010,"Hi, thanks for your interest. Could you come in for an interview Tuesday at 11 AM?"
+b16-011,We'd like to invite you to interview on March 21 at 9:30 AM. Does that work?
+b16-012,"Hi, your application stood out. Are you available for an interview Friday at 2 PM?"
+b16-013,Interview invitation: would next Wednesday at 10 AM be convenient?
+b16-014,"Hi, we'd like to meet you for an interview. Is Monday at 3 PM possible?"
+b16-015,You're invited to interview on April 9 at 11:30 AM. Please confirm if it suits.
+b16-016,"Hi, thanks for applying. We'd like to schedule a chat — does Thursday at 1 PM work?"
+b16-017,Interview invitation: could you join us on Tuesday at 9 AM?
+b16-018,"Hi, we're pleased to invite you to an interview next Friday at 10 AM."
+b16-019,Would Wednesday at 2:30 PM work for an interview with our team?
+b16-020,"Hi, your profile caught our eye. Are you free for an interview Monday at 11 AM?"
+b16-021,Interview invitation: we'd like to meet on April 16 at 3 PM. Does that suit?
+b16-022,"Hi, thanks for your application. Could we schedule an interview for Thursday at 10 AM?"
+b16-023,You're invited to interview on March 28 at 1:30 PM. Let us know if that works.
+b16-024,"Hi, we'd like to invite you for a chat. Is Tuesday at 4 PM convenient?"
+b16-025,Interview invitation: would Friday at 9:30 AM work for you?
+b16-026,"Hi, we were impressed and would like to meet. Does Monday at 2 PM suit?"
+b16-027,You're invited to an interview on April 23 at 11 AM. Please confirm availability.
+b16-028,"Hi, thanks for applying. Are you available for an interview Wednesday at 10 AM?"
+b16-029,Interview invitation: could you join us Thursday at 3 PM?
+b16-030,"Hi, we'd love to schedule an interview. Would Friday at 1 PM work?"
+b16-031,You're invited to interview on May 7 at 9 AM. Does that suit you?
+b16-032,"Hi, your application looks great. Could we meet Monday at 10:30 AM?"
+b16-033,Interview invitation: would Tuesday at 2 PM be convenient for you?
+b16-034,"Hi, thanks for your interest. We'd like to interview you Thursday at 11 AM."
+b16-035,You're invited to an interview on May 14 at 3:30 PM. Let us know if it works.
+b16-036,"Hi, we'd like to meet for an interview. Is Wednesday at 9 AM possible?"
+b16-037,Interview invitation: could you come in Friday at 2:30 PM?
+b16-038,"Hi, thanks for applying. Are you free for an interview Monday at 1 PM?"
+b16-039,You're invited to interview on May 21 at 10 AM. Please confirm if that suits.
+b16-040,"Hi, we'd love to chat. Would Thursday at 4 PM work for an interview?"
+b17-001,"New login to your account from a Chrome browser on Windows. If this was you, ignore this message."
+b17-002,"We noticed a sign-in from a new device. If this was you, no action is needed."
+b17-003,"Hi, your account was accessed from a new phone. If this was you, ignore this."
+b17-004,"A login from a new device was detected. If this was you, you can ignore this notice."
+b17-005,"New sign-in from Firefox on macOS. If this was you, no action required."
+b17-006,"Your account was signed in from a new laptop. If this was you, ignore this message."
+b17-007,"Hi, we saw a login from a new tablet. If this was you, you're all set."
+b17-008,"New device login detected from Safari on iPhone. If this was you, ignore."
+b17-009,"A sign-in from a new browser was noticed. If this was you, no action needed."
+b17-010,"Hi, your account was accessed from a new device in another city. If this was you, ignore."
+b17-011,"New login from the mobile app on a new phone. If this was you, ignore this."
+b17-012,"We detected a sign-in from a new computer. If this was you, no action is required."
+b17-013,"Hi, a login from a new device was recorded. If this was you, you can ignore it."
+b17-014,"New sign-in from Edge on Windows detected. If this was you, ignore this notice."
+b17-015,"Your account was accessed from a new browser. If this was you, no action needed."
+b17-016,"Hi, we noticed a login from a new device. If this was you, ignore this message."
+b17-017,"A new device signed in to your account. If this was you, you're good to go."
+b17-018,"New login detected from Chrome on Android. If this was you, ignore this."
+b17-019,"Hi, your account was signed in from a new tablet. If this was you, no action needed."
+b17-020,"We saw a sign-in from a new laptop. If this was you, ignore this notice."
+b17-021,"New login from Safari on iPad detected. If this was you, ignore this message."
+b17-022,"Hi, a sign-in from a new device was noticed. If this was you, you can ignore it."
+b17-023,"Your account was accessed from a new phone. If this was you, no action required."
+b17-024,"New device login from Firefox on Linux. If this was you, ignore this."
+b17-025,"Hi, we detected a login from a new computer. If this was you, all good."
+b17-026,"A sign-in from a new browser was recorded. If this was you, ignore this notice."
+b17-027,"New login to your account from a new device. If this was you, no action needed."
+b17-028,"Hi, your account was accessed from a new tablet. If this was you, ignore this."
+b17-029,"We noticed a sign-in from a new phone. If this was you, you can ignore it."
+b17-030,"New login detected from Edge on Windows. If this was you, ignore this message."
+b17-031,"Hi, a login from a new laptop was detected. If this was you, no action required."
+b17-032,"Your account was signed in from a new device. If this was you, ignore this notice."
+b17-033,"New sign-in from Chrome on macOS. If this was you, you're all set."
+b17-034,"Hi, we saw a login from a new browser. If this was you, ignore this message."
+b17-035,"A new device accessed your account. If this was you, no action needed."
+b17-036,"New login from Safari on iPhone detected. If this was you, ignore this."
+b17-037,"Hi, your account was accessed from a new computer. If this was you, ignore this notice."
+b17-038,"We detected a sign-in from a new tablet. If this was you, no action required."
+b17-039,"New login to your account from a new phone. If this was you, ignore this."
+b17-040,"Hi, a sign-in from a new device was recorded. If this was you, you can ignore it."
+b18-001,"Hey, are we still on for dinner Friday at 7? Let me know!"
+b18-002,"Hi mom, just checking in — how are you doing this week?"
+b18-003,Can you pick up some milk on the way home? Thanks!
+b18-004,"Hey, want to grab coffee tomorrow morning around 10?"
+b18-005,"Just landed, will call you once I get to the hotel."
+b18-006,"Hi, reminder about grandma's birthday lunch on Sunday at noon."
+b18-007,"Hey, did you remember we have the dentist appointment Thursday?"
+b18-008,"Running about ten minutes late, see you soon!"
+b18-009,"Hi, are you free for a quick call later this afternoon?"
+b18-010,"Hey, I booked the tickets for Saturday — excited!"
+b18-011,Can you send me the recipe when you get a chance? Thanks!
+b18-012,"Hi, just a reminder to water the plants while I'm away."
+b18-013,"Hey, want to go for a walk after work today?"
+b18-014,"Thanks for last night, had a great time! Let's do it again soon."
+b18-015,"Hi, I'll be home around 6, can you start dinner?"
+b18-016,"Hey, do you have a minute to chat about the weekend plans?"
+b18-017,Just checking — did you get my last message about the party?
+b18-018,"Hi, reminder that we're meeting at the park at 3 on Saturday."
+b18-019,"Hey, can you bring the charger tomorrow? Forgot mine."
+b18-020,Happy birthday! Hope you have a wonderful day.
+b18-021,"Hi, are we still meeting for lunch at noon tomorrow?"
+b18-022,"Hey, I'm at the store — need anything else?"
+b18-023,Just a reminder about the family video call tonight at 8.
+b18-024,"Hi, can you let the dog out later? I'll be back late."
+b18-025,"Hey, want to catch a movie this weekend?"
+b18-026,"Thanks for helping me move, really appreciate it!"
+b18-027,"Hi, I left the keys on the counter for you."
+b18-028,"Hey, are you coming to the barbecue on Sunday?"
+b18-029,"Just got your message, will call you back in a bit."
+b18-030,"Hi, reminder to pick up the kids at 4 today."
+b18-031,"Hey, do you want to split a pizza tonight?"
+b18-032,"Thanks for the lift this morning, saved me a lot of time!"
+b18-033,"Hi, I'm heading out now, see you at the cafe."
+b18-034,"Hey, can we reschedule to Saturday instead? Something came up."
+b18-035,Just a quick reminder about our run tomorrow at 7 AM.
+b18-036,"Hi, did you book the restaurant for Friday yet?"
+b18-037,"Hey, I made too much soup — want some?"
+b18-038,"Thanks for the birthday wishes, means a lot!"
+b18-039,"Hi, I'll grab the groceries on my way, anything specific you want?"
+b18-040,"Hey, let me know when you're free to plan the trip."

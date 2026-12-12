@@ -1,0 +1,3793 @@
+scenario_id,subject,body
+b01-001,Votre relevé de janvier est disponible,"Bonjour,
+
+Votre relevé de compte pour le mois de janvier est désormais consultable dans votre espace client. Vous pouvez le télécharger quand vous le souhaitez.
+
+Vos relevés restent accessibles pendant 12 mois.
+
+Cordialement,
+Banque du Nord"
+b01-002,Relevé de mars disponible,"Cher client,
+
+Nous vous informons que votre relevé de compte pour le mois de mars a été émis et est prêt à consulter dans l'application.
+
+Vous n'avez rien à faire ; ce message est purement informatif.
+
+Bien à vous,
+Crédit Rivière"
+b01-003,Votre e-relevé est arrivé,"Bonjour Sam,
+
+Votre dernier e-relevé a été ajouté à votre messagerie sécurisée. Rendez-vous sur https://example-banque[.]tld/releves pour le consulter ou l'enregistrer.
+
+Merci d'avoir choisi la facturation sans papier.
+
+Banque Rivière"
+b01-004,Relevé du compte se terminant par 4821,"Bonjour,
+
+Votre relevé pour le compte se terminant par 4821 est disponible. Il couvre les opérations du 1er au 31 mars.
+
+Vous pouvez aussi l'exporter en PDF depuis l'onglet Documents.
+
+Cordialement,
+Épargne du Port"
+b01-005,Votre récapitulatif trimestriel est prêt,"Cher client,
+
+Votre récapitulatif trimestriel a été préparé et est consultable en ligne à votre convenance.
+
+Aucune action n'est requise.
+
+Veuillez agréer nos salutations,
+Banque de la Prairie"
+b01-006,Un nouveau relevé a été déposé,"Bonjour,
+
+Un nouveau relevé a été déposé dans votre espace. Connectez-vous quand cela vous convient pour le consulter.
+
+Pour rappel, nous ne vous demanderons jamais votre code par e-mail.
+
+Merci,
+Banque de la Ville"
+b01-007,Votre relevé de février est disponible,"Bonjour Priya,
+
+Votre relevé de février est arrivé. Si une opération vous paraît inhabituelle, n'hésitez pas à nous contacter.
+
+Cordialement,
+Banque du Nord"
+b01-008,Avis de relevé mensuel,"Cher client,
+
+Votre relevé mensuel est prêt. Nous sommes passés au tout numérique : pensez à consulter l'application plutôt que votre boîte aux lettres.
+
+Vos documents restent disponibles un an.
+
+Bien à vous,
+Épargne Unie"
+b01-009,Votre relevé d'épargne est prêt,"Bonjour,
+
+Le relevé de votre livret d'épargne est désormais consultable. Il est fourni à titre d'archive ; aucun paiement n'est dû.
+
+Merci de votre confiance.
+
+Banque du Lac"
+b01-010,Relevé disponible pour votre compte joint,"Bonjour,
+
+Votre relevé de compte joint pour avril est prêt. Chaque titulaire peut le consulter depuis l'onglet Documents.
+
+Cordialement,
+Banque du Port"
+b01-011,Votre e-relevé de mai est déposé,"Cher client,
+
+Votre e-relevé de mai a été déposé dans votre centre de messages sécurisé. Rien à faire — il s'agit d'une simple notification.
+
+Cordialement,
+Banque Rivière"
+b01-012,Votre récapitulatif du trimestre,"Bonjour,
+
+Votre récapitulatif du trimestre est prêt à télécharger sur https://example-banque[.]tld/docs.
+
+Les récapitulatifs de retraite et d'épargne figurent au même endroit.
+
+Merci,
+Banque de la Prairie"
+b01-013,Relevé de compte professionnel prêt,"Bonjour,
+
+Votre relevé de compte professionnel est en ligne. Vous pouvez effectuer le rapprochement à votre rythme ; la liste complète des opérations y figure.
+
+Bien cordialement,
+Banque Pro de la Ville"
+b01-014,Votre relevé pour la période au 30 avril,"Cher client,
+
+Votre relevé pour la période se terminant le 30 avril est prêt. Soldes et opérations y sont indiqués.
+
+Bien à vous,
+Banque du Nord"
+b01-015,Les relevés sans papier sont activés,"Bonjour Tom,
+
+Bonne nouvelle — les relevés sans papier sont désormais activés sur votre compte, et le premier est prêt.
+
+Vous pouvez revenir au courrier à tout moment dans les paramètres.
+
+Banque Unie"
+b01-016,Votre relevé de fin de mois est en ligne,"Bonjour,
+
+Votre relevé de fin de mois est en ligne. Vous en recevrez un chaque mois, sauf désactivation.
+
+Cordialement,
+Épargne du Port"
+b01-017,Relevé prêt — compte •9033,"Cher client,
+
+Votre relevé pour le compte •9033 est prêt. Rendez-vous sur https://example-banque[.]tld/t/releve pour en télécharger une copie.
+
+Merci,
+Banque du Lac"
+b01-018,Votre relevé de carte est disponible,"Bonjour,
+
+Votre relevé de carte est prêt à consulter. Le montant minimum dû et la date d'échéance, le cas échéant, y figurent.
+
+Merci de le vérifier à votre convenance.
+
+Banque de la Ville"
+b01-019,Votre relevé de juin est prêt,"Bonjour,
+
+Nous vous informons que votre relevé du mois a été ajouté à votre messagerie sécurisée. Aucune action n'est nécessaire.
+
+Bien à vous,
+Banque de la Prairie"
+b01-020,Avis de relevé — compte courant,"Cher client,
+
+Votre relevé de compte courant est prêt. Nous sommes à votre disposition si quelque chose n'est pas clair.
+
+Cordialement,
+Banque du Nord"
+b01-021,Votre dernier relevé — consultation en ligne,"Bonjour,
+
+Votre dernier relevé est consultable en ligne. Conservez-le pour votre budget si cela vous est utile.
+
+Merci,
+Banque Rivière"
+b01-022,Mise à jour Documents : nouveau relevé,"Bonjour,
+
+Un nouveau document figure dans votre messagerie : votre relevé mensuel. Consultez-le à tout moment dans l'application.
+
+Cordialement,
+Épargne Unie"
+b01-023,Votre historique de relevés est mis à jour,"Cher client,
+
+Votre historique de relevés a été mis à jour avec le document de ce mois. Vous pouvez consulter 24 mois sur https://example-banque[.]tld/releves.
+
+Bien à vous,
+Banque du Port"
+b01-024,Votre relevé de prêt est prêt,"Bonjour,
+
+Votre relevé annuel de prêt immobilier est désormais consultable. Il récapitule les paiements et le solde restant.
+
+Aucune action n'est requise.
+
+Prêts du Lac"
+b01-025,Votre relevé est prêt à télécharger,"Bonjour,
+
+Votre relevé est prêt à télécharger au format PDF depuis l'onglet Documents, quand vous le souhaitez.
+
+Cordialement,
+Banque de la Ville"
+b01-026,Relevé disponible — épargne jointe,"Chers clients,
+
+Votre relevé d'épargne joint est disponible. Il est fourni à titre d'archive ; rien à régler.
+
+Cordialement,
+Banque de la Prairie"
+b01-027,Avis de relevé d'avril,"Bonjour,
+
+Votre relevé d'avril est prêt. Nous vous préviendrons à chaque nouveau relevé disponible.
+
+Merci,
+Banque du Nord"
+b01-028,Votre relevé de mars a été déposé,"Bonjour,
+
+Votre relevé de mars a été déposé sur votre compte. Aucun problème de connexion n'a été signalé aujourd'hui.
+
+Banque Rivière"
+b01-029,Votre relevé de carte de crédit est prêt,"Cher client,
+
+Votre relevé de carte de crédit est prêt à consulter. Prenez un instant pour vérifier les opérations quand cela vous arrange.
+
+Bien à vous,
+Crédit Uni"
+b01-030,Votre relevé est désormais en ligne,"Bonjour,
+
+Votre relevé est désormais consultable en ligne. Les relevés restent accessibles 12 mois après leur émission.
+
+Cordialement,
+Banque du Port"
+b01-031,Votre récapitulatif mensuel est arrivé,"Bonjour,
+
+Votre récapitulatif mensuel est arrivé dans votre messagerie sécurisée. Connectez-vous à votre convenance pour le consulter.
+
+Merci,
+Banque du Lac"
+b01-032,Relevé prêt — compte se terminant par 4821,"Cher client,
+
+Le relevé du compte se terminant par 4821 est prêt. La facturation sans papier est activée, donc rien à régler ici.
+
+Banque de la Ville"
+b01-033,Votre e-relevé de juin,"Bonjour,
+
+Votre e-relevé de juin a été ajouté à votre messagerie. Profitez de la simplicité du sans-papier.
+
+Bien à vous,
+Banque de la Prairie"
+b01-034,Votre relevé de mai,"Bonjour,
+
+Votre relevé de compte pour mai est désormais disponible. Merci de votre confiance.
+
+Cordialement,
+Banque du Nord"
+b01-035,Votre relevé est prêt à consulter,"Cher client,
+
+Nous vous rappelons que votre relevé est prêt à consulter dans l'application mobile, section Documents.
+
+Cordialement,
+Banque Rivière"
+b01-036,Relevé disponible — livret,"Bonjour,
+
+Votre relevé de livret est disponible. Il récapitule les versements et intérêts de la période. Aucune action n'est nécessaire.
+
+Épargne Unie"
+b01-037,Votre e-relevé de février,"Bonjour,
+
+Votre e-relevé de février est prêt. Vous pouvez le consulter ou le télécharger sur https://example-banque[.]tld/releves.
+
+Merci,
+Banque du Port"
+b01-038,Avis de relevé — votre compte courant,"Cher client,
+
+Votre relevé de compte courant est prêt. Les opérations du mois y sont toutes détaillées.
+
+Bien à vous,
+Banque du Lac"
+b01-039,Votre relevé trimestriel est en ligne,"Bonjour,
+
+Votre relevé trimestriel est désormais en ligne. Nous continuerons de vous avertir à chaque nouveau relevé.
+
+Cordialement,
+Banque de la Ville"
+b01-040,Votre relevé du mois est prêt,"Bonjour,
+
+Votre relevé du mois est prêt à consulter. Vous n'avez rien à faire ; il est là pour vos archives.
+
+Cordialement,
+Banque de la Prairie"
+b02-001,Votre commande a été expédiée,"Bonjour,
+
+Bonne nouvelle — votre commande n°51820 a été expédiée ! Vous pouvez la suivre à tout moment sur https://example-colis[.]tld/t/7Y3K9.
+
+Livraison estimée : mardi.
+
+Merci de votre achat,
+Harbour Goods"
+b02-002,Votre colis est en route,"Bonjour,
+
+Votre colis a quitté notre dépôt et est en route vers vous. Votre numéro de suivi est FR4471203.
+
+Nous vous enverrons un SMS le matin de la livraison.
+
+Olive Lane"
+b02-003,Expédié : votre commande récente,"Cher client,
+
+Votre commande récente a été expédiée. La livraison estimée est de 2 à 3 jours ouvrés.
+
+Suivez votre colis sur https://example-poste[.]tld/suivi/88210.
+
+Maple & Co"
+b02-004,Votre livraison est programmée,"Bonjour Tom,
+
+Votre commande a été remise au transporteur et la livraison est programmée. Suivi : 1Z999AA10123456784.
+
+Inutile d'être présent — une photo confirmera la livraison.
+
+Fern & Thread"
+b02-005,Votre commande de deux articles est expédiée,"Bonjour,
+
+Les deux articles de votre commande sont en route. Le numéro de suivi FR4471204 couvre tout l'envoi.
+
+Attendu avant le week-end.
+
+Harbour Goods"
+b02-006,Commande n°51833 expédiée,"Cher client,
+
+Votre commande n°51833 a été expédiée en livraison standard, arrivée sous 3 jours.
+
+Suivez-la sur https://example-colis[.]tld/t/QX40.
+
+Merci,
+Green Thumb"
+b02-007,Votre colis est en transit,"Bonjour,
+
+Votre colis est désormais en transit dans notre réseau. Le code de suivi actuel est 7Y3K9 si vous souhaitez le suivre.
+
+Arrivée estimée : jeudi.
+
+Olive Lane"
+b02-008,Votre commande a été expédiée en avance,"Bonjour,
+
+Votre commande a été expédiée un peu en avance ! Elle est désormais attendue mercredi au lieu de jeudi.
+
+Rien à faire de votre côté.
+
+Maple & Co"
+b02-009,Votre colis a été collecté,"Cher client,
+
+Votre colis a été collecté par le transporteur et file vers vous. Le suivi en direct est disponible sur https://example-poste[.]tld/suivi/88211.
+
+Harbour Goods"
+b02-010,Votre commande express est en route,"Bonjour,
+
+Votre commande express a été expédiée et devrait arriver demain avant midi.
+
+Suivi : 1Z999AA10123456791.
+
+Merci de votre commande,
+Fern & Thread"
+b02-011,Expédié : commande n°51901,"Bonjour,
+
+Votre commande n°51901 part en expédition. Vous pouvez consulter les détails de suivi sur https://example-poste[.]tld/suivi/90011.
+
+Livraison standard, 2 à 4 jours ouvrés.
+
+Olive Lane"
+b02-012,Votre article en réapprovisionnement est expédié,"Cher client,
+
+Bonne nouvelle — votre article en réapprovisionnement a été expédié. Merci de votre patience !
+
+Suivez-le avec le code QX41 ; livraison prévue jeudi.
+
+Green Thumb"
+b02-013,Vos chaussures de course sont en route,"Bonjour,
+
+Vos chaussures de course ont été expédiées et arrivent vendredi. Profitez-en !
+
+Suivi : FR4471210.
+
+Peak Fitness"
+b02-014,Le voyage de votre colis a commencé,"Bonjour,
+
+Le voyage de votre colis a commencé. Vous pouvez suivre sa progression sur https://example-colis[.]tld/t/RT55.
+
+Attendu entre lundi et mercredi.
+
+Harbour Goods"
+b02-015,Expédié depuis notre entrepôt de Lyon,"Cher client,
+
+Votre commande a été expédiée depuis notre entrepôt de Lyon. Livraison estimée : vendredi.
+
+Aucune signature n'est requise.
+
+Maple & Co"
+b02-016,Votre commande file vers vous,"Bonjour,
+
+Votre commande a quitté l'entrepôt et file vers vous. En cas d'imprévu, vous pouvez la rediriger vers un point relais depuis la page de suivi.
+
+Olive Lane"
+b02-017,Votre livraison est sur la route,"Bonjour,
+
+Votre livraison est sur la route. Une carte en direct est disponible sur https://example-colis[.]tld/t/ZZ78.
+
+Arrivée estimée : samedi.
+
+Fern & Thread"
+b02-018,Votre envoi en trois colis est expédié,"Cher client,
+
+Votre commande part en trois colis, tous sous le suivi FR4471225. Vous pouvez les suivre depuis une seule page.
+
+Harbour Goods"
+b02-019,Votre commande est chez le transporteur,"Bonjour,
+
+Votre commande a été confiée au transporteur et nous vous tiendrons informé à chaque étape du trajet.
+
+Suivi : 7Y3K9.
+
+Merci,
+Green Thumb"
+b02-020,Votre colis a été expédié,"Bonjour,
+
+Votre colis a été expédié. Si vous êtes absent, le livreur le déposera dans votre lieu sûr.
+
+Attendu jeudi.
+
+Olive Lane"
+b02-021,Expédié : votre box d'abonnement,"Cher client,
+
+Votre box d'abonnement mensuelle a été expédiée ! Suivez-la sur https://example-poste[.]tld/suivi/88299.
+
+Nous espérons que la sélection du mois vous plaira.
+
+Harbour Goods"
+b02-022,Votre commande nous a quittés aujourd'hui,"Bonjour,
+
+Votre commande nous a quittés aujourd'hui et est en transit. Le livreur peut appeler s'il ne trouve pas l'entrée.
+
+Suivi : FR4471240.
+
+Maple & Co"
+b02-023,Votre colis traverse notre réseau,"Bonjour,
+
+Votre colis traverse notre réseau, avec une livraison prévue samedi et sans signature requise.
+
+Fern & Thread"
+b02-024,Votre commande part en expédition,"Cher client,
+
+Votre commande part en expédition. Nous vous enverrons un créneau d'une heure le jour même.
+
+Suivi : QX42.
+
+Olive Lane"
+b02-025,Votre article a été expédié en express,"Bonjour,
+
+Votre article a été expédié en livraison express, avec une arrivée prévue demain avant midi.
+
+Suivez-le sur https://example-colis[.]tld/t/MM12.
+
+Peak Fitness"
+b02-026,Votre commande est en transit,"Bonjour,
+
+Votre commande est désormais en transit. Vous pouvez la suivre sur https://example-colis[.]tld/t/RT56.
+
+Attendue mardi.
+
+Harbour Goods"
+b02-027,Expédié et en mouvement,"Cher client,
+
+Votre commande est expédiée et en mouvement. Elle devrait vous parvenir avant le week-end.
+
+Suivi : FR4471250.
+
+Maple & Co"
+b02-028,Votre colis a quitté notre dépôt aujourd'hui,"Bonjour,
+
+Votre colis a quitté notre dépôt aujourd'hui. La livraison estimée est jeudi entre 9h et 13h.
+
+Olive Lane"
+b02-029,Votre commande n°52010 a été expédiée,"Bonjour,
+
+Votre commande n°52010 a été expédiée. Suivez-la sur https://example-poste[.]tld/suivi/90120.
+
+Merci de votre commande.
+
+Green Thumb"
+b02-030,Votre créneau de livraison suivra,"Cher client,
+
+Votre colis a été expédié. Nous vous enverrons votre créneau le matin de la livraison.
+
+Suivi : 1Z999AA10123456799.
+
+Fern & Thread"
+b02-031,Votre commande cadeau est en route,"Bonjour,
+
+Votre commande cadeau est en route. Vous pouvez la suivre sur https://example-colis[.]tld/t/GF77.
+
+Attendue mercredi.
+
+Harbour Goods"
+b02-032,Votre colis a été expédié aujourd'hui,"Bonjour,
+
+Votre colis a été expédié aujourd'hui et devrait arriver sous 2 à 3 jours ouvrés. Aucune action n'est nécessaire.
+
+Olive Lane"
+b02-033,Votre commande est confirmée comme expédiée,"Cher client,
+
+Votre commande est confirmée comme expédiée. Arrivée prévue vendredi.
+
+Suivi : FR4471260.
+
+Maple & Co"
+b02-034,Votre colis a été expédié — suivi en direct,"Bonjour,
+
+Votre colis a été expédié. Vous pouvez consulter le suivi en direct sur https://example-poste[.]tld/suivi/90200.
+
+Merci de votre achat,
+Fern & Thread"
+b02-035,En route : votre achat récent,"Bonjour,
+
+Votre achat récent est en route. Nous vous préviendrons à la mise en livraison.
+
+Suivi : QX43.
+
+Olive Lane"
+b02-036,Votre colis arrive bientôt,"Cher client,
+
+Votre colis arrive bientôt — attendu lundi, 8h à 12h. Vous pouvez reprogrammer depuis la page de suivi si besoin.
+
+Harbour Goods"
+b02-037,Votre commande a été expédiée du dépôt,"Bonjour,
+
+Votre commande a été expédiée de notre dépôt aujourd'hui. Créneau de livraison estimé : 2 à 4 jours ouvrés.
+
+Suivi : FR4471270.
+
+Maple & Co"
+b02-038,Votre livraison est prévue mardi,"Bonjour,
+
+Votre livraison est prévue mardi. Suivez votre colis sur https://example-colis[.]tld/t/RT57.
+
+Fern & Thread"
+b02-039,Votre commande est sortie de l'entrepôt,"Cher client,
+
+Votre commande est sortie de l'entrepôt et est en transit. Arrivée estimée : jeudi.
+
+Suivi : 7Y3K9.
+
+Olive Lane"
+b02-040,Votre envoi est en route,"Bonjour,
+
+Votre envoi est en route vers vous. Suivez sa progression sur https://example-poste[.]tld/suivi/90300.
+
+Merci,
+Green Thumb"
+b03-001,Rappel : échéance de déclaration,"Cher contribuable,
+
+Nous vous rappelons que la date limite de dépôt de votre déclaration est le 31 mai. Vous pouvez la soumettre en ligne sur https://example-impots[.]tld/tax.
+
+Déclarer tôt vous évite l'affluence.
+
+Administration fiscale"
+b03-002,Votre déclaration est due le 30 avril,"Bonjour,
+
+Un rappel que votre déclaration est à déposer avant le 30 avril. Le portail est ouvert 24h/24 jusqu'à l'échéance.
+
+Il s'agit d'un simple rappel, non d'une mise en demeure.
+
+Service des impôts"
+b03-003,Échéance de déclaration imminente,"Cher contribuable,
+
+La date limite de dépôt approche — dans trois semaines seulement. La plupart des gens remplissent le formulaire en ligne en 20 minutes environ.
+
+Service des impôts"
+b03-004,La déclaration en ligne ferme le 31 mai,"Bonjour,
+
+La déclaration en ligne pour l'année en cours ferme le 31 mai. Les déclarations papier étaient dues plus tôt.
+
+Guide disponible sur https://example-impots[.]tld/declaration.
+
+Service des impôts"
+b03-005,Rappel de dépôt de votre déclaration,"Cher contribuable,
+
+Ceci est un rappel amical pour déposer votre déclaration annuelle. La date limite est le 30 septembre.
+
+Vous pouvez enregistrer un brouillon et terminer plus tard.
+
+Service des impôts"
+b03-006,Votre échéance est dans deux semaines,"Bonjour,
+
+Votre échéance de déclaration est dans deux semaines — le 31 mai. Vous pouvez vérifier l'état de votre dépôt sur https://example-impots[.]tld/suivi.
+
+Service des impôts"
+b03-007,Rappel de déclaration,"Cher contribuable,
+
+Un rappel que les déclarations doivent être déposées avant le 31 mai 2026. Aucune pénalité ne s'applique si déposée à temps.
+
+Service des impôts"
+b03-008,Trois jours avant l'échéance,"Bonjour,
+
+Il reste trois jours avant l'échéance du 30 avril. Il est encore temps de déclarer en ligne.
+
+Service des impôts"
+b03-009,Rappel d'échéance : 31 octobre,"Cher contribuable,
+
+Pensez à la date limite de dépôt, le 31 octobre. Les déclarations peuvent être soumises depuis votre téléphone ou votre ordinateur.
+
+Service des impôts"
+b03-010,Votre déclaration est due prochainement,"Bonjour,
+
+Un rappel que votre déclaration est à déposer avant la fin du mois prochain. Besoin de votre référence ? Elle figure sur l'avis de l'an dernier.
+
+Service des impôts"
+b03-011,Rappel : déposez avant minuit le 31 mai,"Cher contribuable,
+
+Merci de soumettre votre déclaration en ligne avant minuit le 31 mai. Une confirmation est envoyée après le dépôt.
+
+Service des impôts"
+b03-012,Déclarations dues avant le 30 avril,"Bonjour,
+
+Un rappel de l'administration : les déclarations doivent être rentrées avant le 30 avril cette année. Aide disponible sur https://example-impots[.]tld/aide.
+
+Service des impôts"
+b03-013,Notez le 31 mai dans votre agenda,"Cher contribuable,
+
+La date limite de dépôt de votre déclaration annuelle approche. Merci de noter le 31 mai dans votre agenda.
+
+Service des impôts"
+b03-014,La campagne de déclaration ferme bientôt,"Bonjour,
+
+La campagne de déclaration ferme fin mai. Rendez-vous sur https://example-impots[.]tld/tax pour débuter quand vous êtes prêt.
+
+Service des impôts"
+b03-015,Rappel : échéance 30 septembre,"Cher contribuable,
+
+Juste un petit mot : votre déclaration est due avant le 30 septembre. Les demandes de délai sont à faire au préalable.
+
+Service des impôts"
+b03-016,Dix jours avant l'échéance,"Bonjour,
+
+Le compte à rebours est lancé — dix jours avant l'échéance du 30 avril. Voici votre rappel de mi-mois.
+
+Service des impôts"
+b03-017,N'oubliez pas de déclarer,"Cher contribuable,
+
+Un rappel amical de ne pas oublier de déposer votre déclaration avant le 31 mai. Nous sommes là pour vous aider en cas de difficulté.
+
+Service des impôts"
+b03-018,Déclarations après le 30 avril,"Bonjour,
+
+Veuillez noter que les déclarations soumises après le 30 avril peuvent entraîner une majoration. Déclarer tôt est recommandé.
+
+Service des impôts"
+b03-019,Votre période de dépôt est ouverte,"Cher contribuable,
+
+La période de dépôt est désormais ouverte et les soumissions sont acceptées jusqu'au 30 septembre. Déclarez à votre convenance.
+
+Service des impôts"
+b03-020,Rappel : échéance des déclarations 2025,"Bonjour,
+
+Les déclarations pour l'année 2025 doivent être déposées avant le 31 mai 2026. Ceci est votre rappel.
+
+Service des impôts"
+b03-021,Il est encore temps de déclarer en ligne,"Cher contribuable,
+
+Il est encore temps de déclarer en ligne avant l'échéance du 30 avril. La démarche prend environ 20 minutes pour la plupart des gens.
+
+Service des impôts"
+b03-022,Votre échéance annuelle approche,"Bonjour,
+
+Votre échéance annuelle approche. Les déclarations peuvent être déposées en ligne 24h/24 jusqu'au 31 octobre.
+
+Service des impôts"
+b03-023,Rappel du service des impôts,"Cher contribuable,
+
+Ceci est un rappel du service des impôts : les soumissions sont acceptées jusqu'à la fin mai.
+
+Merci.
+
+Service des impôts"
+b03-024,Déposez votre déclaration avant le 31 mai,"Bonjour,
+
+Merci de déposer votre déclaration avant le 31 mai. Vous pouvez enregistrer votre progression et y revenir plus tard.
+
+Service des impôts"
+b03-025,Échéance de la déclaration de l'année,"Cher contribuable,
+
+Ne tardez pas — l'échéance de la déclaration de l'année est le 30 avril. Déclarez depuis votre téléphone ou votre ordinateur.
+
+Service des impôts"
+b03-026,Votre rappel de déclaration,"Bonjour,
+
+Un rappel que votre déclaration est due prochainement. Veuillez noter que nous ne demandons jamais de coordonnées de paiement par e-mail.
+
+Service des impôts"
+b03-027,Soumissions acceptées jusqu'au 8 juin,"Cher contribuable,
+
+Les déclarations sont dues avant le 8 juin. Les demandes de délai doivent être soumises avant l'échéance.
+
+Service des impôts"
+b03-028,Rappel : le portail est ouvert,"Bonjour,
+
+Un rappel que le portail de déclaration est ouvert en continu jusqu'à l'échéance du 31 mai.
+
+Service des impôts"
+b03-029,Votre déclaration est due en fin de mois,"Cher contribuable,
+
+Votre déclaration est due à la fin de ce mois. Les soumissions papier et en ligne sont acceptées.
+
+Service des impôts"
+b03-030,Rappel pour compléter votre déclaration,"Bonjour,
+
+Ceci est un rappel pour compléter votre déclaration. L'échéance du 31 mai est dans deux semaines.
+
+Service des impôts"
+b03-031,Alerte échéance de dépôt,"Cher contribuable,
+
+Alerte échéance de dépôt : 31 mai. Vous pouvez vérifier l'état de votre soumission sur https://example-impots[.]tld/suivi.
+
+Service des impôts"
+b03-032,Rappel : ne manquez pas l'échéance,"Bonjour,
+
+Un rappel que l'échéance de déclaration est le 31 mai. Déposer à temps évite toute pénalité.
+
+Service des impôts"
+b03-033,Votre échéance de déclaration est le 30 avril,"Cher contribuable,
+
+Votre échéance de déclaration est le 30 avril. Veillez à déposer votre déclaration d'ici là pour rester dans les temps.
+
+Service des impôts"
+b03-034,Un rapide rappel de déclarer,"Bonjour,
+
+Juste un rapide rappel de déposer votre déclaration avant la fin du mois. Un guide est disponible en ligne si besoin.
+
+Service des impôts"
+b03-035,Le dépôt ferme en fin de mois,"Cher contribuable,
+
+Le dépôt ferme à la fin du mois. Vous pouvez commencer à tout moment sur https://example-impots[.]tld/tax.
+
+Service des impôts"
+b03-036,Votre rappel de déclaration fiscale,"Bonjour,
+
+Voici votre rappel de déclaration fiscale. Les déclarations sont dues avant le 30 septembre ; de l'aide est disponible sur notre site.
+
+Service des impôts"
+b03-037,Rappel : trois semaines avant l'échéance,"Cher contribuable,
+
+Il reste trois semaines avant l'échéance de dépôt du 31 mai. Commencer maintenant vous laisse tout le temps nécessaire.
+
+Service des impôts"
+b03-038,Déclarations dues fin mai,"Bonjour,
+
+Un rappel que les déclarations sont dues avant la fin mai. Un e-mail de confirmation suit chaque soumission.
+
+Service des impôts"
+b03-039,Votre rappel de déclaration annuelle,"Cher contribuable,
+
+Un rappel concernant votre déclaration annuelle, due avant le 30 avril. Vous pouvez la remplir par sections et enregistrer au fur et à mesure.
+
+Service des impôts"
+b03-040,N'oubliez pas : échéance 31 mai,"Bonjour,
+
+N'oubliez pas, l'échéance de déclaration est le 31 mai. Nous serons ravis de vous aider si vous avez des questions.
+
+Service des impôts"
+b04-001,Votre récapitulatif de stockage mensuel,"Bonjour,
+
+Voici votre récapitulatif de stockage cloud du mois : vous avez utilisé 42 Go sur 100. Il reste beaucoup de place.
+
+Tous les détails dans l'application.
+
+CloudStore"
+b04-002,Votre rapport d'utilisation est prêt,"Bonjour,
+
+Votre rapport d'utilisation mensuel est prêt. Vous êtes à 68 % de votre forfait. Consultez le détail sur https://example-cloud[.]tld/usage.
+
+CloudStore"
+b04-003,Récapitulatif de stockage : 12 Go utilisés,"Bonjour,
+
+Ce mois-ci, vous avez utilisé 12 Go sur vos 50 Go. Vous n'avez rien à faire.
+
+Merci d'utiliser CloudStore.
+
+L'équipe CloudStore"
+b04-004,Votre utilisation cloud pour mai,"Bonjour,
+
+Votre utilisation cloud pour mai était de 52 Go. Les sauvegardes ont réussi et tout est synchronisé.
+
+Tendances et conseils : https://example-cloud[.]tld/t/rapport.
+
+CloudStore"
+b04-005,Rapport mensuel : 88 Go utilisés,"Bonjour,
+
+Votre récapitulatif mensuel indique 88 Go utilisés sur 200. Tous vos appareils sont synchronisés, sans erreur.
+
+L'équipe CloudStore"
+b04-006,Votre stockage est à 90 %,"Bonjour,
+
+Une petite alerte : votre stockage est à 90 %. Vous souhaiterez peut-être faire du tri ou envisager une mise à niveau bientôt.
+
+Nous vous préviendrons de nouveau avant saturation.
+
+CloudStore"
+b04-007,Votre aperçu d'utilisation,"Bonjour,
+
+Voici votre aperçu d'utilisation : 33 Go stockés et 17 Go téléversés ce mois-ci. Une marge confortable demeure.
+
+L'équipe CloudStore"
+b04-008,Rapport de stockage : 24 % plein,"Bonjour,
+
+Votre rapport de stockage indique que vous utilisez 24 % de votre espace. Aucune action n'est requise.
+
+Détail complet : https://example-cloud[.]tld/usage.
+
+CloudStore"
+b04-009,Votre rapport cloud mensuel,"Bonjour,
+
+Votre rapport cloud mensuel : 150 Go sur 2 To utilisés. Les dossiers partagés sont comptés séparément.
+
+L'équipe CloudStore"
+b04-010,Votre récapitulatif de stockage pour juin,"Bonjour,
+
+Votre récapitulatif de stockage pour juin est prêt. Vous avez ajouté 6 Go, surtout des documents, et tout est sauvegardé.
+
+CloudStore"
+b04-011,Vous êtes à 73 % de votre stockage,"Bonjour,
+
+Vous êtes actuellement à 73 % de votre stockage. C'est encore confortable — nous vous tenons simplement informé.
+
+L'équipe CloudStore"
+b04-012,Récapitulatif mensuel : plus gros dossier,"Bonjour,
+
+Votre récapitulatif mensuel indique 110 Go utilisés. Votre plus gros dossier est « Vidéos » à 40 Go.
+
+CloudStore"
+b04-013,Votre vérification de stockage du mois,"Bonjour,
+
+Votre vérification de stockage : 18 Go sur 100 utilisés. Nous enverrons ce récapitulatif le 1er de chaque mois.
+
+L'équipe CloudStore"
+b04-014,Votre compte cloud est en bonne santé,"Bonjour,
+
+Votre compte cloud est en bonne santé : 220 Go sur 1 To utilisés et totalement synchronisé. Aucune attention requise.
+
+CloudStore"
+b04-015,Stockage à 85 % — une alerte,"Bonjour,
+
+Votre stockage est plein à 85 %. Nous vous préviendrons de nouveau avant saturation, mais vous souhaiterez peut-être revoir vos gros fichiers dès maintenant.
+
+L'équipe CloudStore"
+b04-016,Votre récapitulatif d'utilisation : 95 Go,"Bonjour,
+
+Votre utilisation mensuelle est de 95 Go sur votre limite de 100. Vous pourriez envisager un nettoyage ou une mise à niveau.
+
+CloudStore"
+b04-017,Votre aperçu de stockage : 41 % plein,"Bonjour,
+
+Votre aperçu de stockage indique 41 % plein. La sauvegarde automatique des photos s'est exécutée 30 fois ce mois-ci.
+
+L'équipe CloudStore"
+b04-018,Votre récapitulatif cloud : 14 Go utilisés,"Bonjour,
+
+Votre récapitulatif cloud indique 14 Go utilisés ce mois-ci. Beaucoup d'espace restant — profitez-en.
+
+CloudStore"
+b04-019,Rapport mensuel : forfait famille,"Bonjour,
+
+Votre rapport mensuel : 130 Go sur 2 To utilisés, avec les membres du forfait famille inclus dans ce total.
+
+L'équipe CloudStore"
+b04-020,Votre rapport de stockage est arrivé,"Bonjour,
+
+Votre rapport de stockage est arrivé : 77 Go sur 200 utilisés. Rien ne requiert votre attention.
+
+CloudStore"
+b04-021,Votre mois calme en stockage,"Bonjour,
+
+Vous avez utilisé seulement 5 Go ce mois-ci. Vos mois calmes aident à limiter les coûts. Bravo.
+
+L'équipe CloudStore"
+b04-022,Votre récapitulatif d'utilisation cloud : 62 %,"Bonjour,
+
+Votre récapitulatif d'utilisation cloud indique 62 % plein. Votre plus ancienne sauvegarde, de 2019, est toujours intacte.
+
+CloudStore"
+b04-023,Votre stockage est à 39 %,"Bonjour,
+
+Votre stockage est à 39 %. Le rapport mensuel complet est disponible dès maintenant dans l'onglet Compte.
+
+L'équipe CloudStore"
+b04-024,Votre rapport cloud mensuel : 180 Go,"Bonjour,
+
+Votre rapport cloud mensuel indique 180 Go utilisés, avec deux appareils synchronisés et zéro erreur.
+
+CloudStore"
+b04-025,Votre utilisation ce mois : 27 Go,"Bonjour,
+
+Votre utilisation ce mois-ci était de 27 Go stockés. Une large marge demeure sur votre forfait.
+
+L'équipe CloudStore"
+b04-026,Récapitulatif de stockage : 70 Go utilisés,"Bonjour,
+
+Votre récapitulatif de stockage : 70 Go sur 100 utilisés. Un petit rappel pour revoir vos gros fichiers à votre convenance.
+
+CloudStore"
+b04-027,Votre mois en stockage,"Bonjour,
+
+Voici votre mois en stockage : 8 Go ajoutés, tout synchronisé sur vos appareils.
+
+L'équipe CloudStore"
+b04-028,Votre rapport cloud : 46 Go utilisés,"Bonjour,
+
+Votre rapport cloud : 46 Go utilisés, 54 Go libres. Nous reviendrons vers vous le mois prochain.
+
+CloudStore"
+b04-029,Stockage à 52 % — aucun dépassement,"Bonjour,
+
+Votre stockage est à 52 %. Aucun dépassement et aucuns frais. Le récapitulatif est sur https://example-cloud[.]tld/usage.
+
+L'équipe CloudStore"
+b04-030,Votre utilisation en baisse de 10 %,"Bonjour,
+
+Votre récapitulatif cloud du mois est prêt. L'utilisation est en baisse de 10 % par rapport à avril — bravo.
+
+CloudStore"
+b04-031,"Votre récapitulatif de stockage : 2,1 To","Bonjour,
+
+Votre récapitulatif de stockage : 2,1 To sur 5 utilisés. Les fichiers des membres de l'équipe sont inclus dans ce chiffre.
+
+L'équipe CloudStore"
+b04-032,Utilisation stable ce mois,"Bonjour,
+
+Votre utilisation est restée stable à 30 Go ce mois-ci, sans aucun gros téléversement signalé.
+
+CloudStore"
+b04-033,Votre utilisation mensuelle : 58 Go,"Bonjour,
+
+Votre utilisation mensuelle est de 58 Go, en légère hausse par rapport au mois dernier. Tout est sauvegardé.
+
+L'équipe CloudStore"
+b04-034,Votre rapport de stockage : 45 % plein,"Bonjour,
+
+Votre rapport de stockage indique 45 % plein, avec votre dernière sauvegarde réalisée la nuit dernière.
+
+CloudStore"
+b04-035,Votre récapitulatif cloud : 9 Go utilisés,"Bonjour,
+
+Votre récapitulatif cloud : 9 Go utilisés ce mois-ci sur trois appareils. Tout est synchronisé.
+
+L'équipe CloudStore"
+b04-036,Votre stockage est à 48 %,"Bonjour,
+
+Votre stockage est à 48 %. Des graphiques détaillés sont disponibles sur https://example-cloud[.]tld/usage si cela vous intéresse.
+
+CloudStore"
+b04-037,Récapitulatif mensuel : 11 Go utilisés,"Bonjour,
+
+Votre récapitulatif mensuel : 11 Go utilisés et trois nouveaux liens partagés créés. Tout est sauvegardé.
+
+L'équipe CloudStore"
+b04-038,Votre rapport d'utilisation : 55 %,"Bonjour,
+
+Votre rapport d'utilisation indique que vous avez ajouté 3,4 Go ce mois-ci, surtout des photos. Vous êtes à 55 % de la capacité.
+
+CloudStore"
+b04-039,Votre récapitulatif de stockage est prêt,"Bonjour,
+
+Votre récapitulatif de stockage est prêt. Vous disposez de beaucoup d'espace libre — 61 Go restants.
+
+L'équipe CloudStore"
+b04-040,Votre mois cloud en revue,"Bonjour,
+
+Votre mois cloud en revue : 24 % de votre espace utilisé, toutes les sauvegardes réussies. Aucune action nécessaire.
+
+CloudStore"
+b05-001,Les nouveautés de la semaine,"Bonjour,
+
+Cette semaine chez Maple & Co, nos mailles d'automne viennent d'arriver. Parcourez la collection sur https://example-shop[.]tld/new quand vous voulez.
+
+Sans urgence — elles sont là pour être appréciées.
+
+Maple & Co"
+b05-002,Votre sélection de la semaine est là,"Bonjour,
+
+Votre sélection de la semaine est arrivée, avec trois recettes et un cadeau abonné de 10 % à l'intérieur.
+
+Prenez votre temps — rien ici n'expire.
+
+Olive Lane"
+b05-003,La collection d'hiver est en ligne,"Bonjour,
+
+Notre collection d'hiver est désormais en ligne. La saison cocooning, c'est maintenant.
+
+À bientôt en boutique ou en ligne sur https://example-shop[.]tld.
+
+Harbour Goods"
+b05-004,Les lectures du mois,"Bonjour,
+
+Voici les lectures du mois de la librairie : les coups de cœur de l'équipe et un polar réconfortant que nous avons adoré.
+
+Bonne lecture,
+La Librairie du Coin"
+b05-005,"Nouvelle saison, nouvelles senteurs","Bonjour,
+
+Nouvelle saison, nouvelles senteurs — explorez notre nouvelle collection à votre rythme sur https://example-shop[.]tld/new.
+
+Fern & Thread"
+b05-006,Votre newsletter du vendredi,"Bonjour,
+
+Votre newsletter du vendredi est là : les nouveautés, les retours en stock et une playlist pour le week-end.
+
+Bonne découverte,
+Olive Lane"
+b05-007,Votre bougie préférée est de retour,"Bonjour,
+
+Bonne nouvelle — votre bougie préférée est de retour en stock, avec trois autres qui devraient vous plaire.
+
+À parcourir quand vous voulez.
+
+Harbour Goods"
+b05-008,Le récap hebdomadaire,"Bonjour,
+
+Le récap hebdomadaire de Harbour Goods : nouveaux mugs, nouveaux mélanges, et les mêmes retours gratuits que vous connaissez.
+
+Harbour Goods"
+b05-009,Découvrez notre artisan du mois,"Bonjour,
+
+Ce numéro met à l'honneur notre artisan du mois et un court article sur l'emballage durable.
+
+Jetez-y un œil sur https://example-shop[.]tld/t/journal.
+
+Maple & Co"
+b05-010,Avant-première abonné : fleurs de printemps,"Bonjour,
+
+Votre avant-première abonné de nos fleurs de printemps et de notre lin commence maintenant. Parcourez en avance, sans code.
+
+Fern & Thread"
+b05-011,Dans les coulisses de nos céramiques,"Bonjour,
+
+Cette semaine, une plongée dans les coulisses de la fabrication de nos céramiques, avec quelques nouvelles pièces en boutique.
+
+Olive Lane"
+b05-012,Votre avant-première des soldes est ouverte,"Bonjour,
+
+L'avant-première des soldes pour abonnés est désormais ouverte. Parcourez en avance — aucun code n'est nécessaire.
+
+Harbour Goods"
+b05-013,Cinq essentiels de cuisine cette semaine,"Bonjour,
+
+Les sélections de la semaine : cinq essentiels de cuisine et une recette de tofu à tester.
+
+Bon appétit,
+La Cuisine du Coin"
+b05-014,Notre nouvelle boutique ouvre samedi,"Bonjour,
+
+Notre nouvelle boutique ouvre ce samedi. Venez nous dire bonjour si vous êtes dans le coin — avec plaisir.
+
+Maple & Co"
+b05-015,Nouveautés et une bonne lecture,"Bonjour,
+
+Des nouveautés cette semaine, plus un court article sur la mode durable sur https://example-shop[.]tld/t/journal.
+
+Fern & Thread"
+b05-016,Votre sélection mensuelle,"Bonjour,
+
+Votre sélection mensuelle de Fern & Thread est là : de nouvelles couleurs dans le même coton tout doux que vous aimez.
+
+Fern & Thread"
+b05-017,Nous avons ajouté le guide des tailles,"Bonjour,
+
+Vous l'avez demandé, nous l'avons fait — nous avons ajouté un guide des tailles. Il y a aussi quelques nouveaux hauts de saison.
+
+Olive Lane"
+b05-018,La newsletter du week-end,"Bonjour,
+
+La newsletter du week-end : recettes, musique et un remerciement abonné de 15 %.
+
+Excellent week-end,
+Harbour Goods"
+b05-019,De nouvelles bougies pour l'hiver,"Bonjour,
+
+Nouveau en boutique : des bougies coulées à la main pour l'hiver, avec un premier aperçu pour les abonnés.
+
+Maple & Co"
+b05-020,Votre dépêche hebdomadaire,"Bonjour,
+
+Votre dépêche hebdomadaire : ce que nous lisons, fabriquons et écoutons cette semaine.
+
+Olive Lane"
+b05-021,Découvrez notre nouvelle gamme de thés,"Bonjour,
+
+Faites connaissance avec notre nouvelle gamme de thés. Des échantillons sont offerts pour toute commande ce mois-ci.
+
+Harbour Goods"
+b05-022,Votre jean préféré est de retour,"Bonjour,
+
+Bonne nouvelle — votre jean préféré est de retour en stock. Parcourez toute la sélection denim en ligne.
+
+Fern & Thread"
+b05-023,Un mot du fondateur,"Bonjour,
+
+Ce numéro comprend un mot du fondateur, deux nouveaux produits et les réponses à vos questions de lecteurs.
+
+Olive Lane"
+b05-024,Sélections fraîches pour l'automne,"Bonjour,
+
+Des sélections fraîches pour l'automne — pas de soldes, pas de pression, juste des choses dont nous sommes fiers.
+
+Maple & Co"
+b05-025,Un nouvel article sur le compostage,"Bonjour,
+
+Votre newsletter abonné comprend un nouvel article de blog sur le compostage maison. Bonne lecture.
+
+Fern & Thread"
+b05-026,Nous expédions en neutre carbone,"Bonjour,
+
+Des nouveautés cette semaine, plus un petit rappel : nous expédions désormais en neutre carbone.
+
+Harbour Goods"
+b05-027,L'hebdo d'Olive Lane,"Bonjour,
+
+L'hebdo d'Olive Lane : nouvelle déco, une recette et une photo de chat (évidemment).
+
+Olive Lane"
+b05-028,Notre atelier recrute,"Bonjour,
+
+Notre atelier recrute ! Ce numéro présente aussi de nouvelles affiches en boutique cette semaine.
+
+Maple & Co"
+b05-029,Votre sélection cocooning est prête,"Bonjour,
+
+Votre sélection est prête, et cette semaine penche vers le cocooning : plaids, chaussettes et une recette de chocolat chaud.
+
+Harbour Goods"
+b05-030,Nous avons rafraîchi le rayon cadeaux,"Bonjour,
+
+Nous avons rafraîchi le rayon cadeaux. Parcourez en avance pour les fêtes — sans aucune urgence.
+
+Olive Lane"
+b05-031,Le portrait d'artisan du mois,"Bonjour,
+
+Le portrait d'artisan de ce mois présente trois nouvelles céramiques. Voyez-les sur https://example-shop[.]tld/new.
+
+Fern & Thread"
+b05-032,Un petit guide du layering de printemps,"Bonjour,
+
+Ce numéro : un petit guide du layering pour le printemps, avec nos nouvelles mailles légères.
+
+Maple & Co"
+b05-033,Votre récap hebdomadaire,"Bonjour,
+
+Votre récap hebdomadaire : nouvelles arrivées, une playlist et un merci d'être parmi nous.
+
+Harbour Goods"
+b05-034,"Les points de fidélité, simplifiés","Bonjour,
+
+Nos points de fidélité sont désormais plus simples à utiliser. Dépensez-les quand vous voulez — détails à l'intérieur.
+
+Olive Lane"
+b05-035,Nouveaux mugs de voyage et gourdes,"Bonjour,
+
+Vient d'arriver : des mugs de voyage et des gourdes réutilisables, avec une avant-première abonné dès maintenant.
+
+Fern & Thread"
+b05-036,Le lookbook d'été est arrivé,"Bonjour,
+
+Le lookbook d'été est arrivé. Feuilletez-le sur https://example-shop[.]tld/t/look.
+
+Maple & Co"
+b05-037,Votre lettre mensuelle de la boulangerie,"Bonjour,
+
+Votre lettre mensuelle de la boulangerie : de nouvelles dates d'atelier pain au levain et une photo de mie à laquelle nous n'avons pas résisté.
+
+La Boulangerie du Coin"
+b05-038,Un mot sur les abeilles de notre ferme,"Bonjour,
+
+Un nouvel article de journal sur les abeilles de notre ferme, plus le miel de retour en stock.
+
+Harbour Goods"
+b05-039,La dépêche de la semaine,"Bonjour,
+
+Cette semaine : nouvelles arrivées, coups de cœur des lecteurs et un petit mot de remerciement de notre part.
+
+Olive Lane"
+b05-040,De la nouvelle déco cette semaine,"Bonjour,
+
+De la nouvelle déco est arrivée cette semaine. Parcourez-la sur https://example-shop[.]tld/new quand vous voulez.
+
+Maple & Co"
+b06-001,Maintenance planifiée ce dimanche,"Bonjour à tous,
+
+Veuillez noter qu'une maintenance planifiée est prévue ce dimanche, de 2h à 4h. La messagerie pourra être brièvement indisponible durant ce créneau.
+
+Aucune action n'est requise.
+
+Service Informatique"
+b06-002,Maintenance du VPN ce soir,"Bonjour à toutes et à tous,
+
+Une maintenance programmée du VPN a lieu ce soir à partir de 23h. Merci d'enregistrer votre travail avant.
+
+Support Informatique"
+b06-003,Indisponibilité du portail RH samedi,"Chers collègues,
+
+Le portail RH sera indisponible ce samedi, de 6h à 8h, pour une mise à niveau planifiée. Merci de votre patience.
+
+Service Informatique"
+b06-004,Serveurs de fichiers hors ligne dimanche,"Bonjour à tous,
+
+Nos serveurs de fichiers seront hors ligne dimanche, de 1h à 3h, pour maintenance. Aucune action n'est nécessaire de votre part.
+
+Support Informatique"
+b06-005,Mise à jour système ce week-end,"Bonjour à toutes et à tous,
+
+Une mise à jour du système est prévue ce week-end. Certaines applications pourront être lentes samedi matin.
+
+Service Informatique"
+b06-006,Fenêtre de maintenance de l'intranet,"Chers collègues,
+
+Une fenêtre de maintenance est prévue mercredi, de 22h à 23h30. L'accès à l'intranet pourra être brièvement interrompu.
+
+Support Informatique"
+b06-007,Correctifs serveur ce soir,"Bonjour à tous,
+
+L'informatique applique des correctifs aux serveurs ce soir. Prévoyez un bref redémarrage vers minuit.
+
+Service Informatique"
+b06-008,Messagerie et agenda suspendus dimanche,"Bonjour à toutes et à tous,
+
+Interruption programmée : la messagerie et l'agenda seront suspendus dimanche, de 3h à 5h, pour maintenance.
+
+Support Informatique"
+b06-009,Changement de serveur du système de tickets,"Chers collègues,
+
+Le système de tickets migre vers un nouveau serveur vendredi, de 19h à 21h. Merci d'enregistrer vos brouillons au préalable.
+
+Service Informatique"
+b06-010,Maintenance Wi-Fi dans le bâtiment C,"Bonjour à tous,
+
+Une maintenance planifiée coupera le Wi-Fi du bâtiment C jeudi, de 6h à 7h. Les prises filaires ne sont pas affectées.
+
+Support Informatique"
+b06-011,Maintenance de la base de données samedi,"Bonjour à toutes et à tous,
+
+Une maintenance de la base de données est prévue samedi. Les tableaux de bord de reporting seront de retour à 9h.
+
+Service Informatique"
+b06-012,Mises à jour de sécurité cette nuit,"Chers collègues,
+
+Des mises à jour de sécurité seront déployées cette nuit. Il pourra vous être demandé de redémarrer votre poste à la prochaine connexion.
+
+Support Informatique"
+b06-013,SharePoint en lecture seule dimanche,"Bonjour à tous,
+
+Un rappel que SharePoint sera en lecture seule dimanche, de 2h à 4h. Les modifications reprendront ensuite.
+
+Service Informatique"
+b06-014,Redémarrage des serveurs d'impression,"Bonjour à toutes et à tous,
+
+Les serveurs d'impression redémarreront ce soir à 23h. Les travaux en file d'attente reprendront automatiquement.
+
+Support Informatique"
+b06-015,Mise à niveau du VPN ce week-end,"Chers collègues,
+
+Une mise à niveau planifiée du VPN est prévue ce week-end. Les détails sont sur l'intranet, à https://example-intra[.]tld/it.
+
+Service Informatique"
+b06-016,Maintenance du système téléphonique mardi,"Bonjour à tous,
+
+Une maintenance du système téléphonique est prévue mardi, de 6h à 7h. Merci d'utiliser les mobiles en cas d'urgence.
+
+Support Informatique"
+b06-017,Système financier hors ligne samedi,"Bonjour à toutes et à tous,
+
+Le système financier sera hors ligne samedi, de 8h à 10h, pour les correctifs de clôture annuelle.
+
+Service Informatique"
+b06-018,Fenêtre de redémarrage à 22h ce soir,"Chers collègues,
+
+Un rappel d'enregistrer et de fermer votre travail avant la fenêtre de redémarrage de 22h ce soir. Merci.
+
+Support Informatique"
+b06-019,Applications internes indisponibles dimanche,"Bonjour à tous,
+
+Les applications internes seront indisponibles dimanche, de 1h à 3h. Les sites externes ne sont pas affectés.
+
+Service Informatique"
+b06-020,La migration de messagerie continue,"Bonjour à toutes et à tous,
+
+La migration de messagerie continue ce week-end. Il n'y a aucun changement de connexion pour vous.
+
+Support Informatique"
+b06-021,Mise à jour du portail du personnel vendredi,"Chers collègues,
+
+Le portail du personnel sera mis à jour vendredi soir. Attendez-vous à un nouveau design lundi.
+
+Service Informatique"
+b06-022,Maintenance serveur de routine ce soir,"Bonjour à tous,
+
+Une maintenance serveur de routine a lieu ce soir. De brèves interruptions sont possibles après 23h.
+
+Support Informatique"
+b06-023,Mise à jour du système de badges mercredi,"Bonjour à toutes et à tous,
+
+Le système de badges et de portes se met à jour mercredi, de 5h à 6h. L'accueil dispose de badges de secours si besoin.
+
+Service Informatique"
+b06-024,Maintenance de la sauvegarde cloud dimanche,"Chers collègues,
+
+Une maintenance de la sauvegarde cloud est prévue dimanche matin. Vos fichiers resteront accessibles tout du long.
+
+Support Informatique"
+b06-025,CRM hors ligne samedi,"Bonjour à tous,
+
+Le CRM sera hors ligne samedi, de 7h à 9h. Nous confirmerons dès son rétablissement.
+
+Service Informatique"
+b06-026,Correctifs de la passerelle web ce soir,"Bonjour à toutes et à tous,
+
+Nous appliquons des correctifs à la passerelle web ce soir. Certains sites pourront charger lentement pendant un court moment.
+
+Support Informatique"
+b06-027,L'intranet change de serveur ce week-end,"Chers collègues,
+
+L'intranet change de serveur ce week-end. Merci de mettre à jour votre favori https://example-intra[.]tld ensuite.
+
+Service Informatique"
+b06-028,Maintenance des lecteurs partagés jeudi,"Bonjour à tous,
+
+Une fenêtre de maintenance est prévue jeudi, de 22h à 23h. Les lecteurs partagés se reconnecteront automatiquement après.
+
+Support Informatique"
+b06-029,Mise à niveau de la base de données dimanche,"Bonjour à toutes et à tous,
+
+Une mise à niveau planifiée de la base de données a lieu dimanche. Les rapports seront suspendus et de retour en ligne à 10h.
+
+Service Informatique"
+b06-030,Renouvellement du certificat VPN ce soir,"Chers collègues,
+
+Nous renouvelons le certificat VPN ce soir. Vous devrez peut-être vous reconnecter une fois vers minuit.
+
+Support Informatique"
+b06-031,Maintenance RH et paie samedi,"Bonjour à tous,
+
+Une maintenance planifiée samedi, de 6h à 8h, mettra brièvement hors ligne les systèmes RH et paie.
+
+Service Informatique"
+b06-032,Ligne du support indisponible mercredi,"Bonjour à toutes et à tous,
+
+La ligne du support est indisponible pour une mise à niveau mercredi, de 7h à 8h. Les tickets par e-mail fonctionnent normalement.
+
+Support Informatique"
+b06-033,Correctifs des serveurs de messagerie dimanche,"Chers collègues,
+
+Les serveurs de messagerie seront corrigés dimanche, de 2h à 3h30. L'envoi et la réception reprendront ensuite.
+
+Service Informatique"
+b06-034,Enregistrez votre travail avant le redémarrage,"Bonjour à tous,
+
+Un rappel d'enregistrer votre travail avant le redémarrage de 23h ce soir. Merci.
+
+Support Informatique"
+b06-035,Mise à niveau Wi-Fi étages 3 à 5,"Bonjour à toutes et à tous,
+
+Une mise à niveau du Wi-Fi aux étages 3 à 5 a lieu ce samedi matin. Des coupures mineures sont probables.
+
+Service Informatique"
+b06-036,Outils internes hors ligne dimanche,"Chers collègues,
+
+Les outils internes seront hors ligne dimanche, de 1h à 2h30. La messagerie externe n'est pas affectée.
+
+Support Informatique"
+b06-037,Maintenance du serveur de fichiers ce soir,"Bonjour à tous,
+
+Une maintenance planifiée du serveur de fichiers a lieu ce soir. Tous les détails sont sur l'intranet.
+
+Service Informatique"
+b06-038,Correctifs de routine ce week-end,"Bonjour à toutes et à tous,
+
+Des correctifs de routine sont prévus ce week-end. Merci de redémarrer lorsque cela vous sera demandé lundi matin.
+
+Support Informatique"
+b06-039,Mise à jour de l'outil de congés vendredi,"Chers collègues,
+
+L'outil de réservation des congés se met à jour vendredi, de 18h à 19h. Les demandes reprendront ensuite.
+
+Service Informatique"
+b06-040,Travaux serveur programmés dimanche,"Bonjour à tous,
+
+Des travaux serveur programmés ont lieu dimanche, de 3h à 5h. Aucun identifiant n'est requis — il s'agit d'une simple information.
+
+Support Informatique"
+b07-001,Facture n°FAC-20451 pour votre commande de mars,"Cher client,
+
+Veuillez trouver ci-joint la facture n°FAC-20451 pour votre commande de mars. Les conditions de règlement sont de 30 jours.
+
+Merci de votre commande,
+Fournitures du Nord"
+b07-002,Facture FAC-3310 — commande de papeterie,"Bonjour,
+
+Veuillez trouver ci-joint la facture FAC-3310 pour la commande de papeterie que vous avez passée. Conditions : net à 14 jours.
+
+Pour toute question, répondez simplement.
+
+Bureau Partenaires"
+b07-003,Votre facture pour la commande n°8842,"Cher client,
+
+Votre facture pour la commande n°8842 est jointe. Le total correspond à votre devis.
+
+Cordialement,
+Apex Négoce"
+b07-004,Facture FAC-20452 pour les pièces commandées,"Bonjour,
+
+Ci-joint la facture FAC-20452 pour les pièces commandées la semaine dernière. Échéance 30 avril.
+
+Les coordonnées de règlement figurent sur le PDF.
+
+Fournitures du Nord"
+b07-005,Facture pour votre achat récent,"Cher client,
+
+Veuillez trouver ci-joint la facture pour votre achat récent, référence FAC-771.
+
+Pour toute question, répondez simplement.
+
+Apex Négoce"
+b07-006,Facture pour votre livraison d'avril,"Bonjour,
+
+La facture de votre livraison d'avril est jointe. Règlement par le virement bancaire habituel, s'il vous plaît.
+
+Merci,
+Grossiste du Port"
+b07-007,Facture FAC-3312 — travail d'impression,"Cher client,
+
+Votre facture FAC-3312 pour le travail d'impression est jointe. Merci de votre commande.
+
+Cordialement,
+Clearprint"
+b07-008,Facture fournisseur pour la commande n°8850,"Bonjour,
+
+La facture fournisseur pour la commande n°8850 est jointe. Les totaux sont conformes à l'accord ; les détails de règlement sont à l'intérieur.
+
+Fournitures du Nord"
+b07-009,Facture FAC-20460 — fournitures mensuelles,"Cher client,
+
+La facture FAC-20460 pour vos fournitures mensuelles est jointe. Net à 30 jours ; sans urgence.
+
+Apex Négoce"
+b07-010,Facture FAC-556 — heures de conseil,"Bonjour,
+
+Ci-joint la facture FAC-556 pour les heures de conseil de ce mois. Les conditions sont conformes à notre contrat.
+
+Bien cordialement,
+Meridian Conseil"
+b07-011,Facture pour votre commande attendue,"Cher client,
+
+Votre facture pour la commande attendue est jointe, référence 8861.
+
+Merci de votre confiance.
+
+Grossiste du Port"
+b07-012,Facture FAC-3320 — livraison de bois,"Bonjour,
+
+La facture fournisseur FAC-3320 est jointe pour la livraison de bois. À régler avant la fin du mois.
+
+Timberline"
+b07-013,Facture pour la commande n°8870,"Cher client,
+
+La facture pour la commande n°8870 est jointe. Elle correspond à votre bon de commande BC-4471.
+
+Répondez pour toute question.
+
+Apex Négoce"
+b07-014,Facture pour le renouvellement de votre abonnement,"Bonjour,
+
+Veuillez trouver ci-joint la facture pour le renouvellement de votre abonnement. Net à 14 jours.
+
+Merci,
+SoftWorks"
+b07-015,Facture FAC-20471 — chaises de bureau,"Cher client,
+
+Votre facture FAC-20471 est jointe pour les chaises de bureau que vous avez commandées.
+
+Cordialement,
+Fournitures du Nord"
+b07-016,Facture pour la commande de traiteur,"Bonjour,
+
+La facture fournisseur pour la commande de traiteur est jointe, référence FAC-602.
+
+Merci,
+Traiteur du Coin"
+b07-017,Facture n°FAC-3331 — visite de maintenance,"Cher client,
+
+La facture n°FAC-3331 pour la visite de maintenance est jointe. Conditions : 30 jours à réception.
+
+Apex Services"
+b07-018,Facture pour votre commande en gros,"Bonjour,
+
+La facture pour votre commande en gros est jointe. Les totaux sont confirmés par rapport au devis.
+
+Grossiste du Port"
+b07-019,Facture pour la commande n°8882,"Cher client,
+
+Votre facture pour la commande n°8882 est jointe. Les coordonnées de paiement figurent en bas du PDF.
+
+Fournitures du Nord"
+b07-020,Facture FAC-20480 — matériaux d'emballage,"Bonjour,
+
+Ci-joint la facture FAC-20480 pour les matériaux d'emballage. Échéance 30 jours.
+
+Apex Négoce"
+b07-021,Facture pour le travail de design,"Cher client,
+
+Veuillez trouver ci-joint la facture pour le travail de design réalisé ce mois-ci, référence FAC-713.
+
+Studio Neuf"
+b07-022,Facture FAC-3340 — commande de matériel,"Bonjour,
+
+Ci-joint la facture FAC-3340 pour votre commande de matériel récente. Merci de votre confiance.
+
+TechSupply"
+b07-023,Facture pour la livraison attendue,"Cher client,
+
+Votre facture pour la livraison attendue est jointe, référence 8891. Net à 14 jours.
+
+Grossiste du Port"
+b07-024,Facture n°FAC-20490 — matières premières,"Bonjour,
+
+La facture fournisseur n°FAC-20490 pour les matières premières est jointe pour vos archives.
+
+Fournitures du Nord"
+b07-025,Facture pour la commande n°8900,"Cher client,
+
+La facture pour la commande n°8900 est jointe. Les chiffres correspondent au BC-4480 ; signalez-nous tout écart.
+
+Apex Négoce"
+b07-026,Facture FAC-805 — licence trimestrielle,"Bonjour,
+
+Veuillez trouver ci-joint la facture pour la licence de ce trimestre, référence FAC-805. Net à 30 jours.
+
+SoftWorks"
+b07-027,Facture FAC-3350 — pièces d'ingénierie,"Cher client,
+
+Votre facture FAC-3350 pour les pièces d'ingénierie est jointe. Les conditions de paiement sont à l'intérieur.
+
+Ingénierie Précision"
+b07-028,Facture pour le réassort de papeterie,"Bonjour,
+
+La facture fournisseur pour le réassort de papeterie est jointe, référence 8912.
+
+Merci,
+Bureau Partenaires"
+b07-029,Facture n°FAC-20501 — commande mensuelle,"Cher client,
+
+La facture n°FAC-20501 pour votre commande mensuelle est jointe. Échéance fin de mois.
+
+Fournitures du Nord"
+b07-030,Facture pour votre envoi attendu,"Bonjour,
+
+La facture pour votre envoi attendu est jointe, référence FAC-861. Sans urgence.
+
+Grossiste du Port"
+b07-031,Facture pour la commande n°8921,"Cher client,
+
+Votre facture pour la commande n°8921 est jointe. Les coordonnées bancaires sont inchangées depuis la dernière fois.
+
+Apex Négoce"
+b07-032,Facture FAC-3360 — services de coursier,"Bonjour,
+
+La facture fournisseur FAC-3360 est jointe pour les services de coursier. Net à 14 jours.
+
+Merci,
+Swift Coursiers"
+b07-033,Facture pour l'installation,"Cher client,
+
+La facture pour l'installation que vous avez réservée est jointe, référence 8933. Conditions : 30 jours.
+
+Apex Services"
+b07-034,Facture FAC-20511 — commande de tissu,"Bonjour,
+
+Ci-joint la facture FAC-20511 pour votre commande de tissu. Les totaux sont conformes à l'accord pris au téléphone.
+
+Moulin du Tisserand"
+b07-035,Facture pour la commande de pièces,"Cher client,
+
+Votre facture pour la commande de pièces est jointe, référence FAC-902, pour votre validation.
+
+Ingénierie Précision"
+b07-036,Facture n°FAC-3370 — honoraires mensuels,"Bonjour,
+
+La facture fournisseur n°FAC-3370 pour les honoraires mensuels est jointe. Échéance 30 jours.
+
+Meridian Conseil"
+b07-037,Facture pour la commande n°8944,"Cher client,
+
+La facture pour la commande n°8944 est jointe. Elle correspond exactement à votre devis.
+
+Merci de votre confiance,
+Apex Négoce"
+b07-038,Facture pour les fournitures attendues,"Bonjour,
+
+Votre facture pour les fournitures attendues est jointe, référence 8951. Conditions net à 30 jours.
+
+Grossiste du Port"
+b07-039,Facture FAC-20521 — travail de signalétique,"Cher client,
+
+Votre facture FAC-20521 pour le travail de signalétique est jointe. Toute question est bienvenue.
+
+Signworks"
+b07-040,Facture pour votre commande récurrente,"Bonjour,
+
+La facture fournisseur pour votre commande récurrente est jointe, référence FAC-955.
+
+Merci comme toujours,
+Fournitures du Nord"
+b08-001,Nouvelle politique de télétravail,"Chers collègues,
+
+Notre nouvelle politique de télétravail entre en vigueur le 1er juin. Tous les détails sont sur l'intranet.
+
+Merci de la lire avant votre prochaine demande.
+
+Équipe RH"
+b08-002,Calendrier des congés désormais publié,"Bonjour à tous,
+
+Le calendrier des congés de l'an prochain est désormais publié. Nous vous encourageons à réserver tôt si possible.
+
+Équipe RH"
+b08-003,Bureau fermé lundi,"Chers collègues,
+
+Un rappel que le bureau est fermé pour le jour férié de lundi. Le dialogue normal reprend mardi.
+
+Équipe RH"
+b08-004,Politique de frais mise à jour,"Bonjour à tous,
+
+Notre politique de frais mise à jour est désormais en ligne. Merci de la lire avant de soumettre votre prochaine note.
+
+Équipe RH"
+b08-005,Report des congés annuels,"Chers collègues,
+
+Les congés annuels peuvent être reportés jusqu'à 5 jours cette année. Merci de planifier vos absences en conséquence.
+
+Équipe RH"
+b08-006,La tranche d'horaires d'été démarre,"Bonjour à tous,
+
+La tranche d'horaires d'été démarre la semaine prochaine, avec un départ anticipé le vendredi. Profitez-en !
+
+Équipe RH"
+b08-007,Nouveau code de conduite publié,"Chers collègues,
+
+Le nouveau code de conduite est publié. Merci d'en accuser réception avant la fin du mois.
+
+Équipe RH"
+b08-008,Calendrier des jours fériés 2026,"Bonjour à tous,
+
+Le calendrier des jours fériés pour 2026 est désormais disponible. Consultez l'intranet pour anticiper.
+
+Équipe RH"
+b08-009,Politique de congé parental mise à jour,"Chers collègues,
+
+Notre politique de congé parental a été mise à jour avec plus de souplesse pour tous les parents. Les détails sont à l'intérieur.
+
+Équipe RH"
+b08-010,Fermeture pendant les fêtes,"Bonjour à tous,
+
+Un rappel que le bureau est fermé pendant les fêtes, du 24 décembre au 2 janvier.
+
+Équipe RH"
+b08-011,Nouvelle politique de bien-être lundi,"Chers collègues,
+
+Notre nouvelle politique de bien-être démarre lundi, avec deux journées bien-être supplémentaires par an.
+
+Équipe RH"
+b08-012,Règles de télétravail actualisées,"Bonjour à tous,
+
+Les règles de télétravail ont été actualisées. C'est une lecture rapide sur l'intranet.
+
+Équipe RH"
+b08-013,Réservation des congés du T3 ouverte,"Chers collègues,
+
+La réservation des congés du T3 ouvre aujourd'hui. Les dates populaires sont attribuées au premier arrivé, premier servi.
+
+Équipe RH"
+b08-014,Soldez vos congés avant le 31 mars,"Bonjour à tous,
+
+Merci de solder vos congés restants avant le 31 mars — le compteur est remis à zéro après.
+
+Équipe RH"
+b08-015,Nouvelle politique vestimentaire,"Chers collègues,
+
+Notre nouvelle politique vestimentaire est souple et simple. Lisez-la sur https://example-intra[.]tld/rh.
+
+Équipe RH"
+b08-016,Politique de déplacements mise à jour,"Bonjour à tous,
+
+Notre politique de déplacements mise à jour est en ligne. La réservation anticipée est encouragée dans la mesure du possible.
+
+Équipe RH"
+b08-017,Calendrier des jours fériés confirmé,"Chers collègues,
+
+Le calendrier des jours fériés est confirmé. Aucun changement de vos horaires contractuels.
+
+Équipe RH"
+b08-018,Nouveau processus d'évaluation,"Bonjour à tous,
+
+Le nouveau processus d'évaluation des performances commence le trimestre prochain. Les consignes sont sur l'intranet.
+
+Équipe RH"
+b08-019,Journées de bénévolat désormais réservables,"Chers collègues,
+
+Les journées de bénévolat — deux par an — sont désormais réservables via le système de congés.
+
+Équipe RH"
+b08-020,Politique d'absence maladie mise à jour,"Bonjour à tous,
+
+La politique d'absence maladie mise à jour est publiée. Rien ne change au quotidien ; c'est purement informatif.
+
+Équipe RH"
+b08-021,Bureau fermé pour le pont de mai,"Chers collègues,
+
+Le bureau est fermé pour le pont de mai — lundi off, retour mardi.
+
+Équipe RH"
+b08-022,Demandes de congés : préavis d'une semaine,"Bonjour à tous,
+
+Un rappel que les demandes de congés nécessitent désormais un préavis d'une semaine selon la nouvelle politique. Merci.
+
+Équipe RH"
+b08-023,Politique d'égalité et d'inclusion révisée,"Chers collègues,
+
+La politique d'égalité et d'inclusion révisée est en ligne. Merci de prendre quelques minutes pour la lire.
+
+Équipe RH"
+b08-024,Roulement des congés de décembre,"Bonjour à tous,
+
+Le roulement des congés de décembre est en préparation. Merci d'indiquer vos préférences à votre manager.
+
+Équipe RH"
+b08-025,Nouvelle politique hybride dès juillet,"Chers collègues,
+
+Notre nouvelle politique hybride impose un minimum de deux jours au bureau dès juillet. Les détails sont sur l'intranet.
+
+Équipe RH"
+b08-026,Dispositif de prime d'ancienneté mis à jour,"Bonjour à tous,
+
+Le dispositif de prime d'ancienneté a été mis à jour. Vérifiez votre éligibilité dans le portail.
+
+Équipe RH"
+b08-027,Politiques de maternité et paternité alignées,"Chers collègues,
+
+Nos politiques de congé maternité et paternité sont désormais alignées. Le texte complet est disponible sur demande.
+
+Équipe RH"
+b08-028,Bureau fermé pour formation vendredi,"Bonjour à tous,
+
+Le bureau est fermé pour une formation du personnel ce vendredi. Merci de vous organiser en conséquence.
+
+Équipe RH"
+b08-029,Congés reportés avant le 30 avril,"Chers collègues,
+
+Un rappel que les congés reportés doivent être utilisés avant le 30 avril, après quoi ils sont perdus.
+
+Équipe RH"
+b08-030,Nouvelle politique d'heures supplémentaires,"Bonjour à tous,
+
+La nouvelle politique d'heures supplémentaires démarre le mois prochain. Une validation préalable est requise — voyez votre responsable.
+
+Équipe RH"
+b08-031,Politique de traitement des données mise à jour,"Chers collègues,
+
+La politique de traitement des données mise à jour est publiée. Un court quiz confirme que vous l'avez lue.
+
+Équipe RH"
+b08-032,Réouverture de la réservation des congés lundi,"Bonjour à tous,
+
+La réservation des congés rouvre lundi après la mise à niveau du système. Merci d'avoir patienté.
+
+Équipe RH"
+b08-033,Politique de congé sabbatique après trois ans,"Chers collègues,
+
+Notre politique de congé sabbatique s'applique désormais après trois ans, non plus cinq. Une bonne nouvelle pour tous !
+
+Équipe RH"
+b08-034,Dates de fermeture des fêtes confirmées,"Bonjour à tous,
+
+Les dates de fermeture des fêtes sont confirmées. Consultez l'intranet pour la liste complète.
+
+Équipe RH"
+b08-035,Nouveau programme de mentorat,"Chers collègues,
+
+Un nouveau programme de mentorat démarre le trimestre prochain. Inscrivez-vous quand vous voulez — il n'y a pas de date limite.
+
+Équipe RH"
+b08-036,Politique de réclamation actualisée,"Bonjour à tous,
+
+Notre politique de réclamation actualisée est en ligne. Nous espérons que vous n'en aurez jamais besoin, mais elle est là.
+
+Équipe RH"
+b08-037,Essai de jours fériés flexibles,"Chers collègues,
+
+Nous testons des jours fériés flexibles — échangez un jour férié contre une date qui vous convient.
+
+Équipe RH"
+b08-038,Confirmez vos contacts d'urgence,"Bonjour à tous,
+
+Merci de confirmer vos coordonnées de contact d'urgence dans le portail RH ce mois-ci.
+
+Équipe RH"
+b08-039,Politique de mobilité mise à jour,"Chers collègues,
+
+Notre politique de mobilité mise à jour est publiée. Parlez-nous tôt si vous envisagez un déménagement.
+
+Équipe RH"
+b08-040,Calendrier des congés 2026 finalisé,"Bonjour à tous,
+
+Le calendrier des congés et les dates de fermeture pour 2026 sont désormais définitifs. Bonne organisation !
+
+Équipe RH"
+b09-001,La saison 3 est en streaming,"Bonjour,
+
+La saison 3 est là — tous les épisodes sont en streaming dès maintenant. Préparez le pop-corn et profitez-en.
+
+StreamNow"
+b09-002,Une nouvelle saison de votre série est sortie,"Bonjour,
+
+Bonne nouvelle — la nouvelle saison d'une série de votre liste vient de sortir. Bon visionnage !
+
+StreamNow"
+b09-003,Nouvelle saison disponible ce vendredi,"Bonjour,
+
+Une nouvelle saison est disponible, et le final que tout le monde attend arrive ce vendredi.
+
+StreamNow"
+b09-004,Votre série préférée est de retour,"Bonjour,
+
+Votre série préférée est de retour. La saison 4, épisode 1, est disponible dès maintenant sur votre compte.
+
+StreamNow"
+b09-005,Reprenez là où vous en étiez,"Bonjour,
+
+La série que vous avez ajoutée revient pour une nouvelle saison. Reprenez exactement là où l'histoire s'était arrêtée.
+
+StreamNow"
+b09-006,La saison 2 de votre documentaire,"Bonjour,
+
+En streaming : la saison 2 du documentaire que vous avez enregistré, avec trois nouveaux épisodes à savourer.
+
+StreamNow"
+b09-007,Votre comédie préférée revient ce soir,"Bonjour,
+
+Alerte nouvelle saison — votre comédie préférée revient ce soir avec un double épisode en avant-première.
+
+StreamNow"
+b09-008,La saison suivante vient d'arriver,"Bonjour,
+
+L'attente est finie — la saison suivante vient d'arriver. Regardez sur tous vos appareils à https://example-stream[.]tld.
+
+StreamNow"
+b09-009,Nous avons gardé votre place,"Bonjour,
+
+Une nouvelle saison est arrivée et nous avons gardé votre place à l'épisode 1. Installez-vous quand vous êtes prêt.
+
+StreamNow"
+b09-010,La saison 5 est en streaming,"Bonjour,
+
+La saison 5 est en streaming dès maintenant. Les résumés des saisons précédentes sont aussi disponibles si besoin.
+
+StreamNow"
+b09-011,Nouvelle saison du thriller que vous suivez,"Bonjour,
+
+Une nouvelle saison du thriller que vous suivez est disponible. Lumières éteintes, son à fond — profitez-en.
+
+StreamNow"
+b09-012,Votre série d'animation est de retour,"Bonjour,
+
+Bonne nouvelle : la série d'animation que vous aimez est de retour avec une saison inédite aujourd'hui.
+
+StreamNow"
+b09-013,La saison 2 est arrivée,"Bonjour,
+
+La saison 2 est arrivée — les huit épisodes sont prêts à être regardés quand vous le souhaitez.
+
+StreamNow"
+b09-014,Votre série revient sans supplément,"Bonjour,
+
+Votre série est de retour ! La nouvelle saison est disponible sans supplément sur votre forfait actuel.
+
+StreamNow"
+b09-015,La dramatique que vous avez enregistrée revient,"Bonjour,
+
+La dramatique que vous avez enregistrée a une nouvelle saison dès maintenant. Nous pensons que vous serez de nouveau captivé.
+
+StreamNow"
+b09-016,Le prochain chapitre de votre série SF,"Bonjour,
+
+En streaming aujourd'hui : le prochain chapitre de votre série de science-fiction préférée. La saison 3 vous attend.
+
+StreamNow"
+b09-017,Nouvelle saison — téléchargez hors ligne,"Bonjour,
+
+Une nouvelle saison est disponible. Téléchargez les épisodes pour un visionnage hors ligne si vous voyagez.
+
+StreamNow"
+b09-018,La saison 4 est là,"Bonjour,
+
+Votre liste vient de s'améliorer — la saison 4 est là. Installez-vous et profitez.
+
+StreamNow"
+b09-019,La série culinaire que vous suivez est de retour,"Bonjour,
+
+Bonne nouvelle, la série culinaire que vous suivez est de retour. Nouvelle saison, nouveaux plats.
+
+StreamNow"
+b09-020,La série de mystère revient ce week-end,"Bonjour,
+
+La série de mystère que vous adorez revient avec la saison 2 ce week-end. Aucun spoiler ici.
+
+StreamNow"
+b09-021,À regarder d'un trait ou à savourer,"Bonjour,
+
+Une nouvelle saison est disponible : regardez tout d'un trait ou savourez un épisode par soir. À vous de choisir.
+
+StreamNow"
+b09-022,La saison 6 est en streaming,"Bonjour,
+
+La saison 6 est en streaming. Les résumés de rattrapage sont sur votre page d'accueil si besoin.
+
+StreamNow"
+b09-023,Votre série true crime est de retour,"Bonjour,
+
+Votre série true crime préférée est de retour pour une nouvelle saison, en streaming dès maintenant.
+
+StreamNow"
+b09-024,Une nouvelle saison de la série d'époque,"Bonjour,
+
+La nouvelle saison de la série d'époque que vous avez enregistrée vient de sortir. Thé facultatif.
+
+StreamNow"
+b09-025,La saison 3 en 4K superbe,"Bonjour,
+
+En streaming : la saison 3 de votre série nature, en 4K superbe sur les appareils compatibles.
+
+StreamNow"
+b09-026,La sitcom revient ce soir,"Bonjour,
+
+Alerte nouvelle saison — la sitcom revient ce soir. Mêmes personnages, nouveau chaos.
+
+StreamNow"
+b09-027,Votre série continue d'un appareil à l'autre,"Bonjour,
+
+La saison suivante de votre série est disponible. Nous gardons votre place d'un appareil à l'autre.
+
+StreamNow"
+b09-028,La saga fantastique a une nouvelle saison,"Bonjour,
+
+Bonne nouvelle — la saga fantastique que vous suivez a une nouvelle saison. Bon voyage.
+
+StreamNow"
+b09-029,La saison 2 de la série ado,"Bonjour,
+
+La saison 2 de la série ado que vous avez enregistrée est en streaming. Aucun spoiler de notre part.
+
+StreamNow"
+b09-030,Nouvelle saison de votre téléréalité,"Bonjour,
+
+Une nouvelle saison de votre téléréalité est disponible, avec douze épisodes inédits.
+
+StreamNow"
+b09-031,Le favori de votre liste est de retour,"Bonjour,
+
+Le favori de votre liste est de retour. La saison 5 est en streaming sur tous vos appareils.
+
+StreamNow"
+b09-032,La série d'espionnage revient,"Bonjour,
+
+En streaming aujourd'hui : la nouvelle saison de la série d'espionnage. Ne faites confiance à personne, appréciez tout le monde.
+
+StreamNow"
+b09-033,La tension du final est résolue,"Bonjour,
+
+Une nouvelle saison est disponible — la tension du final de saison est enfin résolue. À voir maintenant.
+
+StreamNow"
+b09-034,La série historique revient,"Bonjour,
+
+La série historique que vous aimez revient pour la saison 3. Parfait pour le week-end.
+
+StreamNow"
+b09-035,Une nouvelle saison d'humour vient de sortir,"Bonjour,
+
+Bonne nouvelle : une nouvelle saison de votre série d'humour enregistrée vient de sortir. Fous rires en approche.
+
+StreamNow"
+b09-036,Votre anime préféré est de retour,"Bonjour,
+
+Votre anime préféré est de retour avec une nouvelle saison aujourd'hui. Sous-titres et VF sont disponibles.
+
+StreamNow"
+b09-037,La série judiciaire revient,"Bonjour,
+
+Une nouvelle saison est disponible — la série judiciaire revient. Silence, le salon va délibérer !
+
+StreamNow"
+b09-038,La saison 4 de votre docu-série de voyage,"Bonjour,
+
+La saison 4 de votre docu-série de voyage est là. Faites le plein et appuyez sur lecture.
+
+StreamNow"
+b09-039,Le concours de pâtisserie revient,"Bonjour,
+
+En streaming : la nouvelle saison du concours de pâtisserie. Les fonds détrempés vous attendent.
+
+StreamNow"
+b09-040,Tous les épisodes prêts quand vous l'êtes,"Bonjour,
+
+Votre série est revenue pour une nouvelle saison. Tous les épisodes sont prêts quand vous l'êtes.
+
+StreamNow"
+b10-001,Votre livraison a été reprogrammée,"Bonjour,
+
+Votre livraison a été reprogrammée pour jeudi, comme demandé. Merci pour votre confirmation.
+
+Nous vous enverrons un créneau le jour même.
+
+Example Courier"
+b10-002,Report confirmé pour lundi,"Bonjour,
+
+C'est noté — nous avons déplacé votre colis à lundi, 9h-13h, selon votre demande. À lundi.
+
+Le lien de suivi reste inchangé.
+
+Example Courier"
+b10-003,Votre commande arrive désormais vendredi,"Cher client,
+
+Report confirmé : votre commande arrive désormais vendredi. Aucune autre action n'est nécessaire.
+
+Example Courier"
+b10-004,Reprogrammé pour mardi prochain,"Bonjour,
+
+Merci ! Votre livraison est reprogrammée pour mardi prochain. Nous vous enverrons un créneau plus près du moment.
+
+Example Courier"
+b10-005,Votre colis arrivera samedi,"Bonjour,
+
+Confirmé — votre colis sera désormais livré samedi. Excellente semaine à vous.
+
+Example Courier"
+b10-006,Nouvelle livraison : mercredi,"Cher client,
+
+Votre changement de date est effectué. Nouvelle livraison : mercredi, entre 10h et 14h.
+
+Example Courier"
+b10-007,Votre colis arrive jeudi,"Bonjour,
+
+Report terminé — votre colis arrivera jeudi finalement. Merci de nous avoir prévenus.
+
+Example Courier"
+b10-008,Déplacé au 14,"Bonjour,
+
+C'est fait — livraison déplacée au 14, comme demandé. Le suivi reste identique.
+
+Example Courier"
+b10-009,Programmé pour lundi,"Cher client,
+
+Confirmé : votre commande est désormais programmée pour lundi. Nous vous rappellerons la veille au soir.
+
+Example Courier"
+b10-010,Mis à jour pour vendredi,"Bonjour,
+
+Votre date de livraison est mise à jour pour vendredi selon votre demande. Rien d'autre n'est nécessaire de votre part.
+
+Example Courier"
+b10-011,Arrivée mercredi matin,"Bonjour,
+
+Merci pour le report — votre colis arrive désormais mercredi prochain dans la matinée. Tout est réglé.
+
+Example Courier"
+b10-012,Votre article arrivera le 20,"Cher client,
+
+Report confirmé. Votre article arrivera le 20. Mises à jour en direct à tout moment.
+
+Example Courier"
+b10-013,Déplacé à samedi après-midi,"Bonjour,
+
+C'est fait — nous avons déplacé votre livraison à samedi après-midi. Bonne fin de journée.
+
+Example Courier"
+b10-014,Nouveau créneau : mardi 8h-12h,"Bonjour,
+
+Votre nouveau créneau de livraison est confirmé : mardi, 8h-12h. Merci de nous avoir prévenus.
+
+Example Courier"
+b10-015,Reprogrammé pour jeudi,"Cher client,
+
+C'est noté — votre colis est reprogrammé pour jeudi, comme demandé. Nous enverrons un créneau d'une heure.
+
+Example Courier"
+b10-016,Livraison changée pour vendredi,"Bonjour,
+
+Confirmé : livraison changée pour vendredi. Vos consignes de lieu sûr restent valables.
+
+Example Courier"
+b10-017,Votre commande est désormais due lundi,"Bonjour,
+
+Merci — votre commande est désormais due lundi. Nous avons annulé le créneau de mercredi initial.
+
+Example Courier"
+b10-018,Nouvelle date : le 18,"Cher client,
+
+Report terminé. Nouvelle date : le 18. Vous recevrez un rappel la veille.
+
+Example Courier"
+b10-019,Reporté à la semaine prochaine,"Bonjour,
+
+Votre livraison a été reportée à la semaine prochaine à votre demande. Ce sera mardi !
+
+Example Courier"
+b10-020,Déplacé à samedi matin,"Bonjour,
+
+Confirmé — nous avons déplacé les choses à samedi matin. Inutile d'être présent avant.
+
+Example Courier"
+b10-021,Votre colis arrive désormais mercredi,"Cher client,
+
+C'est fait : votre colis arrive désormais mercredi. Merci de nous tenir informés.
+
+Example Courier"
+b10-022,Report confirmé pour vendredi,"Bonjour,
+
+Votre report demandé est confirmé pour vendredi. Suivez-le sur https://example-colis[.]tld/t/88.
+
+Example Courier"
+b10-023,Reprogrammé au 22,"Bonjour,
+
+Merci ! Livraison reprogrammée au 22. Nous vous préviendrons à la mise en livraison.
+
+Example Courier"
+b10-024,Lundi 9h-13h confirmé,"Cher client,
+
+Report confirmé : lundi, 9h-13h. Le livreur a vos consignes mises à jour.
+
+Example Courier"
+b10-025,Nouvelle date : jeudi,"Bonjour,
+
+La nouvelle date de votre commande est jeudi, comme demandé. Tout le reste reste inchangé.
+
+Example Courier"
+b10-026,Changé pour mardi après-midi,"Bonjour,
+
+C'est noté — nous avons changé votre créneau pour mardi après-midi. À mardi.
+
+Example Courier"
+b10-027,Déplacé à mercredi prochain,"Cher client,
+
+Confirmé : votre colis passe à mercredi prochain. Merci pour votre souplesse.
+
+Example Courier"
+b10-028,Reprogrammé pour samedi,"Bonjour,
+
+Votre livraison est reprogrammée pour samedi selon votre demande. Aucune action maintenant.
+
+Example Courier"
+b10-029,Nouvelle date de livraison : le 16,"Bonjour,
+
+C'est fait — votre nouvelle date de livraison est le 16. Nous enverrons un créneau plus près du moment.
+
+Example Courier"
+b10-030,Arrivée vendredi matin,"Cher client,
+
+Merci de la mise à jour. Votre colis arrive désormais vendredi matin. Tout est confirmé.
+
+Example Courier"
+b10-031,"Livraison lundi, 10h-14h","Bonjour,
+
+Report terminé : livraison lundi, 10h-14h. Excellent week-end en attendant.
+
+Example Courier"
+b10-032,Livraison désormais jeudi,"Bonjour,
+
+Votre changement demandé est pris en compte. La livraison est désormais jeudi. Le lien de suivi reste inchangé.
+
+Example Courier"
+b10-033,Reprogrammé pour mardi,"Cher client,
+
+Confirmé — nous avons reprogrammé pour mardi, comme demandé. Merci de nous avoir prévenus tôt.
+
+Example Courier"
+b10-034,Prévu pour arriver mercredi,"Bonjour,
+
+C'est réglé : votre commande est prévue pour arriver mercredi. Nous vous rappellerons la veille au soir.
+
+Example Courier"
+b10-035,Votre date de livraison est désormais vendredi,"Bonjour,
+
+Votre date de livraison est désormais vendredi, selon votre demande. Plus rien à faire de votre côté.
+
+Example Courier"
+b10-036,Report confirmé pour le 25,"Cher client,
+
+Report confirmé pour le 25. Vous pouvez le modifier à nouveau gratuitement si besoin.
+
+Example Courier"
+b10-037,Déplacé à samedi,"Bonjour,
+
+Merci ! Nous avons déplacé votre colis à samedi. Les consignes du livreur sont mises à jour en conséquence.
+
+Example Courier"
+b10-038,Nouveau créneau : lundi 8h-12h,"Bonjour,
+
+C'est fait — nouveau créneau lundi, 8h-12h, comme demandé. À lundi, de bon matin.
+
+Example Courier"
+b10-039,Reprogrammé pour jeudi après-midi,"Cher client,
+
+Votre livraison est reprogrammée pour jeudi après-midi. Confirmée et verrouillée.
+
+Example Courier"
+b10-040,Arrivée mardi prochain,"Bonjour,
+
+Confirmé : votre colis arrive désormais mardi prochain. Merci pour votre réponse rapide.
+
+Example Courier"
+b11-001,Votre rendez-vous est confirmé,"Cher demandeur,
+
+Votre rendez-vous est confirmé pour le mardi 14 mai à 10h30. Merci de vous munir de votre numéro de référence.
+
+Bureau des Permis"
+b11-002,Rendez-vous passeport confirmé,"Bonjour,
+
+Votre rendez-vous pour le passeport est confirmé pour jeudi à 9h15. Merci d'arriver 10 minutes en avance.
+
+Bureau des Passeports"
+b11-003,Votre rendez-vous est fixé au 3 juin,"Cher demandeur,
+
+Votre rendez-vous avec le bureau des permis est fixé au 3 juin à 14h. Au plaisir de vous accueillir.
+
+Bureau des Permis"
+b11-004,Rendez-vous confirmé — lundi 11h,"Bonjour,
+
+Rendez-vous confirmé pour lundi à 11h au centre administratif. Merci d'apporter une pièce d'identité et cette référence.
+
+Centre Administratif"
+b11-005,Rendez-vous visa confirmé,"Cher demandeur,
+
+Votre rendez-vous pour le visa est pris pour le 20 avril à 13h45. Les détails sont sur https://example-gov[.]tld/rdv.
+
+Bureau de l'Immigration"
+b11-006,Réservation du code de la route confirmée,"Bonjour,
+
+Votre examen du code de la route est confirmé pour vendredi à 8h30. Bonne chance !
+
+Services aux Conducteurs"
+b11-007,Rendez-vous à l'état civil,"Cher demandeur,
+
+Votre rendez-vous à l'état civil est mardi à 10h. Aucun document n'est requis à l'avance.
+
+Bureau de l'État Civil"
+b11-008,Rendez-vous municipal confirmé,"Bonjour,
+
+Rendez-vous confirmé pour votre demande de taxe d'habitation, mercredi à 15h. Référence : GV-4471.
+
+Mairie"
+b11-009,Votre rendez-vous est fixé au 12 mai,"Cher demandeur,
+
+Votre rendez-vous est fixé au 12 mai à 9h45. Vous pouvez le reporter gratuitement jusqu'à 24 heures avant.
+
+Centre de Services"
+b11-010,Entretien d'allocations confirmé,"Bonjour,
+
+Votre entretien de révision des allocations est confirmé pour jeudi à 14h15. Merci d'arriver quelques minutes en avance.
+
+Bureau des Allocations"
+b11-011,Rendez-vous carte d'identité,"Cher demandeur,
+
+Votre rendez-vous pour la carte d'identité est lundi à 11h30. Merci d'apporter un justificatif de domicile.
+
+Bureau des Identités"
+b11-012,Rendez-vous au service logement,"Bonjour,
+
+Votre rendez-vous avec le service logement est confirmé pour vendredi à 10h. Rendez-vous au guichet 4.
+
+Service Logement"
+b11-013,Réservation confirmée pour le 8 juin,"Cher demandeur,
+
+Votre réservation est confirmée pour le 8 juin à 13h. Numéro de référence GV-5523 pour l'enregistrement.
+
+Centre de Services"
+b11-014,Créneau de cérémonie de naturalisation,"Bonjour,
+
+Votre créneau pour la cérémonie de naturalisation est confirmé pour le 14 juillet à 10h. Les accompagnants sont les bienvenus.
+
+Bureau de l'État Civil"
+b11-015,Rendez-vous au centre des impôts,"Cher demandeur,
+
+Votre rendez-vous au centre des impôts est mercredi à 9h30. Aucun paiement n'est requis pour vous présenter.
+
+Centre des Impôts"
+b11-016,Entretien retraite confirmé,"Bonjour,
+
+Rendez-vous confirmé pour votre question de retraite, mardi à 14h. Merci d'apporter votre numéro de sécurité sociale.
+
+Bureau des Retraites"
+b11-017,Rendez-vous au centre de services,"Cher demandeur,
+
+Votre rendez-vous est fixé jeudi à 11h15 au centre de services. À très bientôt.
+
+Centre de Services"
+b11-018,Rendez-vous immatriculation de véhicule,"Bonjour,
+
+Confirmé : votre rendez-vous d'immatriculation de véhicule est le 5 mai à 15h30. Référence : GV-6612.
+
+Bureau des Véhicules"
+b11-019,Rendez-vous à la mairie,"Cher demandeur,
+
+Votre rendez-vous à la mairie est lundi à 10h45. Merci d'arriver par l'entrée principale.
+
+Mairie"
+b11-020,Retrait d'acte de naissance,"Bonjour,
+
+Rendez-vous confirmé pour le retrait d'acte de naissance vendredi à 9h. Merci d'apporter le récépissé de retrait.
+
+Bureau de l'État Civil"
+b11-021,Rendez-vous immigration,"Cher demandeur,
+
+Votre rendez-vous immigration est le 22 avril à 13h30. La liste complète est sur https://example-gov[.]tld/rdv.
+
+Bureau de l'Immigration"
+b11-022,Renouvellement de carte santé confirmé,"Bonjour,
+
+Votre renouvellement de carte santé est confirmé pour mardi à midi. La visite dure environ 15 minutes.
+
+Services de Santé"
+b11-023,Votre rendez-vous est pris pour le 10 juin,"Cher demandeur,
+
+Votre rendez-vous est pris pour le 10 juin à 10h15. Référence GV-7701. À bientôt.
+
+Centre de Services"
+b11-024,Demande d'urbanisme confirmée,"Bonjour,
+
+Rendez-vous confirmé pour votre demande d'urbanisme, mercredi à 14h45. Les plans sont consultables à l'arrivée.
+
+Service Urbanisme"
+b11-025,Rendez-vous à l'état civil jeudi,"Cher demandeur,
+
+Votre rendez-vous à l'état civil est jeudi à 9h50. Merci d'apporter les deux pièces d'identité indiquées.
+
+Bureau de l'État Civil"
+b11-026,Rendez-vous au pôle emploi,"Bonjour,
+
+Confirmé : votre rendez-vous au pôle emploi est lundi à 11h. Aucune participation n'est demandée pour venir.
+
+Pôle Emploi"
+b11-027,Votre réservation est fixée au 16 mai,"Cher demandeur,
+
+Votre réservation est fixée au 16 mai à 13h15. Nous enverrons un rappel la veille.
+
+Centre de Services"
+b11-028,Rendez-vous renouvellement de permis,"Bonjour,
+
+Rendez-vous confirmé pour votre renouvellement de permis vendredi à 10h30. Référence GV-8812 pour le guichet.
+
+Bureau des Permis"
+b11-029,Rendez-vous municipal mardi,"Cher demandeur,
+
+Votre rendez-vous municipal est mardi à 15h. Un parking est disponible à l'arrière du bâtiment.
+
+Mairie"
+b11-030,Rendez-vous confirmé pour le 24 avril,"Bonjour,
+
+Confirmé : votre rendez-vous est le 24 avril à 9h30. Merci d'apporter ce message ou votre référence.
+
+Centre de Services"
+b11-031,Rendez-vous de retrait de passeport,"Cher demandeur,
+
+Votre rendez-vous de retrait de passeport est mercredi à 11h45. Le guichet de retrait est au niveau 2.
+
+Bureau des Passeports"
+b11-032,Votre créneau de demande est confirmé,"Bonjour,
+
+Votre créneau de demande est confirmé pour jeudi à 14h30. Merci de vous présenter à l'accueil à votre arrivée.
+
+Centre de Services"
+b11-033,Rendez-vous fixé au 18 juin,"Cher demandeur,
+
+Votre rendez-vous est fixé au 18 juin à 10h. Vous pouvez le reporter à tout moment sur https://example-gov[.]tld/rdv.
+
+Centre de Services"
+b11-034,Rendez-vous à la préfecture,"Bonjour,
+
+Confirmé : votre rendez-vous à la préfecture est lundi à 9h15. Référence : GV-9923.
+
+Bureau des Véhicules"
+b11-035,Réservation à l'état civil vendredi,"Cher demandeur,
+
+Votre réservation à l'état civil est vendredi à 13h. Merci de prévoir 20 minutes pour la visite.
+
+Bureau de l'État Civil"
+b11-036,Rendez-vous fiscal,"Bonjour,
+
+Rendez-vous confirmé pour votre question fiscale, mardi à 10h30. Aucun document n'est requis au préalable.
+
+Centre des Impôts"
+b11-037,Rendez-vous avec la collectivité,"Cher demandeur,
+
+Votre rendez-vous avec la collectivité est mercredi à 14h. Merci d'entrer par le portail latéral.
+
+Collectivité Locale"
+b11-038,Rendez-vous confirmé pour le 26 mai,"Bonjour,
+
+Confirmé : votre rendez-vous est le 26 mai à 11h15. Nous avons hâte de vous accueillir.
+
+Centre de Services"
+b11-039,Rendez-vous au centre de services jeudi,"Cher demandeur,
+
+Votre rendez-vous au centre de services est jeudi à 9h45. Référence GV-1034 pour l'enregistrement automatique.
+
+Centre de Services"
+b11-040,Votre créneau est confirmé pour vendredi,"Bonjour,
+
+Votre créneau est confirmé pour vendredi à 15h30. Un rappel suivra 24 heures avant.
+
+Centre de Services"
+b12-001,Paiement reçu — merci,"Bonjour,
+
+Merci — nous avons bien reçu votre paiement de 24,99 €. Votre reçu est sur https://example-shop[.]tld/t/r8810.
+
+Harbour Goods"
+b12-002,Reçu de votre achat,"Bonjour,
+
+Voici votre reçu : 12,50 € réglés au Café du Coin, carte se terminant par 4821. Merci de votre visite !
+
+Café du Coin"
+b12-003,Votre paiement a abouti,"Cher client,
+
+Votre paiement de 89,00 € chez Maple & Co a abouti avec succès. Merci de conserver ce reçu.
+
+Maple & Co"
+b12-004,Merci pour votre achat,"Bonjour,
+
+Merci pour votre achat — 5,40 € débités de la carte •4821 chez Bean There Coffee.
+
+Bean There Coffee"
+b12-005,Paiement confirmé,"Bonjour,
+
+Paiement confirmé : 150,00 € au Garage Rivière. Numéro de reçu RG-2208.
+
+Garage Rivière"
+b12-006,Votre reçu de commande,"Cher client,
+
+Reçu de votre commande : 33,75 € réglés en ligne. Une copie détaillée est sur https://example-shop[.]tld/recu.
+
+Harbour Goods"
+b12-007,"Votre carte a été débitée de 7,20 €","Bonjour,
+
+Votre carte a été débitée de 7,20 € à la boulangerie. Merci — à très bientôt !
+
+La Boulangerie du Coin"
+b12-008,Paiement reçu — réservation de voyage,"Bonjour,
+
+Paiement reçu : 240,00 € chez Horizon Voyages. Cet e-mail constitue votre confirmation et votre reçu.
+
+Horizon Voyages"
+b12-009,Reçu — renouvellement streaming,"Cher client,
+
+Reçu : 18,99 € pour le renouvellement de votre abonnement streaming. Votre prochaine facturation est le 1er juin.
+
+StreamNow"
+b12-010,Paiement chez Fern & Thread,"Bonjour,
+
+Merci ! 62,30 € réglés chez Fern & Thread, carte se terminant par 4821. Votre reçu est dans l'appli.
+
+Fern & Thread"
+b12-011,Votre paiement sur la boutique d'applis a réussi,"Bonjour,
+
+Votre paiement de 9,99 € sur la boutique d'applis a réussi. Merci de le conserver pour vos archives.
+
+Boutique d'Applis"
+b12-012,Reçu — Cabinet Dentaire,"Cher client,
+
+Reçu : 410,00 € au Cabinet Dentaire, carte •4821. Pour toute question, appelez-nous.
+
+Cabinet Dentaire"
+b12-013,Paiement confirmé — Olive Lane,"Bonjour,
+
+Paiement confirmé — 27,50 € chez Olive Lane. Merci pour votre achat aujourd'hui.
+
+Olive Lane"
+b12-014,Votre carte a été débitée — hôtel,"Bonjour,
+
+Votre carte a été débitée de 135,00 € pour la réservation d'hôtel. Référence du reçu : HB-7741.
+
+Horizon Voyages"
+b12-015,Reçu — rechargement de bus,"Cher client,
+
+Reçu : 3,80 € pour votre rechargement de bus. Votre solde est désormais de 14,20 €. Bon trajet !
+
+Transports de la Ville"
+b12-016,Paiement pour la commande n°8842,"Bonjour,
+
+Merci pour votre paiement de 55,00 € chez Harbour Goods. La commande n°8842 est confirmée et réglée.
+
+Harbour Goods"
+b12-017,"Votre paiement a abouti — 19,95 €","Bonjour,
+
+Votre paiement de 19,95 € a abouti. Le reçu est disponible sur https://example-shop[.]tld/t/r8820.
+
+Maple & Co"
+b12-018,Reçu — Pépinière Green Thumb,"Cher client,
+
+Reçu : 74,00 € à la Pépinière Green Thumb, carte se terminant par 4821. Bonnes plantations !
+
+Pépinière Green Thumb"
+b12-019,Paiement reçu — cinéma,"Bonjour,
+
+Paiement reçu — 11,00 € au cinéma. Bon film ! Voici votre reçu.
+
+Cinéma de la Ville"
+b12-020,Votre paiement de frais de formation,"Bonjour,
+
+Votre carte •4821 a été débitée de 320,00 € pour les frais de formation. Référence du reçu : CF-3390.
+
+Centre de Formation"
+b12-021,Reçu — bureau de presse,"Cher client,
+
+Reçu : 6,25 € au bureau de presse. Merci — bonne journée !
+
+Presse du Coin"
+b12-022,"Paiement confirmé — 48,60 €","Bonjour,
+
+Paiement confirmé : 48,60 € chez Harbour Goods. Un reçu détaillé figure dans votre compte.
+
+Harbour Goods"
+b12-023,Paiement d'abonnement — Peak Fitness,"Bonjour,
+
+Merci ! 99,00 € réglés chez Peak Fitness pour votre abonnement annuel. Votre reçu est joint.
+
+Peak Fitness"
+b12-024,Votre paiement en pharmacie,"Cher client,
+
+Votre paiement de 14,40 € à la pharmacie a réussi. Merci de conserver ce reçu.
+
+Pharmacie de la Ville"
+b12-025,Reçu — Bright Sparks Électricité,"Bonjour,
+
+Reçu : 210,00 € chez Bright Sparks Électricité, carte se terminant par 4821. Merci de votre confiance.
+
+Bright Sparks Électricité"
+b12-026,Paiement reçu — fleuriste,"Bonjour,
+
+Paiement reçu — 8,90 € chez le fleuriste. Joli choix ! Voici votre confirmation.
+
+Le Stand aux Fleurs"
+b12-027,Votre paiement de billet de train,"Cher client,
+
+Votre carte a été débitée de 45,00 € pour le billet de train. Référence du reçu : TR-5567. Bon voyage !
+
+Services Ferroviaires"
+b12-028,Reçu — licence logicielle,"Bonjour,
+
+Reçu : 29,99 € pour votre licence logicielle. Elle se renouvelle annuellement ; vous pouvez l'annuler à tout moment dans les réglages.
+
+SoftWorks"
+b12-029,"Merci pour votre achat — 16,80 €","Bonjour,
+
+Merci pour votre achat de 16,80 € chez Bean There Coffee. Un point de fidélité a été ajouté.
+
+Bean There Coffee"
+b12-030,Paiement d'acompte confirmé,"Cher client,
+
+Paiement confirmé : un acompte de 500,00 € à l'Agence de Location. Référence du reçu CL-8890 pour votre dossier.
+
+Agence de Location"
+b12-031,Votre paiement à la boutique du musée,"Bonjour,
+
+Votre paiement de 22,00 € à la boutique du musée a abouti. Profitez de votre nouvelle affiche !
+
+Boutique du Musée"
+b12-032,Reçu — jardinerie,"Bonjour,
+
+Reçu : 37,45 € à la jardinerie, carte •4821. Merci, et à la prochaine.
+
+Pépinière Green Thumb"
+b12-033,"Paiement reçu — 64,00 €","Cher client,
+
+Paiement reçu — 64,00 € chez Harbour Goods. Votre reçu est enregistré dans l'appli.
+
+Harbour Goods"
+b12-034,Votre paiement de déjeuner,"Bonjour,
+
+Votre carte a été débitée de 13,30 € pour le déjeuner au Café du Coin. Merci de votre visite !
+
+Café du Coin"
+b12-035,Reçu — Apex Plomberie,"Bonjour,
+
+Reçu : 175,00 € chez Apex Plomberie, carte se terminant par 4821. Les détails de garantie sont à l'intérieur.
+
+Apex Plomberie"
+b12-036,Paiement de stationnement confirmé,"Cher client,
+
+Paiement confirmé : 9,00 € pour la session de stationnement. Référence du reçu : PK-2290. Conduite prudente.
+
+Stationnement de la Ville"
+b12-037,Paiement chez Olive Lane,"Bonjour,
+
+Merci ! 81,50 € réglés chez Olive Lane, carte •4821. Votre reçu complet est sur https://example-shop[.]tld/recu.
+
+Olive Lane"
+b12-038,Votre paiement de voyage a réussi,"Bonjour,
+
+Votre paiement de 58,25 € chez Horizon Voyages a réussi. Bon voyage !
+
+Horizon Voyages"
+b12-039,Reçu — kiosque,"Cher client,
+
+Reçu : 4,50 € au kiosque. Excellente après-midi — merci de votre passage.
+
+Kiosque de la Gare"
+b12-040,Paiement reçu — Bright Homes,"Bonjour,
+
+Paiement reçu — 126,00 € chez Bright Homes. Votre commande est réglée intégralement. Référence du reçu BH-4412.
+
+Bright Homes"
+b13-001,Support pour la réunion de demain,"Bonjour,
+
+Voici le support pour la réunion de demain : https://example-docs[.]tld/t/plan2026. À 10h !
+
+À bientôt,
+Alex"
+b13-002,Ordre du jour avant l'appel de jeudi,"Bonjour,
+
+Je partage l'ordre du jour avant l'appel de jeudi. Jette un œil quand tu as un moment.
+
+Merci,
+Jordan"
+b13-003,Tableau de budget pour notre 14h,"Bonjour,
+
+J'ai déposé le tableau de budget dans le dossier partagé pour notre 14h. Fais signe s'il ne s'ouvre pas.
+
+Sam"
+b13-004,Mes notes avant notre point,"Bonjour,
+
+J'ai ajouté mes notes au doc projet avant notre point : https://example-docs[.]tld/t/notes44.
+
+À tout à l'heure,
+Priya"
+b13-005,Slides pour vendredi,"Bonjour,
+
+Les slides de vendredi sont prêtes. N'hésite pas à ajouter des commentaires avant notre réunion.
+
+Merci,
+Chris"
+b13-006,Brouillon du rapport pour relecture,"Bonjour,
+
+Je partage le brouillon du rapport pour relecture. Notre réunion est à 11h ; je peux le présenter alors.
+
+Taylor"
+b13-007,Brief client pour lundi,"Bonjour,
+
+Le brief client est dans le dossier pour le point de lundi. Le lien est dans l'invitation du calendrier.
+
+Morgan"
+b13-008,Doc de planification pour demain,"Bonjour,
+
+J'ai partagé le doc de planification pour notre session de demain : https://example-docs[.]tld/t/sprint9.
+
+Dev"
+b13-009,Tableur pour la revue financière,"Bonjour,
+
+Voici le tableur pour la revue financière. L'onglet 2 contient les chiffres de ce mois.
+
+Merci,
+Robin"
+b13-010,Notes et prochain ordre du jour,"Bonjour,
+
+Je partage les notes de la réunion de la semaine dernière ainsi que l'ordre du jour de la prochaine.
+
+Bonne lecture,
+Alex"
+b13-011,Doc de proposition pour mercredi,"Bonjour,
+
+Le doc de proposition est prêt à consulter avant mercredi. Les commentaires sont bienvenus.
+
+Jordan"
+b13-012,Maquettes design pour notre 15h,"Bonjour,
+
+J'ai déposé les maquettes design dans le drive partagé pour notre 15h. Jette un œil avant si tu peux.
+
+Sam"
+b13-013,Synthèse de recherche pour notre 10h,"Bonjour,
+
+La synthèse de recherche est partagée : https://example-docs[.]tld/t/research. On en discute à 10h.
+
+Priya"
+b13-014,Planning du lancement pour le stand-up,"Bonjour,
+
+Je partage le planning du lancement. Passons en revue les dates clés au stand-up de demain.
+
+Chris"
+b13-015,Doc pour notre entretien individuel,"Bonjour,
+
+Voici le doc pour notre entretien individuel. Aucune préparation nécessaire — c'est juste pour que tu l'aies vu.
+
+Taylor"
+b13-016,Chiffres du T2 avant la prépa du conseil,"Bonjour,
+
+J'ai partagé les chiffres du T2 avant la préparation de la réunion du conseil. Le lien est dans l'invitation.
+
+Morgan"
+b13-017,Supports de l'atelier pour jeudi,"Bonjour,
+
+Les supports de l'atelier sont dans le dossier. À jeudi après-midi !
+
+Dev"
+b13-018,Projet de contrat pour commentaire,"Bonjour,
+
+Je partage le projet de contrat pour commentaire avant notre rendez-vous avec le juridique à 14h. Merci.
+
+Robin"
+b13-019,Checklist d'intégration pour notre 9h,"Bonjour,
+
+La checklist d'intégration est prête : https://example-docs[.]tld/t/onboard. Pour notre 9h.
+
+Alex"
+b13-020,Résultats du sondage pour la revue,"Bonjour,
+
+J'ai déposé les résultats du sondage dans le doc partagé. On pourra les parcourir à la revue.
+
+Jordan"
+b13-021,Feuille de route mise à jour pour la planification,"Bonjour,
+
+Voici la feuille de route mise à jour pour la session de planification de demain. L'édition est ouverte.
+
+Sam"
+b13-022,Slides — ton avis sur la slide 6,"Bonjour,
+
+Je partage les slides dont je t'ai parlé. La slide 6 est le point sur lequel j'aimerais ton avis en réunion.
+
+Priya"
+b13-023,Notes de rétro avant vendredi,"Bonjour,
+
+Les notes de rétro sont partagées avant vendredi. Ajoute ce que j'ai oublié.
+
+Chris"
+b13-024,Grille de prix pour l'échange fournisseur,"Bonjour,
+
+J'ai partagé la grille de prix pour notre échange avec le fournisseur : https://example-docs[.]tld/t/pr.
+
+Taylor"
+b13-025,Plan de l'événement pour lundi,"Bonjour,
+
+Le plan de l'événement est dans le dossier pour lundi. Le déroulé est en dernière page.
+
+Morgan"
+b13-026,Brouillon de l'e-mail pour relecture,"Bonjour,
+
+Je partage le brouillon du texte de l'e-mail pour relecture. Finalisons-le au point de 11h.
+
+Dev"
+b13-027,Doc de débrief d'entretiens,"Bonjour,
+
+Voici le doc pour notre débrief d'entretiens. Les notes sont anonymisées comme convenu.
+
+Robin"
+b13-028,Rapport d'analytics pour mercredi,"Bonjour,
+
+J'ai déposé le rapport d'analytics dans le drive partagé. On le décortiquera au point de mercredi.
+
+Alex"
+b13-029,Synthèse stratégie d'une page pour jeudi,"Bonjour,
+
+La synthèse stratégie d'une page est prête : https://example-docs[.]tld/t/strategy. Pour jeudi.
+
+Jordan"
+b13-030,Support de formation pour la session,"Bonjour,
+
+Je partage le support de formation avant la session. Pas besoin de tout lire — l'essentiel est en haut.
+
+Sam"
+b13-031,Notes de passation avant mon départ,"Bonjour,
+
+Les notes de passation sont partagées avant mon départ. Parcourons-les à 14h.
+
+Priya"
+b13-032,Liste des parties prenantes pour la planification,"Bonjour,
+
+J'ai partagé la liste des parties prenantes pour notre réunion de planification. Ajoute les oublis.
+
+Chris"
+b13-033,Synthèse des retours pour la revue,"Bonjour,
+
+Voici la synthèse des retours pour la revue. Les thèmes sont regroupés en page 2.
+
+Taylor"
+b13-034,Brief de campagne pour lundi,"Bonjour,
+
+Je partage le brief de campagne pour lundi. Les commentaires sont ouverts jusqu'à vendredi si tu veux contribuer.
+
+Morgan"
+b13-035,Doc des résultats de tests pour le tri,"Bonjour,
+
+Le doc des résultats de tests est prêt pour notre tri de bugs à 10h. Le lien est aussi dans Slack.
+
+Dev"
+b13-036,Ordre du jour et pré-lectures,"Bonjour,
+
+J'ai déposé l'ordre du jour et les pré-lectures dans le dossier pour demain. Lecture légère, promis.
+
+Robin"
+b13-037,Proposition de partenariat pour notre appel,"Bonjour,
+
+La proposition de partenariat est partagée : https://example-docs[.]tld/t/partner. Pour notre appel de 15h.
+
+Alex"
+b13-038,Organigramme mis à jour,"Bonjour,
+
+Je partage l'organigramme mis à jour avant la réunion d'équipe. Fais signe pour toute correction.
+
+Jordan"
+b13-039,Doc pour le séminaire de planification,"Bonjour,
+
+Voici le doc pour le séminaire de planification. Les sections sont découpées par chantier.
+
+Sam"
+b13-040,Slides finales pour demain,"Bonjour,
+
+J'ai partagé les slides finales pour demain. Tout est prêt — rendez-vous dans la salle à 9h30 !
+
+Priya"
+b14-001,Votre facture d'électricité d'avril,"Cher client,
+
+Votre facture d'électricité d'avril est prête : 62,40 €, prélevée par prélèvement automatique le 28. Aucune action n'est nécessaire.
+
+Énergie de la Ville"
+b14-002,Facture d'eau émise,"Bonjour,
+
+Votre facture d'eau a été émise — 31,00 €, prélevée par prélèvement automatique le 5 mai. Ceci est pour vos archives.
+
+Services des Eaux"
+b14-003,Votre facture de gaz est prête,"Cher client,
+
+Votre facture de gaz de 54,20 € est prête. Le paiement sera prélevé automatiquement le 1er.
+
+Énergie de la Ville"
+b14-004,Facture d'énergie trimestrielle,"Bonjour,
+
+Votre facture d'énergie trimestrielle est prête : 88,15 €. Votre prélèvement automatique s'en charge — rien à faire.
+
+Énergie de la Ville"
+b14-005,Votre facture internet de mai,"Cher client,
+
+Votre facture internet de mai est de 29,99 €. Nous la prélèverons par prélèvement automatique le 15, comme d'habitude.
+
+NetLink Internet"
+b14-006,Échéance de taxe d'habitation,"Bonjour,
+
+Votre échéance de taxe d'habitation de 145,00 € est due le 1er juin, prélevée automatiquement. Aucune action n'est requise.
+
+Mairie"
+b14-007,Votre facture d'énergie est prête,"Cher client,
+
+Votre facture d'énergie est prête : 47,80 €, avec prélèvement le 3. Consultez-la sur https://example-utility[.]tld/facture.
+
+Énergie de la Ville"
+b14-008,Facture de téléphone émise,"Bonjour,
+
+Votre facture de téléphone a été émise — 18,00 €, prélevée le 10 par prélèvement automatique. Pour votre information uniquement.
+
+Services Mobiles"
+b14-009,Votre facture d'eau est disponible,"Cher client,
+
+Votre facture d'eau de 27,50 € est désormais disponible. Le paiement sera prélevé automatiquement la semaine prochaine.
+
+Services des Eaux"
+b14-010,Facture d'électricité prête,"Bonjour,
+
+Votre facture d'électricité est prête : 71,30 € ce mois. Votre prélèvement automatique s'en charge.
+
+Énergie de la Ville"
+b14-011,Facture d'énergie combinée,"Cher client,
+
+Votre facture de gaz et d'électricité est de 102,00 €, avec prélèvement le 28. Rien n'est nécessaire de votre part.
+
+Énergie de la Ville"
+b14-012,Facture internet de juin,"Bonjour,
+
+Votre facture internet de juin est de 35,00 €, due par prélèvement automatique le 12. Pour vos archives.
+
+NetLink Internet"
+b14-013,Votre facture de taxe d'habitation est émise,"Cher client,
+
+Votre facture de taxe d'habitation a été émise — 140,00 € par mois, prélevés automatiquement. Aucune action n'est nécessaire.
+
+Mairie"
+b14-014,Facture d'énergie du mois,"Bonjour,
+
+Votre facture d'énergie est prête : 44,60 € ce mois. Nous la prélèverons le 1er, comme convenu.
+
+Énergie de la Ville"
+b14-015,Votre facture mobile est disponible,"Cher client,
+
+Votre facture mobile de 22,99 € est disponible. Le prélèvement automatique est le 7. Juste pour vous tenir informé.
+
+Services Mobiles"
+b14-016,Facture d'eau — prélèvement le 20,"Bonjour,
+
+Votre facture d'eau a été émise : 33,20 €, prélevée par prélèvement automatique le 20. Ceci est une simple notification.
+
+Services des Eaux"
+b14-017,Facture d'électricité trimestrielle,"Cher client,
+
+Votre facture d'électricité du trimestre est de 95,00 €. Le paiement est géré par prélèvement automatique — soyez tranquille.
+
+Énergie de la Ville"
+b14-018,Facture internet prête,"Bonjour,
+
+Votre facture internet est prête : 28,40 €, prélevée automatiquement le 15. Aucune action requise.
+
+NetLink Internet"
+b14-019,Votre relevé d'énergie,"Cher client,
+
+Votre relevé d'énergie est de 59,90 € ce mois, avec prélèvement le 2.
+
+Énergie de la Ville"
+b14-020,Facture de gaz émise,"Bonjour,
+
+Votre facture de gaz a été émise — 41,75 €, prélevée par prélèvement automatique le 5. Pour votre information.
+
+Énergie de la Ville"
+b14-021,Taxe d'habitation due le 1er juillet,"Cher client,
+
+Votre échéance de taxe d'habitation de 150,00 € est due le 1er juillet, prélevée automatiquement. Rien à faire.
+
+Mairie"
+b14-022,Facture d'eau prête,"Bonjour,
+
+Votre facture d'eau est prête : 37,00 € ce trimestre. Votre prélèvement automatique s'en chargera le 18.
+
+Services des Eaux"
+b14-023,Votre facture de téléphone est disponible,"Cher client,
+
+Votre facture de téléphone de 19,50 € est disponible. Le paiement est le 10 par prélèvement automatique.
+
+Services Mobiles"
+b14-024,Facture d'électricité émise,"Bonjour,
+
+Votre facture d'électricité a été émise : 66,80 €, prélevée automatiquement le 28. Pour vos archives.
+
+Énergie de la Ville"
+b14-025,Facture internet du mois,"Cher client,
+
+Votre facture internet du mois est de 30,00 €, avec prélèvement le 14, comme d'habitude.
+
+NetLink Internet"
+b14-026,Facture d'énergie prête — prélèvement en place,"Bonjour,
+
+Votre facture d'énergie est prête : 52,10 € ce mois. Aucune action n'est nécessaire — votre prélèvement automatique est en place.
+
+Énergie de la Ville"
+b14-027,Votre facture d'eau est émise,"Cher client,
+
+Votre facture d'eau de 29,80 € est désormais émise. Nous prélèverons le paiement le 6 automatiquement.
+
+Services des Eaux"
+b14-028,Facture de gaz de mai,"Bonjour,
+
+Votre facture de gaz de mai est de 48,30 €, prélevée par prélèvement automatique le 1er. Ceci est une notification de courtoisie.
+
+Énergie de la Ville"
+b14-029,Votre facture de taxe d'habitation est prête,"Cher client,
+
+Votre facture de taxe d'habitation est prête — 138,00 € par mois, prélevés automatiquement. Aucune action n'est nécessaire.
+
+Mairie"
+b14-030,Facture d'énergie combinée prête,"Bonjour,
+
+Votre facture est prête : 73,50 € pour l'énergie combinée. Le prélèvement le 3 la couvre intégralement.
+
+Énergie de la Ville"
+b14-031,"Votre facture mobile est disponible — 24,00 €","Cher client,
+
+Votre facture mobile de 24,00 € est disponible. Le paiement est prélevé le 9 par prélèvement automatique.
+
+Services Mobiles"
+b14-032,Relevé d'électricité émis,"Bonjour,
+
+Votre relevé d'électricité a été émis : 58,00 €, dû par prélèvement automatique le 27. Pour vos archives.
+
+Énergie de la Ville"
+b14-033,"Votre facture internet est de 32,99 €","Cher client,
+
+Votre facture internet est de 32,99 € ce mois, prélevée automatiquement le 13.
+
+NetLink Internet"
+b14-034,Facture d'eau prête — ce trimestre,"Bonjour,
+
+Votre facture d'eau est prête : 45,20 € ce trimestre. Votre prélèvement automatique s'en charge le 19.
+
+Services des Eaux"
+b14-035,Votre facture de gaz est émise,"Cher client,
+
+Votre facture de gaz de 50,60 € a été émise. Le paiement est le 2 par prélèvement automatique. Rien n'est nécessaire.
+
+Énergie de la Ville"
+b14-036,Taxe d'habitation due le 1er août,"Bonjour,
+
+Votre échéance de taxe d'habitation de 142,00 € est due le 1er août, prélevée automatiquement. Juste pour information.
+
+Mairie"
+b14-037,"Votre facture d'énergie du mois — 61,25 €","Cher client,
+
+Votre facture d'énergie du mois est de 61,25 €, avec prélèvement le 1er. Aucune action de votre part.
+
+Énergie de la Ville"
+b14-038,"Facture de téléphone émise — 21,00 €","Bonjour,
+
+Votre facture de téléphone a été émise : 21,00 €, prélevée le 8 par prélèvement automatique. Consultez-la sur https://example-utility[.]tld/facture.
+
+Services Mobiles"
+b14-039,"Votre facture d'eau est disponible — 26,90 €","Cher client,
+
+Votre facture d'eau de 26,90 € est désormais disponible. Nous la prélèverons automatiquement le 21.
+
+Services des Eaux"
+b14-040,Facture d'électricité trimestrielle prête,"Bonjour,
+
+Votre facture est prête : 69,40 € pour l'électricité de ce trimestre. Votre prélèvement automatique la couvre. Pour archives uniquement.
+
+Énergie de la Ville"
+b15-001,Merci pour votre don,"Cher donateur,
+
+Merci pour votre généreux don le mois dernier — il aide déjà. Avec gratitude, l'équipe.
+
+Association Mains Ouvertes"
+b15-002,Votre don a fait la différence,"Bonjour,
+
+Votre don de 25 € a fait une vraie différence. Merci beaucoup pour votre soutien à notre action !
+
+Association Mains Ouvertes"
+b15-003,Un merci du fond du cœur,"Cher donateur,
+
+Un merci du fond du cœur pour votre don. Nous l'avons immédiatement mis au service de la communauté.
+
+Fonds Avenirs Lumineux"
+b15-004,Merci — de nouveaux groupes de lecture,"Bonjour,
+
+Merci ! Votre contribution récente a aidé à financer trois nouveaux groupes de lecture. Vous êtes formidable.
+
+Association Alphabétisation"
+b15-005,Votre soutien fait des vagues,"Cher donateur,
+
+Nous sommes tellement reconnaissants de votre soutien. Votre don de la semaine dernière fait des vagues — merci.
+
+Association Mains Ouvertes"
+b15-006,Merci de donner,"Bonjour,
+
+Merci de donner. Grâce à vous, davantage de familles ont été nourries cet hiver. Avec affection.
+
+La Table Solidaire"
+b15-007,Votre générosité compte énormément,"Cher donateur,
+
+Votre générosité compte énormément. Merci pour votre don — un bilan complet suivra par e-mail.
+
+Association Mains Ouvertes"
+b15-008,Merci de soutenir le refuge,"Bonjour,
+
+Merci de soutenir le refuge. Votre don aide à garder les portes ouvertes. Sincèrement reconnaissants.
+
+Refuge Sûr"
+b15-009,Un grand merci,"Cher donateur,
+
+Un grand merci pour votre don. Chaque euro va plus loin que vous ne l'imaginez.
+
+Fonds Avenirs Lumineux"
+b15-010,Nous tenions à vous remercier,"Bonjour,
+
+Nous tenions à vous remercier pour votre don récent. Il aide de vraies personnes, dès maintenant.
+
+Association Mains Ouvertes"
+b15-011,Merci — du nouveau matériel financé,"Cher donateur,
+
+Merci ! Votre soutien ce mois a financé du nouveau matériel pour le club de jeunes. C'est magnifique.
+
+Avenirs Jeunesse"
+b15-012,Reconnaissants pour votre don,"Bonjour,
+
+« Reconnaissants » est un faible mot — merci pour votre don. Toute l'équipe vous remercie.
+
+Association Mains Ouvertes"
+b15-013,Merci — planter 200 arbres,"Cher donateur,
+
+Merci pour votre générosité. Votre don nous aide à planter 200 arbres cette saison.
+
+Terre Verte"
+b15-014,Touchés par votre soutien,"Bonjour,
+
+Nous sommes touchés par votre soutien continu. Merci pour votre don — il compte énormément.
+
+Association Mains Ouvertes"
+b15-015,Merci — votre don a atteint le projet,"Cher donateur,
+
+Merci de donner si généreusement. Votre contribution a atteint le projet en quelques jours.
+
+Fonds Avenirs Lumineux"
+b15-016,Un chaleureux merci,"Bonjour,
+
+Un chaleureux merci pour votre don le mois dernier. Vous avez aidé plus que vous ne le réalisez.
+
+Association Mains Ouvertes"
+b15-017,Merci — 500 familles aidées,"Cher donateur,
+
+Merci ! Grâce à des donateurs comme vous, notre banque alimentaire a aidé 500 familles ce mois.
+
+La Table Solidaire"
+b15-018,Votre don reçu avec gratitude,"Bonjour,
+
+Votre don a été reçu avec une profonde gratitude. Nous partagerons son impact bientôt.
+
+Association Mains Ouvertes"
+b15-019,Merci — des manteaux chauds pour les enfants,"Cher donateur,
+
+Merci pour votre don. Il finance des manteaux chauds pour des enfants cet hiver.
+
+Chaleur d'Hiver"
+b15-020,Reconnaissants pour votre don récent,"Bonjour,
+
+Nous sommes tellement reconnaissants. Votre don récent a aidé notre équipe de secours à intervenir plus vite. Merci.
+
+Association Mains Ouvertes"
+b15-021,Merci — soutenir les aidants locaux,"Cher donateur,
+
+Merci pour votre gentillesse. Votre don soutient déjà des aidants locaux. Avec gratitude.
+
+Réseau des Aidants"
+b15-022,Un merci sincère,"Bonjour,
+
+Un merci sincère pour votre don. Votre soutien fait fonctionner notre ligne d'écoute jour et nuit.
+
+Association Mains Ouvertes"
+b15-023,Merci — objectif eau potable atteint,"Cher donateur,
+
+Merci ! Votre contribution de la semaine dernière nous a aidés à atteindre notre objectif d'eau potable. Incroyable.
+
+Eau pour Tous"
+b15-024,Nous vous apprécions,"Bonjour,
+
+Nous vous apprécions plus que les mots ne peuvent le dire. Merci pour votre généreux don.
+
+Association Mains Ouvertes"
+b15-025,Merci — financer une recherche essentielle,"Cher donateur,
+
+Merci de soutenir notre cause. Votre don aide à financer une recherche essentielle. Reconnaissants.
+
+Fonds de Recherche"
+b15-026,Votre don a apporté des sourires,"Bonjour,
+
+Votre don a apporté le sourire sur bien des visages. Merci d'avoir été si attentionné.
+
+Association Mains Ouvertes"
+b15-027,Merci — le jardin communautaire,"Cher donateur,
+
+Merci pour votre don. Il aide à garder le jardin communautaire fleuri. Avec gratitude.
+
+Terre Verte"
+b15-028,Profondément reconnaissants,"Bonjour,
+
+Nous sommes profondément reconnaissants. Votre don ce mois a soutenu 40 colis de soins hospitaliers.
+
+Association Mains Ouvertes"
+b15-029,Merci — un repos bien mérité,"Cher donateur,
+
+Merci ! Votre générosité a permis à un jeune aidant de prendre un repos bien mérité. Vous êtes formidable.
+
+Réseau des Aidants"
+b15-030,Un merci chaleureux du sanctuaire,"Bonjour,
+
+Un merci chaleureux pour votre contribution. Les animaux du sanctuaire vous remercient aussi !
+
+Havre des Animaux"
+b15-031,Merci — vous avez éclairé un moment difficile,"Cher donateur,
+
+Merci pour votre don le mois dernier. Vous avez aidé à éclairer un moment difficile pour quelqu'un.
+
+Association Mains Ouvertes"
+b15-032,Reconnaissants au-delà des mots,"Bonjour,
+
+Nous sommes reconnaissants au-delà des mots. Merci de soutenir notre programme d'alphabétisation.
+
+Association Alphabétisation"
+b15-033,Merci — des séances de musicothérapie,"Cher donateur,
+
+Merci de donner. Votre don a financé des séances de musicothérapie pour dix enfants ce trimestre.
+
+Association Mains Ouvertes"
+b15-034,Votre soutien change des vies,"Bonjour,
+
+Votre soutien change des vies. Merci infiniment pour votre don récent et généreux.
+
+Association Mains Ouvertes"
+b15-035,Merci — trois villages de plus atteints,"Cher donateur,
+
+Merci ! Grâce à vous, notre bibliothèque mobile a atteint trois villages de plus cette année.
+
+Association Alphabétisation"
+b15-036,Un chaleureux merci de nous tous,"Bonjour,
+
+Un chaleureux merci de nous tous. Votre don a aidé à approvisionner l'abri d'hiver.
+
+Refuge Sûr"
+b15-037,Merci pour votre gentillesse et votre confiance,"Cher donateur,
+
+Merci pour votre gentillesse et votre confiance. Votre don fait déjà la différence aujourd'hui.
+
+Association Mains Ouvertes"
+b15-038,Nous ne vous remercierons jamais assez,"Bonjour,
+
+Nous ne vous remercierons jamais assez. Votre contribution a soutenu des aides d'urgence aux familles.
+
+Association Mains Ouvertes"
+b15-039,Merci — un mot sur notre impact,"Cher donateur,
+
+Merci pour votre don. Un petit mot sur notre impact est en route vers votre boîte mail.
+
+Association Mains Ouvertes"
+b15-040,Votre générosité nous émeut,"Bonjour,
+
+Votre générosité nous émeut. Merci de donner — et de croire en cette action.
+
+Association Mains Ouvertes"
+b16-001,Invitation à un entretien — poste d'analyste,"Cher candidat,
+
+Bonne nouvelle ! Nous aimerions vous recevoir en entretien pour le poste d'analyste. Merci de nous indiquer vos disponibilités.
+
+Service RH, Meridian"
+b16-002,Nous serions ravis de vous rencontrer,"Bonjour,
+
+Merci pour votre candidature. Nous serions ravis de vous rencontrer — êtes-vous libre pour un échange la semaine prochaine ?
+
+Recrutement, Harbour Co"
+b16-003,Invitation à un entretien,"Cher candidat,
+
+L'équipe de recrutement a apprécié votre candidature et aimerait échanger. Trouvons un moment qui vous convient.
+
+Service RH"
+b16-004,Entretien — poste marketing,"Bonjour,
+
+Vous êtes invité à un entretien pour le poste marketing. Choisissez un créneau sur https://example-careers[.]tld/book.
+
+Équipe Recrutement"
+b16-005,Invitation à un premier entretien,"Cher candidat,
+
+Nous aimerions vous convier à un premier entretien. Mardi ou mercredi vous conviendrait-il ?
+
+Service RH"
+b16-006,Vous êtes présélectionné,"Bonjour,
+
+Bonne nouvelle — vous êtes présélectionné. Pouvons-nous organiser un appel vidéo cette semaine ?
+
+Équipe Recrutement"
+b16-007,Invitation — votre CV nous a séduits,"Cher candidat,
+
+Votre CV nous a séduits. Trouvons un moment qui vous arrange pour un entretien.
+
+Service RH"
+b16-008,Entretien — poste de designer,"Bonjour,
+
+Merci pour votre candidature au poste de designer. Nous aimerions vous rencontrer. Quelles sont vos disponibilités ?
+
+Équipe Recrutement"
+b16-009,Vous êtes invité en entretien,"Cher candidat,
+
+Vous êtes invité en entretien — ce sera un échange de 45 minutes avec deux membres de l'équipe.
+
+Service RH"
+b16-010,Nous souhaitons faire avancer votre candidature,"Bonjour,
+
+Bonne nouvelle ! Nous souhaitons faire avancer votre candidature. Un appel jeudi serait-il possible ?
+
+Équipe Recrutement"
+b16-011,Entretien — poste de développeur,"Cher candidat,
+
+Invitation à un entretien pour le poste de développeur. Réservez un créneau sur https://example-careers[.]tld/slots.
+
+Service RH"
+b16-012,Votre candidature a retenu notre attention,"Bonjour,
+
+Votre candidature a retenu notre attention. Nous aimerions vous recevoir pour un premier entretien la semaine prochaine.
+
+Équipe Recrutement"
+b16-013,Vous avez atteint l'étape de l'entretien,"Cher candidat,
+
+Félicitations — vous avez atteint l'étape de l'entretien. Quand seriez-vous libre pour échanger ?
+
+Service RH"
+b16-014,Le jury aimerait vous rencontrer,"Bonjour,
+
+Merci d'avoir postulé. Le jury aimerait vous rencontrer. Merci de nous indiquer vos disponibilités.
+
+Équipe Recrutement"
+b16-015,Invitation — parlez-nous de votre expérience,"Cher candidat,
+
+Nous aimerions en savoir plus sur votre expérience. Lundi conviendrait-il pour un entretien ?
+
+Service RH"
+b16-016,Entretien — poste aux opérations,"Bonjour,
+
+Bonne nouvelle ! Vous êtes invité à un entretien pour le poste aux opérations. Un lien suit par e-mail.
+
+Équipe Recrutement"
+b16-017,Nous avons apprécié votre candidature,"Cher candidat,
+
+Nous avons apprécié la lecture de votre candidature. Pouvons-nous organiser un court entretien cette semaine ?
+
+Service RH"
+b16-018,Premier entretien — réservez un créneau,"Bonjour,
+
+Vous êtes invité à un premier entretien. Choisissez un horaire sur https://example-careers[.]tld/book.
+
+Équipe Recrutement"
+b16-019,Votre candidature nous a impressionnés,"Cher candidat,
+
+Bonne nouvelle — votre candidature nous a impressionnés. Nous aimerions organiser un entretien. Libre quand ?
+
+Service RH"
+b16-020,Entretien — poste finance,"Bonjour,
+
+Merci d'avoir postulé au poste finance. Nous aimerions vous recevoir — trouvons un moment adapté.
+
+Équipe Recrutement"
+b16-021,Entretien — poste d'enseignant,"Cher candidat,
+
+Nous serions ravis de vous rencontrer pour le poste d'enseignant. Une visite la semaine prochaine serait-elle possible ?
+
+Service RH"
+b16-022,Vous êtes présélectionné — disponibilités ?,"Bonjour,
+
+Vous êtes présélectionné ! Nous aimerions vous recevoir en entretien. Vos disponibilités, s'il vous plaît ?
+
+Équipe Recrutement"
+b16-023,Un échange informel,"Cher candidat,
+
+Bonne nouvelle ! L'équipe aimerait vous recevoir en entretien. C'est un échange informel de 30 minutes.
+
+Service RH"
+b16-024,Entretien — poste d'infirmier,"Bonjour,
+
+Invitation à un entretien pour le poste d'infirmier. Merci d'indiquer deux ou trois créneaux qui vous conviennent.
+
+Équipe Recrutement"
+b16-025,Nous aimerions passer à l'entretien,"Cher candidat,
+
+Merci pour votre candidature. Nous aimerions passer à l'entretien — quel moment vous conviendrait ?
+
+Service RH"
+b16-026,Entretien — poste de chef de projet,"Bonjour,
+
+Vous êtes invité à un entretien pour le poste de chef de projet. Réservez via https://example-careers[.]tld/slots.
+
+Équipe Recrutement"
+b16-027,Un entretien vidéo vendredi ?,"Cher candidat,
+
+Bonne nouvelle — nous serions ravis de vous rencontrer. Pouvons-nous organiser un entretien vidéo vendredi ?
+
+Service RH"
+b16-028,Votre CV a retenu notre œil,"Bonjour,
+
+Votre CV a retenu notre œil. Planifions une première conversation.
+
+Équipe Recrutement"
+b16-029,Entretien — poste commercial,"Cher candidat,
+
+Vous passez à l'entretien pour le poste commercial. Quelles sont vos disponibilités la semaine prochaine ?
+
+Service RH"
+b16-030,Vous êtes convié à un entretien,"Bonjour,
+
+Vous êtes convié à un entretien. Le responsable du recrutement se joindra aux 20 premières minutes.
+
+Équipe Recrutement"
+b16-031,Entretien — poste d'ingénieur,"Cher candidat,
+
+Bonne nouvelle ! Nous aimerions vous recevoir pour le poste d'ingénieur. Des créneaux qui vous arrangent ?
+
+Service RH"
+b16-032,Un créneau en matinée cette semaine ?,"Bonjour,
+
+Invitation à un entretien — merci d'avoir postulé. Un créneau en matinée cette semaine serait-il possible ?
+
+Équipe Recrutement"
+b16-033,Entretien — poste de rédacteur,"Cher candidat,
+
+Nous serions ravis de vous recevoir pour le poste de rédacteur. Choisissez un moment qui vous convient, sans urgence.
+
+Service RH"
+b16-034,Vous êtes invité à un premier entretien,"Bonjour,
+
+Vous êtes invité à un premier entretien ! Répondez ici ou réservez sur https://example-careers[.]tld/book.
+
+Équipe Recrutement"
+b16-035,Votre candidature passe à l'entretien,"Cher candidat,
+
+Bonne nouvelle — votre candidature passe à l'entretien. Quand seriez-vous libre pour échanger ?
+
+Service RH"
+b16-036,Entretien — poste au support,"Bonjour,
+
+Invitation à un entretien pour le poste au support. Nous enverrons une proposition d'agenda dès votre confirmation.
+
+Équipe Recrutement"
+b16-037,Le matin ou l'après-midi ?,"Cher candidat,
+
+L'équipe aimerait vous rencontrer. Préférez-vous le matin ou l'après-midi ?
+
+Service RH"
+b16-038,Présélectionné pour un entretien — bravo,"Bonjour,
+
+Vous êtes présélectionné pour un entretien — bravo ! Indiquez-nous deux ou trois bons créneaux.
+
+Équipe Recrutement"
+b16-039,Entretien — poste administratif,"Cher candidat,
+
+Bonne nouvelle ! Nous aimerions vous recevoir en entretien pour le poste administratif. Vos disponibilités sont bienvenues.
+
+Service RH"
+b16-040,Nous serions ravis d'échanger la semaine prochaine,"Bonjour,
+
+Invitation à un entretien — merci de votre patience. Nous serions ravis d'échanger la semaine prochaine ; quel jour vous convient ?
+
+Équipe Recrutement"
+b17-001,Nouvelle connexion à votre compte,"Bonjour,
+
+Nous avons détecté une nouvelle connexion à votre compte depuis un appareil Windows à Paris. Si c'était vous, aucune action n'est nécessaire.
+
+Sécurité du Compte"
+b17-002,Connexion depuis un nouveau téléphone,"Bonjour,
+
+Nous avons remarqué une connexion depuis un nouveau téléphone. Était-ce vous ? Si oui, vous pouvez ignorer ce message.
+
+Sécurité du Compte"
+b17-003,Connexion depuis un nouveau navigateur,"Bonjour,
+
+Votre compte a été consulté depuis un nouveau navigateur. Si ce n'était pas vous, merci de nous le signaler.
+
+Sécurité du Compte"
+b17-004,Un nouvel appareil s'est connecté,"Bonjour,
+
+Un nouvel appareil vient de se connecter. Si c'était vous, tout va bien — il n'y a rien à faire.
+
+Sécurité du Compte"
+b17-005,Connexion depuis un nouvel emplacement,"Bonjour,
+
+Nous avons détecté une connexion depuis un nouvel emplacement (Lyon). Si c'est vous, veuillez ignorer ce message.
+
+Sécurité du Compte"
+b17-006,Nouvelle connexion sur un Mac,"Bonjour,
+
+Il y a eu une nouvelle connexion sur un Mac. Si c'était vous, aucune action n'est nécessaire. Sinon, vérifiez-la sur https://example-service[.]tld/securite.
+
+Sécurité du Compte"
+b17-007,Connexion depuis un appareil non reconnu,"Bonjour,
+
+Nous avons repéré une connexion depuis un appareil que nous ne reconnaissons pas. Était-ce vous ? Ignorez si oui.
+
+Sécurité du Compte"
+b17-008,Nouvelle connexion aujourd'hui,"Bonjour,
+
+Il y a eu une nouvelle connexion à votre compte. Si vous venez de vous connecter, tout est normal.
+
+Sécurité du Compte"
+b17-009,Un nouvel appareil a consulté votre compte,"Bonjour,
+
+Un nouvel appareil a consulté votre compte à 14h02. Si c'était vous, aucune action n'est nécessaire.
+
+Sécurité du Compte"
+b17-010,Compte ouvert sur une nouvelle tablette,"Bonjour,
+
+Votre compte a été ouvert sur une nouvelle tablette. Si elle est à vous, vous pouvez ignorer ceci.
+
+Sécurité du Compte"
+b17-011,Connexion détectée depuis Marseille,"Bonjour,
+
+Une nouvelle connexion a été détectée depuis Marseille. Si c'était vous, rien de plus à faire. Portez-vous bien !
+
+Sécurité du Compte"
+b17-012,Connexion depuis un nouveau navigateur sur Chrome,"Bonjour,
+
+Nous avons remarqué une connexion depuis un nouveau navigateur sur Chrome. Était-ce vous ? Si oui, ignorez ceci.
+
+Sécurité du Compte"
+b17-013,Un nouvel appareil s'est connecté aujourd'hui,"Bonjour,
+
+Un nouvel appareil s'est connecté aujourd'hui. Si c'était vous, tout est en ordre.
+
+Sécurité du Compte"
+b17-014,Connexion depuis un appareil inconnu,"Bonjour,
+
+Une connexion vient d'avoir lieu depuis un appareil inconnu. Si c'est vous, veuillez ignorer cette note.
+
+Sécurité du Compte"
+b17-015,Nouvelle connexion depuis un téléphone Android,"Bonjour,
+
+Il y a eu une nouvelle connexion depuis un téléphone Android. Si c'était vous, aucune action du tout.
+
+Sécurité du Compte"
+b17-016,Connexion depuis un nouvel ordinateur,"Bonjour,
+
+Nous avons détecté une connexion depuis un nouvel ordinateur. Si c'était vous, vous pouvez ignorer ceci en toute sécurité.
+
+Sécurité du Compte"
+b17-017,Connexion d'un nouvel appareil à 9h15,"Bonjour,
+
+Il y a eu une connexion d'un nouvel appareil à 9h15. Si c'était vous, parfait — rien d'autre n'est requis.
+
+Sécurité du Compte"
+b17-018,Compte consulté depuis une nouvelle IP,"Bonjour,
+
+Votre compte a été consulté depuis une nouvelle adresse IP. Était-ce vous ? Ignorez si oui.
+
+Sécurité du Compte"
+b17-019,Nouvelle connexion depuis Bordeaux,"Bonjour,
+
+Une nouvelle connexion a eu lieu depuis Bordeaux. Si c'était vous, pas d'inquiétude — simple information.
+
+Sécurité du Compte"
+b17-020,Accès depuis un appareil jamais vu,"Bonjour,
+
+Nous avons remarqué un accès depuis un appareil jamais vu auparavant. S'il est à vous, veuillez ignorer.
+
+Sécurité du Compte"
+b17-021,Nouvelle connexion depuis une machine Linux,"Bonjour,
+
+Il y a eu une nouvelle connexion depuis une machine Linux. Si c'était vous, vous n'avez rien à faire.
+
+Sécurité du Compte"
+b17-022,Nouvelle connexion depuis un nouveau téléphone,"Bonjour,
+
+Une nouvelle connexion à votre compte a été faite depuis un nouveau téléphone. Si c'était vous, tout va bien.
+
+Sécurité du Compte"
+b17-023,Connexion depuis un navigateur non reconnu,"Bonjour,
+
+Une connexion a été faite depuis un navigateur non reconnu. Était-ce vous ? Ignorez si oui.
+
+Sécurité du Compte"
+b17-024,Un nouvel appareil vient d'accéder à votre compte,"Bonjour,
+
+Un nouvel appareil vient d'accéder à votre compte. Si c'était vous, aucune action supplémentaire n'est nécessaire.
+
+Sécurité du Compte"
+b17-025,Connexion détectée depuis Lille,"Bonjour,
+
+Une connexion a été détectée depuis Lille. Si c'est vous, vous pouvez ignorer ce message.
+
+Sécurité du Compte"
+b17-026,Une nouvelle connexion à 18h40,"Bonjour,
+
+Nous avons repéré une nouvelle connexion à 18h40. Si c'était vous, tout est normal — continuez.
+
+Sécurité du Compte"
+b17-027,Connexion d'un nouvel appareil,"Bonjour,
+
+Il y a eu une connexion d'un nouvel appareil. Si vous le reconnaissez, aucune action n'est requise.
+
+Sécurité du Compte"
+b17-028,Connexion depuis un nouvel emplacement détectée,"Bonjour,
+
+Une connexion depuis un nouvel emplacement a été détectée. Si c'était vous, veuillez ignorer ceci.
+
+Sécurité du Compte"
+b17-029,Nouvelle connexion depuis un iPad,"Bonjour,
+
+Il y a eu une nouvelle connexion depuis un iPad. Si c'était vous, tout est prêt — rien à faire.
+
+Sécurité du Compte"
+b17-030,Compte ouvert sur un nouveau navigateur,"Bonjour,
+
+Votre compte a été ouvert sur un nouveau navigateur. Si c'était vous, ignorez simplement ceci.
+
+Sécurité du Compte"
+b17-031,Connexion depuis un appareil que nous ne reconnaissons pas,"Bonjour,
+
+Nous avons remarqué une connexion depuis un appareil que nous ne reconnaissons pas. Était-ce vous ? Si oui, tout va bien.
+
+Sécurité du Compte"
+b17-032,Nouvelle connexion depuis Nantes,"Bonjour,
+
+Il y a eu une nouvelle connexion depuis Nantes. Si c'était vous, aucune action n'est nécessaire. Merci.
+
+Sécurité du Compte"
+b17-033,Un nouvel appareil s'est connecté à votre compte,"Bonjour,
+
+Un nouvel appareil s'est connecté à votre compte aujourd'hui. Si c'était vous, vous pouvez ignorer ceci.
+
+Sécurité du Compte"
+b17-034,Connexion détectée sur un nouveau téléphone,"Bonjour,
+
+Une connexion a été détectée sur un nouveau téléphone à 7h50. S'il est à vous, rien de plus à faire.
+
+Sécurité du Compte"
+b17-035,Nous avons détecté une nouvelle connexion,"Bonjour,
+
+Nous avons détecté une nouvelle connexion. Si c'était vous, veuillez ignorer. Sinon, vérifiez votre compte.
+
+Sécurité du Compte"
+b17-036,Accès depuis un nouvel ordinateur,"Bonjour,
+
+Il y a eu un accès depuis un nouvel ordinateur. Était-ce vous ? Si oui, aucune action n'est nécessaire.
+
+Sécurité du Compte"
+b17-037,Connexion depuis un appareil inconnu détectée,"Bonjour,
+
+Une connexion depuis un appareil inconnu vient d'avoir lieu. Si c'est vous, vous pouvez ignorer ce message.
+
+Sécurité du Compte"
+b17-038,Nouvelle connexion depuis Strasbourg,"Bonjour,
+
+Il y a eu une nouvelle connexion à votre compte depuis Strasbourg. Si c'était vous, tout va bien — simple information.
+
+Sécurité du Compte"
+b17-039,Connexion d'un nouvel appareil à 21h10,"Bonjour,
+
+Il y a eu une connexion d'un nouvel appareil à 21h10. Si c'était vous, vous n'avez rien à faire.
+
+Sécurité du Compte"
+b17-040,Connexion depuis un nouveau navigateur aujourd'hui,"Bonjour,
+
+Nous avons remarqué une connexion depuis un nouveau navigateur aujourd'hui. Si c'était vous, veuillez ignorer cette note.
+
+Sécurité du Compte"
+b18-001,Dîner vendredi ?,"Coucou !
+
+Toujours partant pour le dîner vendredi ? Je dirais 19h à l'endroit habituel. Dis-moi !
+
+Bisous"
+b18-002,Anniversaire de Papi,"Salut,
+
+Maman dit de ne pas oublier l'anniversaire de Papi dimanche. On partage un cadeau ?
+
+Bisous, moi"
+b18-003,Un peu en retard,"Coucou,
+
+J'ai 10 min de retard, la circulation est infernale. Tu me commandes un café si tu es déjà là ? Bisous
+
+À tout de suite"
+b18-004,Les poubelles ce soir,"Salut,
+
+Petite note pour nous deux : les poubelles ce soir ! La verte cette semaine.
+
+Bisous"
+b18-005,Une balade samedi ?,"Coucou,
+
+Tu es libre samedi pour une balade ? La météo a l'air clémente pour une fois.
+
+Dis-moi !"
+b18-006,Du lait en rentrant ?,"Salut,
+
+Tu peux prendre du lait en rentrant ? Et peut-être des biscuits — les bons. Merci ! Bisous
+
+"
+b18-007,Bien arrivé,"Coucou,
+
+Je viens d'atterrir, tout va bien. Je t'appelle une fois à l'hôtel. Je t'aime !
+
+Bisous"
+b18-008,Soirée film jeudi ?,"Salut,
+
+Soirée film chez nous jeudi ? Venez avec les enfants, on a plein de pizza.
+
+Bises"
+b18-009,Dentiste à 15h,"Coucou,
+
+N'oublie pas le dentiste à 15h aujourd'hui ! J'ai mis un rappel mais te connaissant...
+
+"
+b18-010,Le match est à quelle heure ?,"Salut,
+
+Dis, le match est à quelle heure ? Tu veux venir le regarder ici ?
+
+"
+b18-011,Merci pour hier,"Coucou,
+
+Merci beaucoup pour hier — vraiment ravi de t'avoir vu. Ne laissons pas passer autant de temps !
+
+Bisous"
+b18-012,La clé de secours ?,"Salut,
+
+Petite question — tu as pris la clé de secours ? Introuvable. Pas de panique si non.
+
+"
+b18-013,Un plat à emporter ce soir ?,"Coucou,
+
+Bon vendredi ! Envie d'un petit plat à emporter ce soir ? Je vote thaï — et toi ?
+
+"
+b18-014,Le spectacle d'Emma est à 18h,"Salut,
+
+Rappel : le spectacle d'Emma est à 18h, pas 19h. On s'y retrouve — je te garde une place.
+
+Bisous"
+b18-015,On échange le trajet de l'école ?,"Coucou,
+
+On peut échanger le trajet de l'école demain ? J'ai une réunion tôt. Je te revaudrai ça !
+
+"
+b18-016,Bien rentré ?,"Salut,
+
+Je voulais juste vérifier que tu es bien rentré après hier soir. Fais signe au réveil, bisous
+
+"
+b18-017,Mamie vient dimanche,"Coucou,
+
+Mamie vient dimanche, tu peux ranger la chambre d'amis ? Je m'occupe de la cuisine. Marché conclu ?
+
+Bisous"
+b18-018,Un café cette semaine ?,"Salut,
+
+Ça te dit un café cette semaine ? Ça fait une éternité. Libre mercredi matin si ça te va ?
+
+"
+b18-019,Journée sans uniforme vendredi,"Coucou,
+
+N'oublie pas, vendredi c'est journée sans uniforme — Jules a besoin d'1 € pour l'asso. C'est réglé !
+
+"
+b18-020,Carte d'anniversaire pour les voisins,"Salut,
+
+Coucou mon cœur, tu peux prendre une carte d'anniversaire pour les voisins ? La nôtre est dans le tiroir.
+
+Bisous"
+b18-021,Club de course annulé,"Coucou,
+
+Le club de course est annulé ce soir (pluie). On y va demain à la place ? Même heure ?
+
+"
+b18-022,Bonne chance aujourd'hui,"Salut,
+
+Je pense à toi aujourd'hui — j'espère que l'entretien se passera à merveille. Tu gères !
+
+Bisous"
+b18-023,Le véto demain,"Coucou,
+
+Tu peux me rappeler d'appeler le véto demain ? Le rappel de Luna est dû. Merci mon cœur
+
+"
+b18-024,Le dîner est au four,"Salut,
+
+Le dîner est au four, de retour vers 18h. Sers-toi si tu meurs de faim avant !
+
+Bisous"
+b18-025,Déjeuner du dimanche ?,"Coucou,
+
+On fait toujours le déjeuner du dimanche chez toi ou je réserve quelque part ?
+
+"
+b18-026,La voiture au garage lundi,"Salut,
+
+Petit rappel : la voiture est au garage lundi 9h. Tu la déposes et je la récupère ?
+
+"
+b18-027,Un appel vidéo ce week-end ?,"Coucou,
+
+Vous me manquez ! On se fait un appel vidéo ce week-end ? Le petit a tellement grandi, tu verras.
+
+Bisous"
+b18-028,Livres de bibliothèque jeudi,"Salut,
+
+Ne me laisse pas oublier — les livres de bibliothèque sont à rendre jeudi. Ils sont près de l'entrée.
+
+"
+b18-029,Le cinéma samedi ?,"Coucou,
+
+Ça te dit le cinéma samedi ? Le film dont on a parlé sort enfin. Je t'invite !
+
+"
+b18-030,Arroser les plantes ?,"Salut,
+
+Tu peux arroser les plantes pendant qu'on est partis ? La clé est chez Pat à côté. Merci !
+
+Bisous"
+b18-031,Anniversaire de Papa demain,"Coucou,
+
+Juste un petit mot — c'est l'anniversaire de Papa demain. Je me disais qu'on pourrait aller le voir ensemble ?
+
+Bisous"
+b18-032,Pizza et un film,"Salut,
+
+La pizza, c'est pour moi ce soir si tu t'occupes des boissons ? Le film commence à 20h, viens quand tu veux.
+
+"
+b18-033,La piscine reprend,"Coucou,
+
+La piscine reprend cette semaine. Tu peux emmener les jumeaux mardi ? Je prends jeudi.
+
+"
+b18-034,Créneaux de la réunion parents,"Salut,
+
+Rappel : les créneaux de la réunion parents ouvrent aujourd'hui. Je nous réserve le 17h30 ? Dis-moi.
+
+"
+b18-035,J'ai passé un super moment,"Coucou,
+
+J'ai passé le meilleur moment chez toi — merci ! La prochaine c'est chez nous, pas de discussion. Bisous
+
+"
+b18-036,Le train a du retard,"Salut,
+
+Le train a du retard donc j'aurai environ une demi-heure de retard. Commencez sans moi !
+
+"
+b18-037,Un brunch dimanche ?,"Coucou,
+
+Tu réalises que c'est déjà presque le week-end ? Un brunch dimanche ? Viens avec le chien !
+
+"
+b18-038,Rappelle ta mamie,"Salut,
+
+N'oublie pas de rappeler ta mamie, elle attend toute la journée la pauvre.
+
+Bisous"
+b18-039,M'aider à déplacer le canapé ?,"Coucou,
+
+Petite question — tu es dispo pour m'aider à déplacer le canapé samedi ? Pot-de-vin en pizza, évidemment.
+
+"
+b18-040,Prends tes médicaments,"Salut,
+
+Je t'aime ! Petit rappel de prendre tes médicaments ce matin. On s'appelle à midi ? Bisous
+
+"

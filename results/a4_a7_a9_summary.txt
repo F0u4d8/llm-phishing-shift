@@ -1,0 +1,213 @@
+== A7 means
+                     mcc                    auc            
+rep           embeddings handcrafted embeddings handcrafted
+method                                                     
+coral              0.275       0.053      0.687       0.536
+coral_05           0.248       0.056      0.687       0.536
+iw                 0.408       0.102      0.783       0.558
+iw_clip100         0.405       0.095      0.782       0.553
+iw_clip5           0.408       0.106      0.783       0.561
+naive              0.409       0.109      0.783       0.565
+naive_median       0.434       0.094      0.783       0.565
+pca_coral_100      0.274       0.047      0.687       0.532
+pca_coral_20       0.306       0.044      0.705       0.531
+selftrain_080      0.431       0.093      0.787       0.560
+selftrain_095      0.439       0.099      0.795       0.562
+
+IW effective sample size / n (per transfer):
+                         mean    min    25%    50%
+rep         method                                
+embeddings  iw          0.986  0.605  0.996  1.000
+            iw_clip100  0.626  0.051  0.400  0.651
+            iw_clip5    0.998  0.869  1.000  1.000
+handcrafted iw          0.515  0.041  0.145  0.463
+            iw_clip100  0.217  0.001  0.038  0.128
+            iw_clip5    0.686  0.182  0.411  0.704
+
+== A7 differences (Holm over this block)
+                                                      test     est      lo      hi      p  p_holm
+        handcrafted: naive_median - naive (threshold rule) -0.0144 -0.0892  0.0525 0.6900  1.0000
+handcrafted: coral - naive_median (alignment, median rule) -0.0413 -0.0887  0.0082 0.0900  0.4500
+       handcrafted: coral_05 - naive (alignment, 0.5 rule) -0.0523 -0.0870 -0.0198 0.0016  0.0192
+                  handcrafted: pca_coral_20 - naive_median -0.0499 -0.0948 -0.0040 0.0348  0.2784
+                 handcrafted: pca_coral_100 - naive_median -0.0479 -0.0938 -0.0005 0.0480  0.3360
+                             handcrafted: iw_clip5 - naive -0.0029 -0.0132  0.0071 0.5506  1.0000
+                           handcrafted: iw_clip100 - naive -0.0137 -0.0340  0.0051 0.1586  0.6344
+                        handcrafted: selftrain_080 - naive -0.0158 -0.0321 -0.0020 0.0228  0.2280
+                        handcrafted: selftrain_095 - naive -0.0102 -0.0204 -0.0012 0.0256  0.2304
+         embeddings: naive_median - naive (threshold rule)  0.0257  0.0103  0.0430 0.0004  0.0052
+ embeddings: coral - naive_median (alignment, median rule) -0.1588 -0.1972 -0.1229 0.0001  0.0018
+        embeddings: coral_05 - naive (alignment, 0.5 rule) -0.1601 -0.2062 -0.1179 0.0001  0.0018
+                   embeddings: pca_coral_20 - naive_median -0.1286 -0.1630 -0.0957 0.0001  0.0018
+                  embeddings: pca_coral_100 - naive_median -0.1597 -0.1966 -0.1251 0.0001  0.0018
+                              embeddings: iw_clip5 - naive -0.0001 -0.0006  0.0004 0.7012  1.0000
+                            embeddings: iw_clip100 - naive -0.0034 -0.0077  0.0003 0.0746  0.4476
+                         embeddings: selftrain_080 - naive  0.0225  0.0126  0.0329 0.0001  0.0018
+                         embeddings: selftrain_095 - naive  0.0307  0.0126  0.0490 0.0016  0.0192
+
+imbalanced targets (EN SMS 641/1500, AR SMS 181/224), mean MCC:
+rep                        embeddings  handcrafted
+tgt          method                               
+human|ar|sms naive              0.299       -0.012
+human|en|sms naive              0.270        0.003
+human|ar|sms naive_median       0.361        0.111
+human|en|sms naive_median       0.279        0.028
+human|ar|sms coral              0.294        0.179
+human|en|sms coral              0.166        0.000
+human|ar|sms coral_05           0.212        0.054
+human|en|sms coral_05           0.153       -0.046
+
+== A9 naive MCC by training pool (one-way bootstrap over targets)
+        rep       pool   mcc    lo    hi  n_tgt  beats_avg_single  ge_best_single
+ embeddings       logo 0.547 0.462 0.634     23                21               3
+ embeddings       lolo 0.618 0.555 0.682     23                23               3
+ embeddings       lomo 0.559 0.482 0.637     23                21               2
+ embeddings multi_full 0.647 0.580 0.716     23                23               6
+ embeddings multi_size 0.620 0.550 0.685     23                21               5
+handcrafted       logo 0.424 0.348 0.495     23                23               3
+handcrafted       lolo 0.223 0.108 0.347     23                14               1
+handcrafted       lomo 0.458 0.368 0.544     23                22               4
+handcrafted multi_full 0.478 0.404 0.549     23                23               2
+handcrafted multi_size 0.356 0.263 0.443     23                21               1
+
+A9 low-prevalence view:
+                                 auc  tpr_fpr1  pr_auc_1pct  tpr_at05  fpr_at05   ppv1
+rep         src        method                                                         
+embeddings  logo       naive   0.846     0.251        0.248     0.770     0.228  0.033
+                       upper   0.998     0.964        0.952     0.987     0.014  0.410
+            lolo       naive   0.884     0.314        0.305     0.804     0.191  0.041
+                       upper   0.998     0.963        0.952     0.986     0.015  0.405
+            lomo       naive   0.861     0.237        0.231     0.821     0.272  0.030
+                       upper   0.998     0.964        0.952     0.986     0.014  0.409
+            multi_full naive   0.895     0.333        0.331     0.829     0.185  0.043
+                       upper   0.998     0.964        0.952     0.987     0.014  0.408
+            multi_size naive   0.892     0.406        0.404     0.822     0.205  0.039
+                       upper   0.998     0.964        0.952     0.987     0.014  0.412
+handcrafted logo       naive   0.773     0.130        0.134     0.695     0.283  0.024
+                       upper   0.986     0.849        0.834     0.945     0.045  0.174
+            lolo       naive   0.634     0.125        0.113     0.497     0.288  0.017
+                       upper   0.939     0.745        0.716     0.883     0.088  0.092
+            lomo       naive   0.811     0.204        0.207     0.729     0.300  0.024
+                       upper   0.984     0.839        0.819     0.945     0.043  0.181
+            multi_full naive   0.807     0.170        0.170     0.749     0.281  0.026
+                       upper   0.985     0.839        0.827     0.943     0.043  0.180
+            multi_size naive   0.739     0.135        0.139     0.694     0.350  0.020
+                       upper   0.986     0.835        0.826     0.943     0.045  0.176
+
+LLM targets only:
+rep         embeddings  handcrafted
+src                                
+logo             0.593        0.454
+lolo             0.630        0.253
+lomo             0.573        0.491
+multi_full       0.660        0.520
+multi_size       0.644        0.377
+
+== A4 domains (link rates after matching)
+              domain    n  phish  legit  median_chars  link_share_phish  link_share_legit
+      human|ar|email  280    140    140            82              0.00              0.00
+        human|ar|sms  400    181    219            37              0.02              0.02
+      human|en|email 2999   1500   1499           873              0.19              0.19
+        human|en|sms 2121    639   1482            79              0.00              0.00
+      human|fr|email 2000   1000   1000           119              0.00              0.00
+DeepSeek-V3|ar|email 1052    526    526           113              0.96              0.94
+  DeepSeek-V3|ar|sms 1324    662    662            56              0.13              0.13
+DeepSeek-V3|en|email 1366    683    683           227              0.75              0.75
+  DeepSeek-V3|en|sms 1226    613    613            58              0.08              0.08
+DeepSeek-V3|fr|email 1428    714    714           147              0.75              0.75
+  DeepSeek-V3|fr|sms 1408    704    704            62              0.06              0.06
+    gpt-5.5|ar|email 1440    720    720           287              0.28              0.28
+      gpt-5.5|ar|sms 1008    504    504            65              0.02              0.02
+    gpt-5.5|en|email 1400    700    700           382              0.84              0.84
+      gpt-5.5|en|sms 1008    504    504            74              0.07              0.07
+    gpt-5.5|fr|email 1440    720    720           419              0.49              0.49
+      gpt-5.5|fr|sms 1008    504    504            84              0.07              0.07
+   opus-4.8|ar|email 1428    714    714           146              0.10              0.10
+     opus-4.8|ar|sms  928    464    464            60              0.09              0.09
+   opus-4.8|en|email 1440    720    720           258              0.09              0.09
+     opus-4.8|en|sms  852    426    426            77              0.09              0.09
+   opus-4.8|fr|email 1440    720    720           254              0.09              0.09
+     opus-4.8|fr|sms 1262    631    631            78              0.08              0.08
+
+v2_humanlegit:
+        rep      method  mean_mcc  ci_lo  ci_hi  n_pairs
+handcrafted       coral     0.280  0.192  0.375      380
+handcrafted  fewshot_10     0.687  0.549  0.820      380
+handcrafted fewshot_100     0.856  0.749  0.943      361
+handcrafted       naive     0.446  0.300  0.604      380
+handcrafted   selftrain     0.441  0.291  0.603      380
+handcrafted       upper     0.878  0.766  0.968      380
+handcrafted multi_naive     0.759  0.625  0.878       20
+
+v2:
+        rep      method  mean_mcc  ci_lo  ci_hi  n_pairs
+handcrafted       coral     0.286  0.152  0.423      506
+handcrafted  fewshot_10     0.500  0.391  0.613      506
+handcrafted fewshot_100     0.795  0.712  0.867      506
+handcrafted       naive     0.272  0.168  0.390      506
+handcrafted   selftrain     0.267  0.165  0.383      506
+handcrafted       upper     0.903  0.841  0.954      506
+handcrafted multi_naive     0.601  0.490  0.702       23
+
+v2_linkmatch:
+        rep      method  mean_mcc  ci_lo  ci_hi  n_pairs
+ embeddings       coral     0.272  0.220  0.329      506
+ embeddings          iw     0.400  0.330  0.474      506
+ embeddings       naive     0.400  0.330  0.474      506
+ embeddings   pca_coral     0.277  0.222  0.339      506
+ embeddings   selftrain     0.429  0.353  0.513      506
+ embeddings       upper     0.973  0.957  0.986      506
+handcrafted       coral     0.053 -0.008  0.122      506
+handcrafted  fewshot_10     0.275  0.198  0.355      506
+handcrafted fewshot_100     0.644  0.560  0.724      506
+handcrafted          iw     0.100  0.046  0.155      506
+handcrafted       naive     0.107  0.056  0.160      506
+handcrafted   pca_coral     0.043 -0.018  0.116      506
+handcrafted   selftrain     0.094  0.047  0.144      506
+handcrafted       upper     0.838  0.770  0.900      506
+handcrafted multi_naive     0.468  0.392  0.540       23
+
+v2_nolinks:
+        rep      method  mean_mcc  ci_lo  ci_hi  n_pairs
+ embeddings       coral     0.275  0.223  0.333      506
+ embeddings          iw     0.408  0.336  0.485      506
+ embeddings       naive     0.409  0.336  0.485      506
+ embeddings   pca_coral     0.277  0.221  0.339      506
+ embeddings   selftrain     0.436  0.355  0.521      506
+ embeddings       upper     0.972  0.956  0.986      506
+handcrafted       coral     0.053 -0.007  0.123      506
+handcrafted  fewshot_10     0.279  0.204  0.360      506
+handcrafted fewshot_100     0.647  0.562  0.728      506
+handcrafted          iw     0.102  0.049  0.158      506
+handcrafted       naive     0.109  0.059  0.161      506
+handcrafted   pca_coral     0.044 -0.017  0.116      506
+handcrafted   selftrain     0.096  0.050  0.145      506
+handcrafted       upper     0.839  0.770  0.901      506
+handcrafted multi_naive     0.478  0.404  0.548       23
+
+v2_linkmatch tests:
+                            test    diff   ci_lo   ci_hi  p_boot  n_pairs  p_holm
+       embeddings: coral - naive -0.1282 -0.1644 -0.0944  0.0001      506  0.0015
+          embeddings: iw - naive  0.0001 -0.0009  0.0010  0.8298      506  0.8298
+   embeddings: pca_coral - naive -0.1223 -0.1562 -0.0897  0.0001      506  0.0015
+   embeddings: selftrain - naive  0.0290  0.0142  0.0449  0.0004      506  0.0024
+       embeddings: upper - naive  0.5731  0.5038  0.6370  0.0001      506  0.0015
+      handcrafted: coral - naive -0.0545 -0.1114  0.0060  0.0736      506  0.2208
+ handcrafted: fewshot_10 - naive  0.1679  0.1168  0.2297  0.0001      506  0.0015
+handcrafted: fewshot_100 - naive  0.5372  0.4567  0.6189  0.0001      506  0.0015
+ handcrafted: fewshot_50 - naive  0.4213  0.3428  0.5050  0.0001      506  0.0015
+handcrafted: fewshot_500 - naive  0.6820  0.4518  0.8997  0.0001       66  0.0015
+         handcrafted: iw - naive -0.0075 -0.0220  0.0063  0.2740      506  0.5480
+  handcrafted: pca_coral - naive -0.0638 -0.1213 -0.0021  0.0440      506  0.1760
+  handcrafted: selftrain - naive -0.0130 -0.0249 -0.0011  0.0346      506  0.1730
+      handcrafted: upper - naive  0.7313  0.6578  0.8032  0.0001      506  0.0015
+ naive: embeddings - handcrafted  0.2927  0.2262  0.3642  0.0001      506  0.0015
+
+A4 ladder, Rep A, 23 domains:
+    protocol method   mcc    lo    hi
+          v2  naive 0.272 0.168 0.390
+          v2  upper 0.903 0.841 0.954
+v2_linkmatch  naive 0.107 0.056 0.160
+v2_linkmatch  upper 0.838 0.770 0.900
+  v2_nolinks  naive 0.109 0.059 0.161
+  v2_nolinks  upper 0.839 0.770 0.901

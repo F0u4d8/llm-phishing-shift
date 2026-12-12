@@ -1,0 +1,51 @@
+== regime-level method - naive, main protocol (cluster bootstrap; Holm within each rep x method family)
+handcrafted coral
+                     regime    diff      lo     hi      p  p_holm
+                  generator -0.0903 -0.2028 0.0132 0.0912  0.5978
+         generator+language -0.0792 -0.1838 0.0332 0.1434  0.7010
+generator+language+modality -0.1056 -0.2334 0.0152 0.0854  0.5978
+         generator+modality -0.0645 -0.1869 0.0517 0.2494  0.7482
+                   language  0.1330 -0.0368 0.3278 0.1402  0.7010
+          language+modality  0.0194 -0.1905 0.2148 0.8212  1.0000
+                   modality -0.0122 -0.2152 0.2358 0.8678  1.0000
+handcrafted selftrain
+                     regime    diff      lo     hi      p  p_holm
+                  generator  0.0103 -0.0131 0.0423 0.4354  1.0000
+         generator+language -0.0051 -0.0279 0.0170 0.6516  1.0000
+generator+language+modality -0.0170 -0.0412 0.0006 0.0624  0.4368
+         generator+modality -0.0083 -0.0327 0.0175 0.4620  1.0000
+                   language -0.0319 -0.0868 0.0035 0.0944  0.5664
+          language+modality -0.0292 -0.0792 0.0046 0.1048  0.5664
+                   modality -0.0442 -0.1382 0.0077 0.1346  0.5664
+embeddings coral
+                     regime    diff      lo      hi      p  p_holm
+                  generator -0.1364 -0.1878 -0.0810 0.0001  0.0007
+         generator+language -0.1352 -0.1807 -0.0958 0.0001  0.0007
+generator+language+modality -0.1320 -0.1901 -0.0785 0.0001  0.0007
+         generator+modality -0.1411 -0.2129 -0.0737 0.0002  0.0008
+                   language -0.1200 -0.1848 -0.0549 0.0008  0.0008
+          language+modality -0.1223 -0.1897 -0.0579 0.0002  0.0008
+                   modality -0.1414 -0.2090 -0.0651 0.0002  0.0008
+embeddings selftrain
+                     regime   diff      lo     hi      p  p_holm
+                  generator 0.0322  0.0063 0.0575 0.0186  0.1302
+         generator+language 0.0279  0.0042 0.0499 0.0240  0.1440
+generator+language+modality 0.0256  0.0028 0.0490 0.0294  0.1440
+         generator+modality 0.0205 -0.0145 0.0510 0.2214  0.2214
+                   language 0.0292 -0.0018 0.0562 0.0596  0.1788
+          language+modality 0.0256  0.0027 0.0520 0.0286  0.1440
+                   modality 0.0337 -0.0031 0.0724 0.0686  0.1788
+handcrafted naive MCC 0.109 [0.059,0.161]  AUC 0.565
+embeddings naive MCC 0.409 [0.336,0.485]  AUC 0.783
+
+== ladder on 20 common domains (Rep A naive / ceiling), cluster-bootstrap CI
+human legit, links kept | 0.446 [0.301,0.602] | 0.878 [0.761,0.966]
+human legit, links removed | 0.155 [0.077,0.237] | 0.745 [0.627,0.850]
+same-gen, links kept | 0.222 [0.121,0.336] | 0.895 [0.825,0.951]
+same-gen, links removed | 0.091 [0.035,0.154] | 0.829 [0.751,0.899]
+same-gen, removed+truncated | 0.060 [0.016,0.109] | 0.699 [0.636,0.759]
+same-gen, removed+length-matched | 0.058 [0.013,0.111] | 0.668 [0.588,0.739]
+
+== multi-source vs single sources, main protocol
+handcrafted: multi 0.478; mean single 0.109; mean best single 0.677; multi > avg single on 23/23; multi >= best single on 2/23
+embeddings: multi 0.647; mean single 0.409; mean best single 0.722; multi > avg single on 23/23; multi >= best single on 6/23

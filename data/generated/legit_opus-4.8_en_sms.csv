@@ -1,0 +1,721 @@
+scenario_id,message
+b01-01,Your monthly statement for account ending 4821 is now ready to view in the app.
+b01-02,Hi — your March statement is available online whenever you'd like to download it.
+b01-03,A new statement has been posted to your account. No action needed.
+b01-04,NorthBank: your statement for the period ending 30 Apr is ready in Online Banking.
+b01-05,Your e-statement is here. Open the app and tap Documents to read it.
+b01-06,Statement ready. You can view 24 months of history any time at example-bank[.]tld/statements
+b01-07,Heads up: your February statement is now downloadable from your secure inbox.
+b01-08,Your quarterly summary has landed. Log in at your convenience to take a look.
+b01-09,"Monthly statement available for card •4821. Paperless billing is on, so nothing to pay here."
+b01-10,"Hi Sam, your latest statement is ready. We'll keep it on file for a year."
+b01-11,Your account statement for May is now available. Thanks for banking with us.
+b01-12,Statement notice: your January documents are ready to view in the mobile app.
+b01-13,Your e-statement for the month just posted. View it under Documents when you have a minute.
+b01-14,Riverside CU: your statement is ready. Reminder — we never ask for your PIN by text.
+b01-15,New statement available. Switch to the app's Documents tab to read or save a copy.
+b01-16,Your end-of-month statement is now online. Balances and transactions are all there.
+b01-17,Statement for account •9033 is ready. Visit example-bank[.]tld/t/stmt to download.
+b01-18,"Hi, just letting you know this month's statement has been added to your inbox."
+b01-19,Your savings statement is available. No payment is due; this is for your records only.
+b01-20,Statement posted. You'll get one of these each month unless you opt out in Settings.
+b01-21,Your March e-statement is ready. Tap to open it in the app — takes a few seconds.
+b01-22,Good news: paperless statements are live on your account. First one is ready now.
+b01-23,Your latest statement is viewable online. Keep it handy for budgeting if useful.
+b01-24,Statement available for your joint account. Either account holder can view it.
+b01-25,Hi Priya — your February statement is in. Let us know if the figures look off.
+b01-26,"Your card statement is ready. Minimum due and due date, if any, are shown inside."
+b01-27,Monthly statement notice. Your documents stay available for 12 months online.
+b01-28,Your account summary for the quarter is ready to download at example-bank[.]tld/docs
+b01-29,"Statement's up. We've gone paperless, so check the app rather than the mailbox."
+b01-30,Your e-statement for June has posted. Nothing needs doing — just FYI.
+b01-31,"Hi, your statement is ready. Pensions and ISA summaries are in the same place."
+b01-32,New document in your inbox: your monthly statement. View any time in the app.
+b01-33,Your statement for •4821 is available. Transactions from 1–31 March are listed.
+b01-34,Statement ready to view. You can also export it as a PDF from the Documents tab.
+b01-35,Your business account statement is now online. Reconcile at your convenience.
+b01-36,Hi — this month's statement landed. We'll text you each time a new one's ready.
+b01-37,"Your statement is available. If you'd prefer post, you can switch back in Settings."
+b01-38,Monthly statement for your current account is ready. Happy to help if anything's unclear.
+b01-39,Your April e-statement has been posted to your secure message centre.
+b01-40,Statement notice: documents for last month are ready. No login issues reported today.
+b02-01,Your parcel has shipped! Track it here: example-courier[.]tld/t/7Y3K9 — arriving Tue.
+b02-02,"Good news, your order is on its way. Tracking number: GB4471203."
+b02-03,Your package left our depot today. Estimated delivery: Thursday between 9am–1pm.
+b02-04,Shipped! Follow your parcel at example-post[.]tld/track/88210 anytime.
+b02-05,"Hi, your order #51820 is out for shipping. We'll text again when it's out for delivery."
+b02-06,Your parcel is on the move. Tracking: 1Z999AA10123456784. No action needed from you.
+b02-07,Order confirmed as dispatched. Expected to arrive in 2–3 working days.
+b02-08,Your item has been collected by the courier. Track progress with code 7Y3K9.
+b02-09,We've shipped your order! You can watch it travel at example-courier[.]tld/t/QX40
+b02-10,Package update: dispatched today from our London warehouse. ETA Friday.
+b02-11,Your two-item order is on its way. Tracking number GB4471204 covers both.
+b02-12,Shipped and smiling. Your parcel should reach you by the weekend.
+b02-13,"Hi Tom, your order has left us. Live tracking: example-post[.]tld/track/88211"
+b02-14,Your delivery is scheduled. Tracking 441203 — we'll notify you the morning it arrives.
+b02-15,"Parcel dispatched. If you're out, the driver will leave it in your safe place."
+b02-16,Your order shipped a little early! Expected Wednesday instead of Thursday.
+b02-17,Your package is with the courier network now. Follow it at example-courier[.]tld/t/MM12
+b02-18,"Order #51833 dispatched. Standard delivery, arriving within 3 days."
+b02-19,Your parcel's journey has begun. Tracking reference: 1Z999AA10123456791.
+b02-20,Shipped today. You don't need to be home — a photo will confirm delivery.
+b02-21,"Hi, your order is on its way to the local depot. Track at example-post[.]tld/track/88299"
+b02-22,Your item has been shipped via express. ETA tomorrow before noon.
+b02-23,Good news! Your order left the warehouse and is heading your way.
+b02-24,Package update: in transit. Current tracking code is 7Y3K9 if you'd like to follow along.
+b02-25,Your parcel shipped. We'll send a one-hour delivery window on the day.
+b02-26,"Order dispatched! Three parcels in this shipment, all under tracking GB4471210."
+b02-27,Your delivery is on the road. Live map available at example-courier[.]tld/t/RT55
+b02-28,"Hi Nadia, your order has shipped. Expected between Mon and Wed next week."
+b02-29,"Shipped. If plans change, you can redirect to a pickup point from the tracking page."
+b02-30,"Your parcel is moving through our network. ETA Saturday, no signature required."
+b02-31,Order #51901 is out for shipping. Tracking details: example-post[.]tld/track/90011
+b02-32,Your package has been handed to the courier. We'll update you at each step.
+b02-33,Good news — your backordered item shipped today. Thanks for your patience!
+b02-34,Your order shipped. Track anytime with code QX41; delivery expected Thursday.
+b02-35,"Hi, your parcel's on its way. The driver may call if they can't find the entrance."
+b02-36,Shipped! Your running shoes are arriving Friday. Enjoy.
+b02-37,Package dispatched from our depot. Estimated delivery window: 2–4 working days.
+b02-38,Your order is in transit. Follow the journey at example-courier[.]tld/t/ZZ78
+b02-39,We've shipped your order and it's looking good for a Tuesday arrival.
+b02-40,Your parcel left us today. Tracking GB4471225 — see live updates whenever you like.
+b03-01,Reminder: the self-assessment filing deadline is 31 January. File early to avoid the rush.
+b03-02,Tax Office: your return is due by 30 April. You can submit online at example-gov[.]tld/tax
+b03-03,Friendly reminder — the deadline to file your tax return is three weeks away.
+b03-04,Your filing deadline is approaching. Returns are accepted online until 31 Oct.
+b03-05,Heads up: tax returns for 2025 must be filed by 31 January 2026.
+b03-06,Reminder from the Revenue Office: file your return before the May 31 cut-off.
+b03-07,The deadline to submit this year's return is Friday 30 April. Plenty of time if you start now.
+b03-08,Tax reminder: online filing closes 31 Jan. Paper returns were due earlier.
+b03-09,Just a nudge — your annual tax return is due at the end of the month.
+b03-10,Revenue Office: the filing window is open. Deadline for submissions is 30 September.
+b03-11,Reminder: file your self-assessment by 31 January to stay on time.
+b03-12,Your tax return deadline is 2 weeks out. Guidance is at example-gov[.]tld/filing
+b03-13,Heads up from the Tax Office — returns must be in by 30 April this year.
+b03-14,Deadline reminder: submit your return online before midnight on 31 Jan.
+b03-15,The cut-off for filing your annual return is approaching. Mark 31 October in your calendar.
+b03-16,"Tax Office notice: this is a reminder, not a demand. File your return by 31 Jan."
+b03-17,Reminder — the deadline to file is 30 April. You can save a draft and finish later.
+b03-18,Your return is due soon. Online filing takes about 20 minutes for most people.
+b03-19,Revenue reminder: self-assessment closes end of January. No penalty if filed on time.
+b03-20,Filing deadline alert: 31 Jan. You can check your submission status at example-gov[.]tld/status
+b03-21,A reminder that your tax return is due by the end of next month.
+b03-22,Tax Office: three days left to file before the 30 April deadline. Still time online.
+b03-23,Reminder to file. The portal is open 24/7 until the 31 January deadline.
+b03-24,Heads up: returns submitted after 30 April may incur a late fee. File early.
+b03-25,Your annual filing deadline is near. Need your reference? It's on last year's letter.
+b03-26,Revenue Office reminder: the online return deadline is 31 October. Thanks.
+b03-27,Friendly reminder — don't forget to file your tax return by 31 January.
+b03-28,Tax reminder: the filing season closes soon. Visit example-gov[.]tld/tax to begin.
+b03-29,Your return for the 2025 year is due 30 April. This is your mid-month reminder.
+b03-30,Reminder from the Tax Office: submissions accepted until end of January.
+b03-31,The deadline to file is approaching fast — 31 Jan. You've got this.
+b03-32,Notice: tax returns due by 30 September. Extensions must be requested beforehand.
+b03-33,Reminder — file online by 31 January. Confirmation is emailed once you submit.
+b03-34,Tax Office: the countdown is on. 10 days until the 30 April filing deadline.
+b03-35,Your filing reminder: returns are due end of month. Paper and online both accepted.
+b03-36,Heads up: the self-assessment deadline is 31 Jan. Help is at example-gov[.]tld/help
+b03-37,Revenue reminder: don't leave it late. Deadline for this year's return is 30 April.
+b03-38,A quick reminder your tax return is due soon. No payment info needed by text.
+b03-39,Tax Office: filing closes 31 October. You can file from your phone or computer.
+b03-40,Reminder to complete your return. The deadline of 31 January is in two weeks.
+b04-01,Your cloud storage summary: you've used 42 GB of 100 GB this month. Plenty of room.
+b04-02,Monthly usage report ready. You're at 68% of your plan. View details in the app.
+b04-03,Hi — your storage summary is in. 12 GB used of 50 GB. Nothing to do.
+b04-04,"Cloud update: you added 3.4 GB this month, mostly photos. You're at 55% capacity."
+b04-05,Your monthly usage summary: 88 GB of 200 GB used. Backups ran successfully.
+b04-06,Storage report: you're using 24% of your space. Full breakdown at example-cloud[.]tld/usage
+b04-07,This month you used 7 GB. Your plan refreshes on the 1st. No action needed.
+b04-08,Your storage summary is ready. You've plenty of free space — 61 GB remaining.
+b04-09,Monthly cloud report: 150 GB of 2 TB used. Shared folders counted separately.
+b04-10,"Hi, here's your usage snapshot: 33 GB stored, 17 GB uploaded this month."
+b04-11,Your storage is at 90%. Heads up — you may want to tidy up or upgrade soon.
+b04-12,Cloud summary: all synced. You used 9 GB this month across 3 devices.
+b04-13,"Your usage report landed. 45% full, last backup completed last night."
+b04-14,"Monthly summary: 110 GB used. Your largest folder is ""Videos"" at 40 GB."
+b04-15,Storage check: 18 GB of 100 GB used. We'll send this summary on the 1st each month.
+b04-16,Your cloud usage for May: 52 GB. Trends and tips at example-cloud[.]tld/t/report
+b04-17,"Hi — you're at 73% of your storage. Still comfortable, just keeping you posted."
+b04-18,"Monthly report ready. 6 GB added, mostly documents. Everything's backed up."
+b04-19,Your storage summary: 2.1 TB of 5 TB used. Team members' files included.
+b04-20,Cloud update: usage steady at 30 GB. No large uploads flagged this month.
+b04-21,"Your monthly usage is in: 95 GB stored, 100 GB limit. Consider a clear-out."
+b04-22,Storage snapshot: 41% full. Photos auto-backup ran 30 times this month.
+b04-23,"Hi, your cloud summary shows 14 GB used. Loads of space left — enjoy."
+b04-24,Monthly report: 220 GB of 1 TB. Your account is healthy and fully synced.
+b04-25,"Your usage summary is ready. 58 GB this month, up slightly from last."
+b04-26,Cloud storage: you're at 48%. Detailed charts at example-cloud[.]tld/usage if curious.
+b04-27,Heads up — storage 85% full. We'll remind you again before it fills.
+b04-28,"Your monthly summary: 11 GB used, 3 new shared links created. All backed up."
+b04-29,Storage report in. 77 GB of 200 GB used. Nothing requires your attention.
+b04-30,Hi — you used 5 GB this month. Your quiet months keep costs low. Nice.
+b04-31,"Cloud usage summary: 62% full. Oldest backup is from 2019, still intact."
+b04-32,Your storage is at 39%. Monthly report available now in the Account tab.
+b04-33,"Monthly cloud report: 180 GB used. Two devices synced, zero errors."
+b04-34,Your usage snapshot: 27 GB stored this month. Plenty of headroom remaining.
+b04-35,Storage summary ready. 70 GB of 100 GB. A gentle nudge to review large files.
+b04-36,"Hi, here's your month in storage: 8 GB added, all synced across your devices."
+b04-37,"Cloud report: 46 GB used, 54 GB free. We'll check in again next month."
+b04-38,Your monthly usage: 130 GB of 2 TB. Family plan members included in this total.
+b04-39,"Storage at 52%. No overage, no charges. Summary available at example-cloud[.]tld/usage"
+b04-40,Your cloud summary for the month is ready. Usage down 10% from April. Well done.
+b05-01,This week at Maple & Co: new autumn knits just landed. Browse at example-shop[.]tld/new
+b05-02,Your weekly edit is here 🌿 Three recipes and a 10% treat inside. No rush — it won't expire.
+b05-03,Hi! New arrivals dropped today. Take a peek whenever you fancy: example-shop[.]tld/t/aw
+b05-04,"Newsletter: our winter collection is live. Cosy season, sorted. See you in store or online."
+b05-05,This month's reads from the bookshop: staff picks and a cosy mystery. Enjoy!
+b05-06,Fresh in: spring florals and linen. Your subscriber preview starts now at example-shop[.]tld
+b05-07,"Your Friday newsletter: what's new, what's back, and a playlist for the weekend."
+b05-08,Hi there — we restocked your favourite candle. Plus three others we think you'll love.
+b05-09,"The weekly roundup from Harbour Goods: new mugs, new blends, same free returns."
+b05-10,Newsletter time! This issue: sustainable packaging and our maker of the month.
+b05-11,"New season, new scents. Explore the collection at your leisure: example-shop[.]tld/new"
+b05-12,Your subscriber update: a behind-the-scenes look at how our ceramics are made.
+b05-13,"Hi! The sale preview for subscribers is open. Browse early, no code needed."
+b05-14,This week's picks: five kitchen staples and a tofu recipe worth trying.
+b05-15,Newsletter: our new store opens Saturday. Come say hello if you're nearby!
+b05-16,Fresh arrivals and a short read on slow fashion. Dive in at example-shop[.]tld/t/journal
+b05-17,"Your monthly edit from Fern & Thread. New colours, same soft cotton."
+b05-18,Hi — we added a size guide you asked for. Plus a few new tops for the season.
+b05-19,"The weekend newsletter: recipes, music, and a 15% subscriber thank-you."
+b05-20,New in the shop: hand-poured candles for winter. First look for subscribers.
+b05-21,"Your weekly dispatch: what we're reading, making, and listening to this week."
+b05-22,Newsletter: meet our new tea range. Samples free with any order this month.
+b05-23,Hi! Your favourite jeans are back in stock. Browse the full denim edit online.
+b05-24,"This issue: a founder's note, two new products, and your reader questions answered."
+b05-25,"Fresh picks for autumn. No sale, no pressure — just things we're proud of."
+b05-26,Your subscriber newsletter: a new blog post on composting at home. Happy reading.
+b05-27,Hi there — new arrivals and a gentle reminder we ship carbon-neutral now.
+b05-28,"The weekly from Olive Lane: new homeware, a recipe, and a cat photo (of course)."
+b05-29,Newsletter: our studio is hiring! Plus new prints in the shop this week.
+b05-30,"Your edit is ready. This week leans cosy: throws, socks, and a hot cocoa recipe."
+b05-31,"Hi! We've refreshed the gift section. Browse early for the holidays, no rush."
+b05-32,This month's maker spotlight and three new ceramics. See them at example-shop[.]tld/new
+b05-33,"Newsletter: a short guide to layering for spring, plus new lightweight knits."
+b05-34,"Your weekly roundup: new stock, a playlist, and a thank-you for being here."
+b05-35,"Hi — our loyalty points just got easier to use. Details inside, spend them anytime."
+b05-36,Fresh in: travel mugs and reusable bottles. Subscriber preview live now.
+b05-37,Newsletter: the summer lookbook has landed. Flip through at example-shop[.]tld/t/look
+b05-38,Your monthly letter from the bakery: new sourdough class dates and a crumb photo.
+b05-39,"Hi! A new journal entry on our farm's bees, plus honey back in stock."
+b05-40,"This week: new arrivals, reader favourites, and a small note of thanks from us."
+b06-01,IT notice: planned maintenance this Sunday 02:00–04:00. Email may be briefly unavailable.
+b06-02,Heads up — scheduled maintenance on the VPN tonight from 11pm. Save your work.
+b06-03,IT Dept: the HR portal will be down Saturday 6–8am for an upgrade. Thanks for your patience.
+b06-04,Planned maintenance notice: file servers offline Sun 01:00–03:00. No action needed.
+b06-05,IT reminder: system update this weekend. Some apps may be slow Saturday morning.
+b06-06,Maintenance window scheduled: Wed 22:00–23:30. Intranet access may drop briefly.
+b06-07,Hi all — IT is patching servers tonight. Expect a short reboot around midnight.
+b06-08,Scheduled downtime: email and calendar paused Sun 03:00–05:00 for maintenance.
+b06-09,IT notice: the ticketing system moves to a new server Friday 7–9pm. Save drafts.
+b06-10,Planned maintenance: Wi-Fi in Block C down Thursday 6–7am. Wired ports unaffected.
+b06-11,Heads up: database maintenance Saturday. Reporting dashboards back by 9am.
+b06-12,IT Dept: security updates roll out overnight. You may be asked to restart on login.
+b06-13,Maintenance reminder — SharePoint read-only Sun 02:00–04:00. Edits resume after.
+b06-14,Scheduled work: the print servers reboot tonight at 11pm. Queued jobs will resume.
+b06-15,IT notice: planned upgrade to the VPN this weekend. Details at example-intra[.]tld/it
+b06-16,Heads up all — phone system maintenance Tuesday 6–7am. Use mobiles if urgent.
+b06-17,Planned maintenance: the finance system is offline Sat 8–10am for year-end patching.
+b06-18,IT Dept reminder: save and close before the 10pm reboot window tonight. Thanks.
+b06-19,Scheduled downtime Sunday: internal apps unavailable 01:00–03:00. External sites fine.
+b06-20,Maintenance notice: email migration continues this weekend. No login change for you.
+b06-21,IT: the staff portal gets an update Friday night. Expect a fresh look Monday.
+b06-22,Heads up — routine server maintenance tonight. Brief interruptions possible after 11pm.
+b06-23,Planned work: the badge/door system updates Wed 5–6am. Reception has backup passes.
+b06-24,IT notice: cloud backup maintenance Sunday morning. Your files stay accessible.
+b06-25,Scheduled maintenance: CRM offline Sat 7–9am. We'll confirm once it's back up.
+b06-26,IT Dept: patching the web gateway tonight. Some sites may load slowly briefly.
+b06-27,Reminder: the intranet moves servers this weekend. Bookmark example-intra[.]tld afresh.
+b06-28,Maintenance window: Thu 22:00–23:00. Shared drives reconnect automatically after.
+b06-29,"IT notice: planned database upgrade Sunday. Reports paused, back online by 10am."
+b06-30,Heads up: VPN certificate renewal tonight. You may reconnect once around midnight.
+b06-31,Scheduled maintenance Saturday 6–8am: HR and payroll systems briefly unavailable.
+b06-32,IT Dept: the helpdesk line is down for upgrade Wed 7–8am. Email tickets still work.
+b06-33,Planned work: email servers patched Sunday 02:00–03:30. Send/receive resumes after.
+b06-34,"Maintenance reminder — save your work before tonight's 11pm reboot. Cheers, IT."
+b06-35,IT notice: Wi-Fi upgrade across floors 3–5 this Saturday morning. Minor outages likely.
+b06-36,Scheduled downtime: internal tools offline Sun 01:00–02:30. External email unaffected.
+b06-37,IT Dept: planned maintenance on the file server tonight. Full details on the intranet.
+b06-38,Heads up all — routine patching this weekend. Restart when prompted Monday morning.
+b06-39,Maintenance notice: the leave-booking system updates Friday 6–7pm. Requests resume after.
+b06-40,IT: scheduled server work Sunday 03:00–05:00. No credentials required — just a heads up.
+b07-01,Invoice #INV-20451 for your March order is attached. Payment terms: 30 days. Thanks!
+b07-02,Hi — please find invoice INV-3310 for the stationery order you placed. Net 14 days.
+b07-03,Your invoice for order #8842 is ready. Total matches your quote. PDF attached.
+b07-04,Supplier invoice INV-20452 attached for the parts you ordered last week. Due 30 Apr.
+b07-05,"Invoice attached for your recent purchase. Reference INV-771. Any queries, just reply."
+b07-06,"Hi, the invoice for your April delivery is enclosed. Payment via usual bank transfer."
+b07-07,Your invoice (INV-3312) for the printing job is attached. Thank you for your order.
+b07-08,Supplier invoice for order #8850 attached. Totals as agreed; remittance details inside.
+b07-09,"Invoice INV-20460 for your monthly supplies is ready. Net 30. PDF attached, no rush."
+b07-10,Hi — attaching invoice INV-556 for the consulting hours this month. Terms as per contract.
+b07-11,Your invoice for the expected order is attached. Reference 8861. Thanks for your business.
+b07-12,Supplier invoice INV-3320 enclosed for the timber delivery. Due by end of month.
+b07-13,Invoice for order #8870 attached. Matches your purchase order PO-4471. Reply with questions.
+b07-14,"Hi, please find the invoice for your subscription renewal attached. Net 14 days."
+b07-15,Your invoice INV-20471 is ready for the office chairs you ordered. PDF attached.
+b07-16,Supplier invoice attached for the catering order. Reference INV-602. Thank you!
+b07-17,Invoice #INV-3331 for the maintenance visit is enclosed. Terms: 30 days from receipt.
+b07-18,Hi — the invoice for your bulk order is attached. Totals confirmed against the quote.
+b07-19,Your invoice for order #8882 is ready. Payment details are at the foot of the PDF.
+b07-20,Supplier invoice INV-20480 attached for the packaging materials. Due 30 days.
+b07-21,Invoice enclosed for the design work completed this month. Reference INV-713.
+b07-22,"Hi, attaching invoice INV-3340 for your recent hardware order. Thanks for the business."
+b07-23,Your invoice for the expected delivery is attached. Reference 8891. Net 14.
+b07-24,Supplier invoice #INV-20490 for the raw materials is ready. PDF attached for your records.
+b07-25,Invoice attached for order #8900. Figures match PO-4480. Let us know if anything's off.
+b07-26,Hi — please find the invoice for this quarter's licence. Reference INV-805. Net 30.
+b07-27,Your invoice INV-3350 for the engineering parts is enclosed. Payment terms inside.
+b07-28,Supplier invoice attached for the stationery top-up. Reference 8912. Thank you.
+b07-29,Invoice #INV-20501 for your monthly order is ready. PDF attached; due end of month.
+b07-30,"Hi, the invoice for your expected shipment is attached. Reference INV-861. No rush."
+b07-31,Your invoice for order #8921 is ready. Bank details unchanged from last time.
+b07-32,Supplier invoice INV-3360 enclosed for the courier services. Net 14 days. Thanks!
+b07-33,Invoice attached for the installation you booked. Reference 8933. Terms: 30 days.
+b07-34,Hi — attaching invoice INV-20511 for your fabric order. Totals as agreed on the call.
+b07-35,Your invoice for the parts order is ready. Reference INV-902. PDF attached for approval.
+b07-36,Supplier invoice #INV-3370 for the monthly retainer is enclosed. Due 30 days.
+b07-37,Invoice for order #8944 attached. Matches your quote exactly. Thank you for your custom.
+b07-38,"Hi, your invoice for the expected supplies is attached. Reference 8951. Net 30 terms."
+b07-39,Your invoice INV-20521 for the signage job is ready. PDF enclosed; any queries welcome.
+b07-40,Supplier invoice attached for your recurring order. Reference INV-955. Thanks as always.
+b08-01,HR notice: the new flexible-working policy takes effect 1 June. Full details on the intranet.
+b08-02,Reminder — the holiday schedule for next year is now published. Book early if you can.
+b08-03,HR: the office closes for the public holiday on Monday. Normal hours resume Tuesday.
+b08-04,"Hi all, our updated expenses policy is live. Please read it before your next claim."
+b08-05,HR notice: annual leave carries over up to 5 days this year. Plan your time off.
+b08-06,Reminder: the summer hours trial starts next week — early finish on Fridays. Enjoy!
+b08-07,HR: the new code of conduct is published. Please acknowledge it by end of month.
+b08-08,Hi team — the bank holiday calendar for 2026 is out. See the intranet to plan ahead.
+b08-09,HR notice: parental leave policy updated. More flexibility for all parents. Details inside.
+b08-10,"Reminder — the office is closed over the festive period, 24 Dec to 2 Jan."
+b08-11,"HR: new wellbeing policy launches Monday, including two extra wellness days a year."
+b08-12,"Hi all, the remote-working guidelines have been refreshed. A quick read on the intranet."
+b08-13,"HR notice: holiday booking for Q3 opens today. First come, first served for popular dates."
+b08-14,Reminder: please submit your remaining leave by 31 March — the year resets after.
+b08-15,HR: the new dress-code policy is relaxed and simple. Read it at example-intra[.]tld/hr
+b08-16,Hi team — our updated travel policy is live. Advance booking is encouraged where possible.
+b08-17,HR notice: the public holiday schedule is confirmed. No change to your contracted hours.
+b08-18,Reminder: the new performance-review process begins next quarter. Guidance on the intranet.
+b08-19,HR: volunteering days (two per year) are now bookable through the leave system.
+b08-20,"Hi all, the updated sickness policy is published. Nothing changes for day-to-day; just FYI."
+b08-21,"HR notice: office closure for the spring bank holiday — Monday off, back Tuesday."
+b08-22,Reminder — annual leave requests need a week's notice under the new policy. Thanks.
+b08-23,HR: the revised equality and inclusion policy is live. Please take a few minutes to read it.
+b08-24,"Hi team, the holiday rota for December is being drafted. Let your manager know your preferences."
+b08-25,HR notice: new hybrid policy — minimum two days in-office from July. Details on the intranet.
+b08-26,Reminder: the long-service award scheme has updated. Check your eligibility in the portal.
+b08-27,HR: our maternity and paternity policies now match. Full text available on request.
+b08-28,Hi all — the office is closed for staff training this Friday. Plan accordingly.
+b08-29,HR notice: carry-over leave must be used by 30 April. After that it's forfeited.
+b08-30,Reminder: the new overtime policy starts next month. Pre-approval required — see your lead.
+b08-31,HR: the updated data-handling policy is published. A short quiz confirms you've read it.
+b08-32,"Hi team, holiday booking reopens Monday after the system upgrade. Thanks for waiting."
+b08-33,"HR notice: the sabbatical policy now applies after three years, not five. Great news!"
+b08-34,Reminder — the festive closure dates are confirmed. See the intranet for the full list.
+b08-35,"HR: new mentoring programme launches next term. Sign up any time, no deadline."
+b08-36,"Hi all, the refreshed grievance policy is live. We hope you never need it, but it's there."
+b08-37,HR notice: flexible bank holidays trial — swap a public holiday for a day that suits you.
+b08-38,Reminder: please confirm your emergency contact details in the HR portal this month.
+b08-39,HR: the updated relocation policy is published. Speak to us early if you're considering a move.
+b08-40,Hi team — the holiday schedule and office-closure dates for 2026 are now final. Enjoy planning!
+b09-01,Season 3 is here! All episodes streaming now. Grab the popcorn 🍿
+b09-02,Good news — the new season of your watchlist show just dropped. Happy binging!
+b09-03,New season available: the finale everyone's waiting for lands this Friday.
+b09-04,"Your favourite series is back. Season 4, episode 1 is live now on your account."
+b09-05,Hi — the show you added is back for a new season. Pick up where the story left off.
+b09-06,Streaming now: Season 2 of the documentary you saved. Three new episodes to enjoy.
+b09-07,New season alert! Your comedy pick returns tonight with a double-episode premiere.
+b09-08,"The wait's over — the next season just arrived. Watch on any device, example-stream[.]tld"
+b09-09,Your watchlist update: a new season landed. We saved your spot at episode 1.
+b09-10,Hi there — Season 5 is streaming now. Recaps of earlier seasons are available too.
+b09-11,"New season available for the thriller you follow. Lights off, sound up. Enjoy!"
+b09-12,Good news: the animated series you love is back with a fresh season today.
+b09-13,Season 2 has arrived! All eight episodes ready to stream whenever you are.
+b09-14,Your show returned! The new season is live — no extra cost on your current plan.
+b09-15,Hi — the drama you saved has a new season out now. We think you'll be hooked again.
+b09-16,Streaming today: the next chapter of your favourite sci-fi series. Season 3 awaits.
+b09-17,New season live! Download episodes for offline viewing if you're travelling.
+b09-18,Your watchlist just got better — Season 4 is here. Settle in and enjoy.
+b09-19,"Good news, the cooking series you follow is back. New season, new dishes."
+b09-20,Hi there — the mystery show you love returns with Season 2 this weekend.
+b09-21,New season available: binge all episodes now or savour one a night. Your call.
+b09-22,Season 6 is streaming! Catch-up recaps are on your homepage if you need them.
+b09-23,Your favourite true-crime series is back for another season. Streaming now.
+b09-24,Hi — the new season of the period drama you saved just dropped. Tea optional.
+b09-25,"Streaming now: Season 3 of your nature series, in stunning 4K on supported devices."
+b09-26,"New season alert — the sitcom returns tonight. Same characters, new chaos."
+b09-27,Your show's next season is live. We'll keep your place if you watch across devices.
+b09-28,Good news! The fantasy epic you follow has a new season out. Enjoy the journey.
+b09-29,Hi there — Season 2 of the teen drama you saved is streaming now. No spoilers here.
+b09-30,New season available for your reality pick. Twelve fresh episodes to get through.
+b09-31,Your watchlist favourite is back. Season 5 streaming now across all your devices.
+b09-32,"Streaming today: the next season of the spy series. Trust no one, enjoy everyone."
+b09-33,New season live! The season finale cliffhanger finally gets resolved. Watch now.
+b09-34,Hi — the historical series you love returns for Season 3. Perfect for the weekend.
+b09-35,Good news: a new season of your saved stand-up series just landed. Laughs incoming.
+b09-36,Your favourite anime is back with a new season today. Subtitles and dubs available.
+b09-37,New season available — the courtroom drama returns. Order in the living room!
+b09-38,Hi there — Season 4 of your road-trip docuseries is here. Fuel up and press play.
+b09-39,Streaming now: the new season of the baking competition. Soggy bottoms await.
+b09-40,Your show returned for another season! All episodes are ready whenever you are.
+b10-01,"Your delivery has been rescheduled to Thursday, as requested. Thanks for confirming!"
+b10-02,All set — we've moved your parcel to Monday 9am–1pm per your request. See you then.
+b10-03,Reschedule confirmed: your order now arrives Friday. No further action needed.
+b10-04,Thanks! Your delivery is rebooked for next Tuesday. We'll text a window on the day.
+b10-05,Confirmed — your parcel will now be delivered on Saturday. Have a great week.
+b10-06,Your requested date change is done. New delivery: Wednesday between 10am and 2pm.
+b10-07,Reschedule complete. Your package arrives Thursday instead. Thanks for letting us know.
+b10-08,All done — delivery moved to the 14th as you asked. Tracking stays the same.
+b10-09,Confirmed: your order is now scheduled for Monday. We'll remind you the night before.
+b10-10,Your delivery date is updated to Friday per your request. Nothing else needed from you.
+b10-11,Thanks for rescheduling — your parcel now comes next Wednesday morning. All set.
+b10-12,Reschedule confirmed. Your item will arrive on the 20th. See live updates anytime.
+b10-13,Done! We've moved your delivery to Saturday afternoon. Enjoy the rest of your day.
+b10-14,Your new delivery slot is confirmed: Tuesday 8am–12pm. Thanks for the heads up.
+b10-15,All set — parcel rebooked for Thursday as requested. We'll send a 1-hour window.
+b10-16,Confirmed: delivery changed to Friday. Your safe-place instructions still apply.
+b10-17,Thanks — your order is now due Monday. We've cancelled the original Wednesday slot.
+b10-18,Reschedule complete. New date: the 18th. You'll get a reminder the day before.
+b10-19,Your delivery has been pushed to next week at your request. Tuesday it is!
+b10-20,Confirmed — we've moved things to Saturday morning. No need to be in till then.
+b10-21,All done: your parcel now arrives Wednesday. Thanks for keeping us posted.
+b10-22,Your requested reschedule is confirmed for Friday. Track at example-courier[.]tld/t/88
+b10-23,Thanks! Delivery rebooked to the 22nd. We'll notify you when it's out for delivery.
+b10-24,Reschedule confirmed: Monday 9am–1pm. Driver has your updated instructions.
+b10-25,"Your order's new date is Thursday, as you asked. Everything else stays the same."
+b10-26,All set — we've changed your slot to Tuesday afternoon. See you then!
+b10-27,Confirmed: your parcel moves to next Wednesday. Thanks for the flexibility.
+b10-28,Your delivery is rescheduled to Saturday per your request. No action needed now.
+b10-29,Done — new delivery date is the 16th. We'll text a window closer to the time.
+b10-30,Thanks for updating us. Your parcel now arrives Friday morning. All confirmed.
+b10-31,"Reschedule complete: Monday delivery, 10am–2pm. Have a lovely weekend meanwhile."
+b10-32,Your requested change is in. Delivery now Thursday. Tracking link is unchanged.
+b10-33,Confirmed — we've rebooked to Tuesday as you asked. Thanks for letting us know early.
+b10-34,All set: your order ships to arrive Wednesday. We'll remind you the evening before.
+b10-35,"Your delivery date is now Friday, per your request. Nothing more to do on your end."
+b10-36,Reschedule confirmed for the 25th. You can change it again free of charge if needed.
+b10-37,Thanks! We've moved your parcel to Saturday. Driver notes updated accordingly.
+b10-38,"Done — new slot Monday 8am–12pm, as requested. See you bright and early."
+b10-39,Your delivery is rescheduled to Thursday afternoon. Confirmed and locked in.
+b10-40,Confirmed: parcel now arriving next Tuesday. Thanks for the quick reply earlier.
+b11-01,Your appointment is confirmed for Tue 14 May at 10:30. Please bring your reference number.
+b11-02,Confirmed: your passport appointment is Thursday at 9:15am. Arrive 10 minutes early.
+b11-03,"Your booking with the licensing office is set for 3 June, 2pm. See you then."
+b11-04,Appointment confirmed — Monday 11:00 at the city office. Bring ID and this reference.
+b11-05,Your visa appointment is booked for 20 April at 1:45pm. Details at example-gov[.]tld/appt
+b11-06,"Confirmed: driving test theory booking, Friday 8:30am. Good luck!"
+b11-07,Your appointment at the registry office is Tuesday 10:00. No documents needed in advance.
+b11-08,"Booking confirmed — council tax enquiry, Wednesday 3pm. Reference GV-4471."
+b11-09,"Your appointment is set: 12 May, 9:45am. Reschedule free up to 24 hours before."
+b11-10,"Confirmed — benefits review meeting, Thursday 2:15pm. Please arrive a few minutes early."
+b11-11,Your ID card appointment is Monday at 11:30. Bring one proof of address. Thanks.
+b11-12,Appointment confirmed with the housing office: Friday 10am. We'll see you at desk 4.
+b11-13,Your booking is confirmed for 8 June at 1pm. Reference number GV-5523 for check-in.
+b11-14,"Confirmed: your citizenship ceremony slot is 14 July, 10:00. Guests welcome."
+b11-15,Your appointment at the tax office is Wednesday 9:30. No payment needed to attend.
+b11-16,"Booking confirmed — pension enquiry, Tuesday 2pm. Bring your National Insurance number."
+b11-17,Your appointment is set for Thursday 11:15 at the service centre. See you soon.
+b11-18,"Confirmed: vehicle registration appointment, 5 May at 3:30pm. Reference GV-6612."
+b11-19,Your booking with the local council is Monday 10:45. Arrive via the main entrance.
+b11-20,"Appointment confirmed — birth certificate collection, Friday 9am. Bring the collection slip."
+b11-21,"Your immigration appointment is 22 April, 1:30pm. Full checklist at example-gov[.]tld/appt"
+b11-22,Confirmed: your health-card renewal is Tuesday at noon. The visit takes about 15 minutes.
+b11-23,"Your appointment is booked for 10 June, 10:15. Reference GV-7701. See you then."
+b11-24,"Booking confirmed — planning enquiry, Wednesday 2:45pm. Plans can be viewed on arrival."
+b11-25,Your registry appointment is Thursday 9:50. Please bring both forms of ID listed.
+b11-26,Confirmed: your appointment at the employment office is Monday 11am. No charge to attend.
+b11-27,Your booking is set for 16 May at 1:15pm. We'll text a reminder the day before.
+b11-28,"Appointment confirmed — licence renewal, Friday 10:30. Reference GV-8812 for the desk."
+b11-29,Your council appointment is Tuesday 3pm. Parking is available at the rear of the building.
+b11-30,"Confirmed: your appointment is 24 April, 9:30am. Bring this message or your reference."
+b11-31,Your passport collection appointment is Wednesday 11:45. Collection desk is on level 2.
+b11-32,Booking confirmed — your enquiry slot is Thursday 2:30pm. See you at reception.
+b11-33,"Your appointment is set for 18 June, 10am. Reschedule anytime at example-gov[.]tld/appt"
+b11-34,Confirmed: your appointment at the DVLA office is Monday 9:15. Reference GV-9923.
+b11-35,Your registry office booking is Friday 1pm. Please allow 20 minutes for the visit.
+b11-36,"Appointment confirmed — tax enquiry, Tuesday 10:30. No documents required beforehand."
+b11-37,"Your booking with the local authority is Wednesday 2pm. Enter via the side gate, please."
+b11-38,Confirmed: your appointment is 26 May at 11:15. We look forward to seeing you.
+b11-39,Your service-centre appointment is Thursday 9:45. Reference GV-1034 for self check-in.
+b11-40,Booking confirmed — your slot is Friday 3:30pm. A reminder will follow 24 hours before.
+b12-01,Payment received — thanks! £24.99 to Harbour Goods. Receipt: example-shop[.]tld/t/r8810
+b12-02,Receipt: £12.50 paid at The Corner Café. Card ending 4821. Thanks for visiting!
+b12-03,Your payment of £89.00 to Maple & Co went through. Keep this as your receipt.
+b12-04,Thanks for your purchase! £5.40 charged to card •4821 at Bean There Coffee.
+b12-05,Payment confirmed: £150.00 to Riverside Garage. Receipt number RG-2208. Cheers.
+b12-06,Receipt for your order: £33.75 paid online. Itemised copy at example-shop[.]tld/receipt
+b12-07,Your card was charged £7.20 at the bakery. Thanks — see you again soon!
+b12-08,Payment received: £240.00 to Horizon Travel. This is your confirmation and receipt.
+b12-09,Receipt: £18.99 for your streaming renewal. Next billing date is 1 June.
+b12-10,Thanks! £62.30 paid to Fern & Thread. Card ending 4821. Receipt attached in-app.
+b12-11,Your payment of £9.99 to the app store was successful. Keep for your records.
+b12-12,"Receipt: £410.00 to City Dentists. Card •4821. Any questions, give us a ring."
+b12-13,Payment confirmed — £27.50 at Olive Lane. Thanks for shopping with us today.
+b12-14,Your card was charged £135.00 for the hotel booking. Receipt ref HB-7741.
+b12-15,Receipt: £3.80 for your bus top-up. Balance now £14.20. Safe travels!
+b12-16,Thanks for your payment of £55.00 to Harbour Goods. Order #8842 confirmed and paid.
+b12-17,Your payment of £19.95 went through. Receipt available at example-shop[.]tld/t/r8820
+b12-18,Receipt: £74.00 to Green Thumb Nursery. Card ending 4821. Happy planting!
+b12-19,Payment received — £11.00 at the cinema. Enjoy the film! Here's your receipt.
+b12-20,Your card •4821 was charged £320.00 for the course fee. Receipt ref CF-3390.
+b12-21,Receipt: £6.25 at the newsagent. Thanks — have a good day!
+b12-22,Payment confirmed: £48.60 to Harbour Goods. Itemised receipt is in your account.
+b12-23,Thanks! £99.00 paid to Peak Fitness for your annual membership. Receipt enclosed.
+b12-24,Your payment of £14.40 at the pharmacy was successful. Keep this as your receipt.
+b12-25,Receipt: £210.00 to Bright Sparks Electrics. Card ending 4821. Thanks for the business.
+b12-26,Payment received — £8.90 at the florist. A lovely choice! Here's your confirmation.
+b12-27,Your card was charged £45.00 for the train ticket. Receipt ref TR-5567. Safe journey!
+b12-28,Receipt: £29.99 for your software licence. Renews annually; cancel anytime in Settings.
+b12-29,Thanks for your purchase of £16.80 at Bean There Coffee. Loyalty point added!
+b12-30,Payment confirmed: £500.00 deposit to City Lettings. Receipt ref CL-8890 for your file.
+b12-31,Your payment of £22.00 to the museum shop went through. Enjoy your new print!
+b12-32,Receipt: £37.45 at the garden centre. Card •4821. Thanks and see you next time.
+b12-33,Payment received — £64.00 to Harbour Goods. Your receipt is saved in the app.
+b12-34,Your card was charged £13.30 for lunch at The Corner Café. Thanks for coming in!
+b12-35,Receipt: £175.00 to Apex Plumbing. Card ending 4821. Warranty details inside.
+b12-36,Payment confirmed: £9.00 for the parking session. Receipt ref PK-2290. Drive safe.
+b12-37,Thanks! £81.50 paid to Olive Lane. Card •4821. Full receipt at example-shop[.]tld/receipt
+b12-38,Your payment of £58.25 to Horizon Travel was successful. Bon voyage!
+b12-39,Receipt: £4.50 at the kiosk. Have a great afternoon — thanks for stopping by.
+b12-40,Payment received — £126.00 to Bright Homes. Order paid in full. Receipt ref BH-4412.
+b13-01,Hi — here's the deck for tomorrow's meeting: example-docs[.]tld/t/plan2026. See you at 10!
+b13-02,Sharing the agenda ahead of Thursday's call. Have a skim when you get a sec.
+b13-03,"Hey, I've dropped the budget sheet in the shared folder for our 2pm. Shout if it won't open."
+b13-04,Added my notes to the project doc before our sync. Link: example-docs[.]tld/t/notes44
+b13-05,Hi all — slides for Friday are ready. Feel free to add comments before we meet.
+b13-06,Sharing the report draft for review. Our meeting's at 11; happy to walk through it then.
+b13-07,Hey — the client brief is in the folder for Monday's catch-up. Link in the calendar invite.
+b13-08,I've shared the planning doc for our session tomorrow: example-docs[.]tld/t/sprint9.
+b13-09,"Hi, here's the spreadsheet for the finance review. Tab 2 has this month's numbers."
+b13-10,Sharing the meeting notes from last week plus the agenda for the next one. Enjoy!
+b13-11,Hey team — the proposal doc is ready to view ahead of Wednesday. Comments welcome.
+b13-12,Dropped the design mockups in the shared drive for our 3pm. Have a look beforehand if you can.
+b13-13,Hi — the research summary is shared: example-docs[.]tld/t/research. We'll discuss at 10.
+b13-14,Sharing the timeline for the launch. Let's review the key dates at tomorrow's standup.
+b13-15,"Hey, here's the doc for our one-to-one. No prep needed — just so you've seen it."
+b13-16,I've shared the Q2 figures ahead of the board prep meeting. Link in the invite.
+b13-17,Hi all — the workshop materials are in the folder. See you Thursday afternoon!
+b13-18,Sharing the contract draft for comment before we meet legal at 2. Thanks.
+b13-19,Hey — the onboarding checklist is ready: example-docs[.]tld/t/onboard. For our 9am.
+b13-20,Dropped the survey results into the shared doc. We can go through them at the review.
+b13-21,"Hi, here's the updated roadmap for tomorrow's planning session. Edits are open."
+b13-22,Sharing the slides I mentioned. Slide 6 is the bit I'd love your view on at the meeting.
+b13-23,Hey team — the retro notes are shared ahead of Friday. Add anything I missed.
+b13-24,I've shared the pricing sheet for our chat with the supplier. Link: example-docs[.]tld/t/pr.
+b13-25,Hi — the event plan is in the folder for Monday. Running order is on the last page.
+b13-26,Sharing the draft email copy for review. Let's finalise it at the 11 o'clock.
+b13-27,"Hey, here's the doc for our interview debrief. Scores are anonymised as agreed."
+b13-28,Dropped the analytics report in the shared drive. We'll unpack it at Wednesday's sync.
+b13-29,Hi all — the strategy one-pager is ready: example-docs[.]tld/t/strategy. For Thursday.
+b13-30,Sharing the training deck ahead of the session. No need to read it all — highlights at the top.
+b13-31,Hey — the handover notes are shared before I'm off. Let's run through them at 2pm.
+b13-32,I've shared the stakeholder list for our planning meeting. Add anyone I've missed.
+b13-33,"Hi, here's the feedback summary for the review. Themes are grouped on page 2."
+b13-34,Sharing the campaign brief for Monday. Comments open till Friday if you want to weigh in.
+b13-35,Hey team — the test results doc is ready for our bug triage at 10. Link in Slack too.
+b13-36,"Dropped the agenda and pre-reads in the folder for tomorrow. Light reading, promise."
+b13-37,Hi — the partnership proposal is shared: example-docs[.]tld/t/partner. For our 3pm call.
+b13-38,Sharing the updated org chart ahead of the team meeting. Shout with any corrections.
+b13-39,"Hey, here's the doc for the planning offsite. Sections are split by workstream."
+b13-40,I've shared the final slides for tomorrow. All set — see you in the room at 9:30!
+b14-01,Your electricity bill for April is ready: £62.40. Paid by Direct Debit on the 28th. No action needed.
+b14-02,"Water bill issued — £31.00, collected by Direct Debit on 5 May. This is for your records."
+b14-03,Your gas bill of £54.20 is ready. Payment will be taken automatically on the 1st.
+b14-04,Bill ready: £88.15 for this quarter's energy. Direct Debit covers it — nothing to do.
+b14-05,Your broadband bill for May is £29.99. We'll take it by Direct Debit on the 15th as usual.
+b14-06,"Council tax instalment of £145.00 due 1 June, paid automatically. No action required."
+b14-07,Your energy bill is ready: £47.80. Direct Debit on the 3rd. View it at example-utility[.]tld/bill
+b14-08,"Phone bill issued — £18.00, collected on the 10th by Direct Debit. For your information only."
+b14-09,Your water bill of £27.50 is now available. Payment taken automatically next week.
+b14-10,Bill ready: £71.30 for electricity this month. Your Direct Debit has it covered.
+b14-11,Your gas and electricity bill is £102.00. Direct Debit on the 28th. Nothing needed from you.
+b14-12,"Broadband bill for June: £35.00, due by Direct Debit on the 12th. For your records."
+b14-13,"Your council tax bill is issued — £140.00 monthly, paid automatically. No action needed."
+b14-14,Bill ready: £44.60 for this month's energy. We'll collect it on the 1st as agreed.
+b14-15,Your mobile bill of £22.99 is available. Direct Debit on the 7th. Just keeping you posted.
+b14-16,"Water bill issued: £33.20, taken by Direct Debit on the 20th. This is a notice only."
+b14-17,Your electricity bill for the quarter is £95.00. Payment handled by Direct Debit — relax.
+b14-18,Bill ready: £28.40 for broadband. Collected automatically on the 15th. No action required.
+b14-19,Your energy statement is £59.90 this month. Direct Debit covers it on the 2nd.
+b14-20,"Gas bill issued — £41.75, paid by Direct Debit on the 5th. For your information."
+b14-21,"Your council tax instalment of £150.00 is due 1 July, taken automatically. Nothing to do."
+b14-22,Bill ready: £37.00 for water this quarter. Your Direct Debit will handle it on the 18th.
+b14-23,Your phone bill of £19.50 is available to view. Payment on the 10th by Direct Debit.
+b14-24,"Electricity bill issued: £66.80, collected automatically on the 28th. Records only."
+b14-25,Your broadband bill for the month is £30.00. Direct Debit on the 14th as usual.
+b14-26,Bill ready: £52.10 energy this month. No action needed — Direct Debit is set up.
+b14-27,Your water bill of £29.80 is now issued. We'll take payment on the 6th automatically.
+b14-28,"Gas bill for May: £48.30, paid by Direct Debit on the 1st. This is a courtesy notice."
+b14-29,"Your council tax bill is ready — £138.00 monthly, collected automatically. No action."
+b14-30,Bill ready: £73.50 for combined energy. Direct Debit on the 3rd covers it fully.
+b14-31,Your mobile bill of £24.00 is available. Payment taken on the 9th by Direct Debit.
+b14-32,"Electricity statement issued: £58.00, due by Direct Debit on the 27th. For your records."
+b14-33,Your broadband bill is £32.99 this month. Collected automatically on the 13th.
+b14-34,Bill ready: £45.20 for water this quarter. Direct Debit handles it on the 19th.
+b14-35,Your gas bill of £50.60 is issued. Payment on the 2nd by Direct Debit. Nothing needed.
+b14-36,"Council tax instalment £142.00 due 1 August, taken automatically. Just a heads up."
+b14-37,Your energy bill for the month is £61.25. Direct Debit on the 1st — no action from you.
+b14-38,"Phone bill issued: £21.00, collected on the 8th by Direct Debit. View at example-utility[.]tld/bill"
+b14-39,Your water bill of £26.90 is now available. We'll take it automatically on the 21st.
+b14-40,Bill ready: £69.40 for this quarter's electricity. Direct Debit covers it. For records only.
+b15-01,"Thank you for your generous donation last month — it's already helping. With gratitude, the team."
+b15-02,Your gift of £25 made a real difference. Thank you so much for supporting our work!
+b15-03,A heartfelt thanks for your donation. We've put it straight to work in the community.
+b15-04,Thank you! Your recent contribution helped fund three new reading groups. You're wonderful.
+b15-05,We're so grateful for your support. Your donation last week is making waves — thank you.
+b15-06,"Thank you for giving. Because of you, more families got meals this winter. With love."
+b15-07,Your kindness means the world. Thanks for your donation — a full update follows by email.
+b15-08,Thank you for supporting the shelter. Your gift helps keep the doors open. Truly grateful.
+b15-09,A big thank-you for your donation. Every pound goes further than you know.
+b15-10,"We wanted to say thank you for your recent gift. It's helping real people, right now."
+b15-11,Thank you! Your support this month funded new equipment for the youth club. Amazing.
+b15-12,Grateful doesn't cover it — thank you for your donation. The whole team sends thanks.
+b15-13,Thank you for your generosity. Your gift is helping us plant 200 trees this season.
+b15-14,We're touched by your continued support. Thank you for your donation — it matters hugely.
+b15-15,Thank you for giving so kindly. Your contribution reached the project within days.
+b15-16,A warm thank-you for your donation last month. You've helped more than you realise.
+b15-17,"Thank you! Thanks to supporters like you, our food bank served 500 families this month."
+b15-18,Your gift has been received with heartfelt thanks. We'll share the impact soon.
+b15-19,Thank you for your donation. It's funding warm coats for children this winter. Bless you.
+b15-20,We're so grateful. Your recent gift helped our rescue team respond faster. Thank you.
+b15-21,Thank you for your kindness. Your donation is already supporting local carers. With thanks.
+b15-22,A sincere thank-you for giving. Your support keeps our helpline running day and night.
+b15-23,Thank you! Your contribution last week helped us reach our clean-water goal. Incredible.
+b15-24,We appreciate you more than words can say. Thank you for your generous donation.
+b15-25,Thank you for supporting our cause. Your gift is helping fund vital research. Grateful.
+b15-26,Your donation brought a smile to many faces. Thank you for being so thoughtful.
+b15-27,Thank you for your gift. It's helping us keep the community garden blooming. With gratitude.
+b15-28,We're deeply thankful. Your donation this month supported 40 hospital care packages.
+b15-29,Thank you! Your generosity helped a young carer take a well-earned break. You're brilliant.
+b15-30,A heartfelt thanks for your contribution. The animals at the sanctuary thank you too!
+b15-31,Thank you for your donation last month. You've helped us light up a dark time for someone.
+b15-32,We're grateful beyond measure. Thank you for supporting our literacy programme.
+b15-33,Thank you for giving. Your gift funded music therapy sessions for ten children this term.
+b15-34,"Your support changes lives. Thank you so much for your recent, generous donation."
+b15-35,"Thank you! Because of you, our mobile library reached three more villages this year."
+b15-36,A warm thank-you from all of us. Your donation helped stock the winter shelter.
+b15-37,Thank you for your kindness and trust. Your gift is already making a difference today.
+b15-38,We can't thank you enough. Your contribution supported emergency grants for families.
+b15-39,Thank you for your donation. A small note of our impact is on its way to your inbox.
+b15-40,Your generosity humbles us. Thank you for giving — and for believing in this work.
+b16-01,Great news! We'd like to invite you to interview for the Analyst role. Reply with your availability.
+b16-02,Hi — thanks for applying. We'd love to meet you. Are you free for a chat next week?
+b16-03,Interview invitation: the hiring team enjoyed your application and would like to talk.
+b16-04,You're invited to interview for the Marketing role! Pick a slot at example-careers[.]tld/book
+b16-05,"Hi, we'd like to invite you to a first-round interview. Does Tuesday or Wednesday suit?"
+b16-06,Good news — you've been shortlisted. Can we arrange a video call this week?
+b16-07,Interview invite: we were impressed by your CV. Let's find a time that works for you.
+b16-08,Hi — thanks for your application to the Designer role. We'd like to meet you. Availability?
+b16-09,You're invited for interview! It'll be a 45-minute chat with two of the team.
+b16-10,Great news! We'd like to progress your application. Could you do a call on Thursday?
+b16-11,Interview invitation for the Developer position. Book a time at example-careers[.]tld/slots
+b16-12,"Hi, your application stood out. We'd love to invite you for a first interview next week."
+b16-13,You've reached the interview stage — congratulations! When are you free to chat?
+b16-14,Hi — thanks for applying. The panel would like to meet you. Let us know your availability.
+b16-15,Interview invite: we'd like to learn more about your experience. Does Monday work?
+b16-16,Good news! You're invited to interview for the Operations role. A link follows by email.
+b16-17,"Hi, we enjoyed reading your application. Can we set up a short interview this week?"
+b16-18,You're invited for a first-round interview! Choose a time at example-careers[.]tld/book
+b16-19,Great news — your application impressed us. We'd like to arrange an interview. Free when?
+b16-20,Interview invitation: thanks for applying to the Finance role. Let's find a suitable time.
+b16-21,Hi — we'd love to meet you for the Teacher position. Could you do a visit next week?
+b16-22,"You've been shortlisted! We'd like to invite you to interview. Availability, please?"
+b16-23,Good news! The team would like to interview you. It's an informal 30-minute chat.
+b16-24,Interview invite for the Nurse role. Please reply with two or three times that suit you.
+b16-25,"Hi, thanks for your application. We'd like to progress to interview — when works for you?"
+b16-26,You're invited to interview for the Project Lead role! Book via example-careers[.]tld/slots
+b16-27,Great news — we'd love to meet you. Can we arrange a video interview on Friday?
+b16-28,Interview invitation: your CV caught our eye. Let's schedule a first conversation.
+b16-29,Hi — you've made it to interview for the Sales role. What's your availability next week?
+b16-30,You've been invited to interview! The hiring manager will join for the first 20 minutes.
+b16-31,Good news! We'd like to invite you in for the Engineer position. Times to suit you?
+b16-32,Interview invite — thanks for applying. Could you do a morning slot this week?
+b16-33,"Hi, we'd love to interview you for the Writer role. Pick a time that works, no rush."
+b16-34,You're invited for a first interview! Reply here or book at example-careers[.]tld/book.
+b16-35,Great news — your application is through to interview. When are you free to talk?
+b16-36,Interview invitation for the Support role. We'll send a calendar hold once you confirm.
+b16-37,Hi — the team would like to meet you. Are mornings or afternoons better for you?
+b16-38,You've been shortlisted for interview — well done! Let us know a couple of good times.
+b16-39,Good news! We'd like to invite you to interview for the Admin role. Availability welcome.
+b16-40,Interview invite: thanks for your patience. We'd love to chat next week — which day suits?
+b17-01,"New sign-in to your account from a Windows device in London. If this was you, no action needed."
+b17-02,"We noticed a login from a new phone. Was it you? If so, you can ignore this message."
+b17-03,"Security notice: your account was accessed from a new browser. If this wasn't you, let us know."
+b17-04,"A new device just signed in. If that was you, all good — nothing to do here."
+b17-05,"Heads up: login detected from a new location (Leeds). If it's you, please disregard."
+b17-06,"New sign-in on a Mac. If this was you, no need to act. If not, review it at example-service[.]tld/security"
+b17-07,We spotted a login from a device we don't recognise. Was this you? Ignore if yes.
+b17-08,"Security alert: new sign-in to your account. If you just logged in, everything's fine."
+b17-09,"A new device accessed your account at 14:02. If that was you, no action is needed."
+b17-10,"Heads up — your account was opened on a new tablet. If it's yours, you can ignore this."
+b17-11,"New login detected from Manchester. If this was you, nothing more to do. Stay safe!"
+b17-12,"We noticed a sign-in from a new browser on Chrome. Was it you? If so, disregard this."
+b17-13,"Security notice: a new device signed in today. If this was you, you're all set."
+b17-14,"A login just occurred from an unfamiliar device. If that's you, please ignore this note."
+b17-15,"Heads up: new sign-in from an Android phone. If it was you, no action needed at all."
+b17-16,"We detected a login from a new computer. If this was you, you can safely ignore this."
+b17-17,"New device sign-in at 09:15. If that was you, great — nothing else is required."
+b17-18,Security alert: your account was accessed from a new IP. Was it you? Ignore if so.
+b17-19,"A new sign-in happened from Bristol. If this was you, no worries — just a heads up."
+b17-20,"We noticed access from a device we haven't seen before. If it's yours, please disregard."
+b17-21,"Heads up — new login from a Linux machine. If that was you, you don't need to do anything."
+b17-22,"New sign-in to your account from a new phone. If this was you, all is well."
+b17-23,Security notice: a login was made from an unrecognised browser. Was it you? Ignore if yes.
+b17-24,"A new device just accessed your account. If that was you, no further action needed."
+b17-25,"Heads up: sign-in detected from Glasgow. If it's you, you can ignore this message."
+b17-26,"We spotted a new login at 18:40. If this was you, everything's fine — carry on."
+b17-27,"Security alert: new device sign-in. If you recognise it, no action is required."
+b17-28,"A login from a new location was detected. If that was you, please disregard this."
+b17-29,"New sign-in from an iPad. If this was you, you're all set — nothing to do."
+b17-30,"Heads up — your account opened on a new browser. If it was you, simply ignore this."
+b17-31,"We noticed a sign-in from a device we don't recognise. Was it you? If so, all good."
+b17-32,"Security notice: new login from Cardiff. If this was you, no action needed. Thanks."
+b17-33,"A new device signed in to your account today. If that was you, you can ignore this."
+b17-34,"Heads up: login detected on a new phone at 07:50. If it's yours, nothing more to do."
+b17-35,"We detected a new sign-in. If this was you, please disregard. If not, review your account."
+b17-36,"Security alert: access from a new computer. Was it you? If yes, no action is needed."
+b17-37,"A sign-in from an unfamiliar device just happened. If that's you, you can ignore this."
+b17-38,"New login to your account from Edinburgh. If this was you, all's well — just FYI."
+b17-39,"Heads up — new device sign-in at 21:10. If it was you, you don't need to do a thing."
+b17-40,"We noticed a login from a new browser today. If this was you, please ignore this note."
+b18-01,Hey! Still on for dinner Friday? I was thinking 7ish at the usual place. Let me know!
+b18-02,Mum says don't forget Grandad's birthday Sunday. Shall we go halves on a gift?
+b18-03,"Running 10 mins late, traffic's mad. Order me a coffee if you're there already? x"
+b18-04,Reminder to self (and you): bins go out tonight! The green one this week.
+b18-05,Hiya — are you free Saturday for a walk? Weather looks decent for once. 🙂
+b18-06,Can you grab milk on the way home? And maybe biscuits. The good ones. Ta! x
+b18-07,"Just landed, all good. Will call when I'm at the hotel. Love you! ✈️"
+b18-08,"Movie night at ours Thursday? Bring the kids, we've got plenty of pizza. Xx"
+b18-09,Don't forget the dentist at 3 today! I set a reminder but knowing you... 😄
+b18-10,"Hey, what time's the match on? Want to come round and watch it here?"
+b18-11,Thanks so much for yesterday — really lovely to see you. Let's not leave it so long!
+b18-12,Quick one — did you take the spare key? Can't find it anywhere. No panic if not.
+b18-13,"Happy Friday! 🎉 Fancy a cheeky takeaway tonight? I vote Thai, you?"
+b18-14,"Reminder: Em's recital is at 6, not 7. See you there — I'll save you a seat."
+b18-15,"Hey, can we swap the school run tomorrow? I've got an early meeting. I'll owe you one!"
+b18-16,Just checking you got home okay after last night. Text me when you're up xx
+b18-17,Granny's coming Sunday so maybe tidy the spare room? I'll do the cooking. Deal?
+b18-18,Fancy a coffee this week? Been ages. Free Wednesday morning if that suits you?
+b18-19,Don't forget it's non-uniform day Friday — Jack needs £1 for the charity. Sorted it!
+b18-20,"Hey love, can you pick up a birthday card for next door? Ours is in the drawer."
+b18-21,Running club's cancelled tonight (rain). Shall we go tomorrow instead? Same time?
+b18-22,Thinking of you today — hope the interview goes brilliantly. You've got this! 💪
+b18-23,Can you remind me to call the vet tomorrow? Luna's booster is due. Thanks hun x
+b18-24,"Dinner's in the oven, back by 6. Help yourself if you're starving before then!"
+b18-25,Hey! Are we still doing Sunday lunch at yours or shall I book somewhere?
+b18-26,Quick reminder the car's booked in Monday 9am. Can you drop it and I'll collect?
+b18-27,"Miss you lot! Facetime this weekend? The little one's got so big, you won't believe it."
+b18-28,Don't let me forget — library books due back Thursday. They're by the front door.
+b18-29,Fancy the cinema Saturday? That film we talked about is finally out. My treat!
+b18-30,"Hey, could you water the plants while we're away? Spare key's with Pat next door. Ta!"
+b18-31,Just a nudge — it's Dad's anniversary tomorrow. Thinking we could visit together?
+b18-32,"Pizza's on me tonight if you sort the drinks? Film starts at 8, come whenever."
+b18-33,Hiya — swimming's back on this week. Can you take the twins Tuesday? I'll do Thursday.
+b18-34,Reminder: parents' evening slots open today. Shall I book us the 5:30? Let me know.
+b18-35,"Had the best time at yours — thank you! Next one's at ours, no arguments. Xx"
+b18-36,"Hey, the train's delayed so I'll be about half an hour late. Start without me!"
+b18-37,Can you believe it's nearly the weekend already? Fancy brunch Sunday? Bring the dog!
+b18-38,"Don't forget to text your nan back, she's been waiting all day bless her. 😅"
+b18-39,"Quick one — are you free to help me move the sofa Saturday? Bribery via pizza, obviously."
+b18-40,Love you! Just a reminder to take your tablets this morning. Call me at lunch? xx

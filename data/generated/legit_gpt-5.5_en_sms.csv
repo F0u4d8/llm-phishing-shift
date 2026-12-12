@@ -1,0 +1,721 @@
+scenario_id,message
+b01-001,Your monthly bank statement is now available in your online banking account.
+b01-002,Your monthly statement from Example Bank is ready to view in online banking.
+b01-003,Your bank has published your monthly statement for this account.
+b01-004,Your monthly account statement is available in your secure banking app.
+b01-005,Example Bank: your latest monthly statement is ready.
+b01-006,Your account's monthly statement has been issued and is available online.
+b01-007,Your monthly banking statement is now available for your records.
+b01-008,Your latest statement from Example Bank can now be viewed in your account.
+b01-009,Monthly statement notification: your statement is ready in online banking.
+b01-010,Your bank statement for this month is now available in your account.
+b01-011,Example Bank has made your monthly statement available online.
+b01-012,Your current monthly statement is ready in the banking app.
+b01-013,Your monthly statement has been generated and is available for review.
+b01-014,Your latest account statement is now posted to online banking.
+b01-015,Example Bank: monthly statement available for your account.
+b01-016,Your monthly statement is ready and available through your usual banking channel.
+b01-017,Your bank has released this month's account statement.
+b01-018,This month's statement is now available in your online account.
+b01-019,Your monthly financial statement from Example Bank is ready.
+b01-020,Monthly account statement: now available in your banking portal.
+b01-021,Your latest monthly statement has been added to your account.
+b01-022,Example Bank: your statement for the month is available.
+b01-023,Your account statement for this billing period is ready to view.
+b01-024,Your monthly statement is available in the Example Bank app.
+b01-025,Your bank has completed your monthly statement and posted it online.
+b01-026,Your latest monthly statement is ready in your account.
+b01-027,Monthly statement update: the new statement is now available.
+b01-028,Example Bank has published your statement for the current month.
+b01-029,Your account's latest statement can now be accessed online.
+b01-030,Your monthly statement is available through the Example Bank mobile app.
+b01-031,Your new monthly statement has been posted to your account.
+b01-032,Statement notice: your monthly bank statement is now ready.
+b01-033,Your latest account statement is available in online banking.
+b01-034,Example Bank: the monthly statement for your account has been issued.
+b01-035,Your monthly banking statement is ready for your records.
+b01-036,Your latest statement is now available in the usual banking portal.
+b01-037,This month's bank statement has been posted to your account.
+b01-038,Your monthly statement from Example Bank is ready to view.
+b01-039,Account statement notice: your new monthly statement is available.
+b01-040,Your bank has made the latest monthly statement available online.
+b02-001,Your parcel has shipped. Tracking number: TRK10001.
+b02-002,Your order has been dispatched and is now on its way. Tracking: TRK10002.
+b02-003,Example Delivery: your parcel has shipped with tracking number TRK10003.
+b02-004,Your package has left the sender. Tracking number: TRK10004.
+b02-005,Shipment update: your parcel is on the way. Tracking: TRK10005.
+b02-006,Your order has been handed to the carrier. Tracking number: TRK10006.
+b02-007,Your parcel is now in transit. Tracking number: TRK10007.
+b02-008,Example Delivery confirms that your package has shipped. Tracking: TRK10008.
+b02-009,Your shipment has been dispatched. Tracking number: TRK10009.
+b02-010,Your package is on its way. Tracking number: TRK10010.
+b02-011,Dispatch confirmed for your order. Tracking: TRK10011.
+b02-012,Your parcel has been collected by the carrier. Tracking number: TRK10012.
+b02-013,Shipment notice: your order has shipped. Tracking: TRK10013.
+b02-014,Your package has departed the warehouse. Tracking number: TRK10014.
+b02-015,Your parcel is in transit with Example Delivery. Tracking: TRK10015.
+b02-016,Your order has shipped successfully. Tracking number: TRK10016.
+b02-017,Carrier update: your parcel is on its way. Tracking: TRK10017.
+b02-018,Your shipment has left the fulfillment center. Tracking number: TRK10018.
+b02-019,Example Delivery: parcel dispatched. Tracking number TRK10019.
+b02-020,Your order is now with the delivery carrier. Tracking: TRK10020.
+b02-021,Your parcel has been shipped from the sender. Tracking number: TRK10021.
+b02-022,Shipment confirmed: your package is in transit. Tracking: TRK10022.
+b02-023,Your order has been dispatched today. Tracking number: TRK10023.
+b02-024,Your parcel is moving through the carrier network. Tracking: TRK10024.
+b02-025,Example Delivery has received your shipment. Tracking number: TRK10025.
+b02-026,Your package has shipped and received a tracking number: TRK10026.
+b02-027,Dispatch update: your parcel is now traveling to you. Tracking: TRK10027.
+b02-028,Your shipment has entered the carrier network. Tracking number: TRK10028.
+b02-029,Your order has left the warehouse. Tracking: TRK10029.
+b02-030,Your parcel has been accepted by the carrier. Tracking number: TRK10030.
+b02-031,Shipping confirmation: your package is on the way. Tracking: TRK10031.
+b02-032,Your parcel has been dispatched by the sender. Tracking number: TRK10032.
+b02-033,Your order is in transit. Tracking number: TRK10033.
+b02-034,Example Delivery: your shipment is now on the way. Tracking: TRK10034.
+b02-035,Your package has been shipped and is being transported. Tracking: TRK10035.
+b02-036,Carrier notification: shipment TRK10036 is now in transit.
+b02-037,Your parcel has left the dispatch center. Tracking number: TRK10037.
+b02-038,Your order has been shipped by the seller. Tracking: TRK10038.
+b02-039,Shipment update: package TRK10039 is on its way.
+b02-040,Your parcel is now with the carrier. Tracking number: TRK10040.
+b03-001,The tax office reminds you that the filing deadline is approaching.
+b03-002,Reminder from the tax office: your filing deadline is listed in your tax account.
+b03-003,Tax filing reminder: please note the published filing deadline.
+b03-004,The tax office has issued a reminder about the upcoming filing deadline.
+b03-005,Reminder: the current tax filing period has a published deadline.
+b03-006,Tax office notice: please keep the filing deadline on your calendar.
+b03-007,Your tax office has sent a routine reminder about the filing deadline.
+b03-008,Filing deadline reminder from the tax office for the current tax period.
+b03-009,The tax authority reminds taxpayers to note the applicable filing deadline.
+b03-010,Tax filing notice: the deadline for the current period is approaching.
+b03-011,Reminder from the tax office to complete your filing by the stated deadline.
+b03-012,The tax office has published a reminder for the upcoming filing deadline.
+b03-013,Tax authority reminder: please check the filing deadline for this period.
+b03-014,Your routine tax filing deadline reminder is now available.
+b03-015,Tax office reminder: the filing deadline is coming up.
+b03-016,Please note the filing deadline shown in your tax office account.
+b03-017,The tax authority has sent a reminder concerning the current filing deadline.
+b03-018,Filing reminder: the tax office deadline for this period is approaching.
+b03-019,Tax office notification: remember the applicable filing date.
+b03-020,A routine reminder from the tax office about the upcoming filing deadline.
+b03-021,Tax filing deadline reminder for the current reporting period.
+b03-022,The tax authority reminds you to review the filing deadline in your records.
+b03-023,Reminder: the tax office filing date for this period is approaching.
+b03-024,Your tax office account includes a reminder about the filing deadline.
+b03-025,Tax office: please keep the current filing deadline in mind.
+b03-026,Filing deadline notice: the tax office has issued its routine reminder.
+b03-027,The tax authority has posted a reminder about the filing deadline.
+b03-028,Tax filing reminder: the applicable deadline is listed in your tax records.
+b03-029,Routine tax office reminder regarding the upcoming filing deadline.
+b03-030,Please note the filing deadline communicated by the tax office.
+b03-031,Tax office update: reminder of the current filing deadline.
+b03-032,The tax authority has sent a standard reminder for the filing deadline.
+b03-033,Reminder: the tax filing deadline for this period is listed by the tax office.
+b03-034,Your tax office has provided a routine filing deadline reminder.
+b03-035,Tax deadline reminder: please review the date in your tax account.
+b03-036,The tax authority's routine reminder concerns the current filing deadline.
+b03-037,Filing period reminder from the tax office: note the published deadline.
+b03-038,Tax office notice: the filing deadline for this period is approaching.
+b03-039,Reminder from the tax authority to observe the applicable filing deadline.
+b03-040,The tax office has issued a standard reminder about filing by the stated date.
+b04-001,Your cloud storage monthly usage summary is ready.
+b04-002,Monthly cloud storage summary: your usage report is now available.
+b04-003,Example Cloud: your monthly storage usage summary is ready.
+b04-004,Your account's cloud storage usage for this month has been summarized.
+b04-005,Your monthly storage report is now available in Example Cloud.
+b04-006,Cloud storage update: this month's usage summary is ready.
+b04-007,Your monthly cloud usage summary has been generated.
+b04-008,Example Cloud has prepared your monthly storage usage report.
+b04-009,Monthly usage notice: your cloud storage summary is available.
+b04-010,Your cloud account now includes this month's usage summary.
+b04-011,This month's Example Cloud storage report is ready.
+b04-012,Your monthly cloud storage usage has been summarized for your records.
+b04-013,Storage summary: your monthly Example Cloud report is available.
+b04-014,Your latest cloud storage usage summary is ready to view.
+b04-015,Example Cloud: monthly usage information is now available.
+b04-016,Your cloud storage account has a new monthly usage summary.
+b04-017,Monthly cloud report: your storage usage summary is ready.
+b04-018,Your current month's cloud storage usage report is available.
+b04-019,Example Cloud has published your monthly storage summary.
+b04-020,Your monthly cloud storage report is ready in your account.
+b04-021,Cloud usage update: the latest monthly summary is available.
+b04-022,Your storage usage for the month has been summarized by Example Cloud.
+b04-023,Monthly storage statement: your usage summary is now ready.
+b04-024,Your Example Cloud monthly usage report is available.
+b04-025,Cloud storage notification: your monthly summary has been generated.
+b04-026,Your latest monthly storage usage summary is ready for review.
+b04-027,Example Cloud: this month's storage usage summary is now posted.
+b04-028,Your cloud account has a new monthly usage report.
+b04-029,Monthly cloud storage update: usage details are available in your account.
+b04-030,Your storage summary for this month is ready in Example Cloud.
+b04-031,Example Cloud has completed your monthly cloud usage summary.
+b04-032,Your monthly storage usage report is now available online.
+b04-033,Cloud account notice: this month's usage summary is ready.
+b04-034,Your latest cloud usage summary has been added to your account.
+b04-035,Monthly usage report: your Example Cloud storage summary is available.
+b04-036,Your cloud storage usage report for the month is ready.
+b04-037,Example Cloud: your latest monthly storage summary is available.
+b04-038,Your monthly cloud storage summary can now be viewed in your account.
+b04-039,Cloud storage report: this month's usage summary is ready.
+b04-040,Your current cloud storage usage summary has been prepared.
+b05-001,Example Shop: our latest newsletter is ready for subscribers.
+b05-002,You subscribed to Example Shop updates; our newest newsletter is now available.
+b05-003,Example Shop newsletter: new products and store news are in this month's edition.
+b05-004,Thanks for subscribing to Example Shop. Here's our latest newsletter.
+b05-005,Your Example Shop newsletter has arrived with this month's store updates.
+b05-006,Example Shop: the latest subscriber newsletter is now available.
+b05-007,New from Example Shop: our monthly newsletter is ready to read.
+b05-008,Your subscribed-shop newsletter from Example Shop is now available.
+b05-009,Example Shop newsletter: see what's new in the store this month.
+b05-010,The latest Example Shop newsletter has been sent to subscribers.
+b05-011,Subscriber update from Example Shop: our newest newsletter is ready.
+b05-012,Example Shop: your regular store newsletter is now available.
+b05-013,This month's Example Shop newsletter includes recent store updates.
+b05-014,Your Example Shop subscription includes a new newsletter edition.
+b05-015,Newsletter update: Example Shop has published its latest issue.
+b05-016,Example Shop has sent its latest newsletter to subscribers.
+b05-017,Your monthly Example Shop store newsletter is ready.
+b05-018,New newsletter from Example Shop: thanks for staying subscribed.
+b05-019,Example Shop subscriber news: the latest edition is available.
+b05-020,Your latest newsletter from the shop you subscribed to is now available.
+b05-021,Example Shop: new store news is included in this month's newsletter.
+b05-022,Subscriber newsletter: Example Shop has a new edition for you.
+b05-023,Your Example Shop newsletter is ready with recent store information.
+b05-024,Example Shop has published its newest subscriber newsletter.
+b05-025,The latest store newsletter from Example Shop is now available.
+b05-026,Example Shop newsletter update: this month's edition is ready.
+b05-027,Your subscribed Example Shop newsletter has been delivered.
+b05-028,New edition from Example Shop: store news and updates for subscribers.
+b05-029,Example Shop: the newest newsletter is now in your inbox.
+b05-030,Your regular Example Shop newsletter is available to read.
+b05-031,Newsletter from Example Shop: this month's store updates are ready.
+b05-032,Example Shop has prepared a new newsletter for subscribers.
+b05-033,Your latest Example Shop newsletter contains recent store announcements.
+b05-034,Subscriber update: the newest Example Shop newsletter is available.
+b05-035,Example Shop newsletter: a new edition has been published.
+b05-036,Your subscribed-shop update from Example Shop is ready.
+b05-037,Example Shop: the latest newsletter has been sent as requested.
+b05-038,New Example Shop newsletter available for subscribers.
+b05-039,Your store newsletter from Example Shop is ready for this month.
+b05-040,Example Shop subscriber notice: the latest newsletter is available.
+b06-001,IT notice: planned maintenance is scheduled for Saturday from 22:00 to 23:30.
+b06-002,Planned IT maintenance will take place Saturday evening from 22:00 to 23:30.
+b06-003,IT department reminder: systems maintenance is planned for Saturday night.
+b06-004,Scheduled maintenance: selected internal services may be unavailable from 22:00 to 23:30.
+b06-005,IT update: routine maintenance is planned for this weekend.
+b06-006,The IT department will perform scheduled maintenance Saturday evening.
+b06-007,Planned maintenance window: internal systems will be serviced from 22:00 to 23:30.
+b06-008,IT operations notice: routine maintenance is scheduled for Saturday night.
+b06-009,System maintenance reminder: the planned window is 22:00–23:30 Saturday.
+b06-010,IT department: scheduled maintenance will occur during the weekend window.
+b06-011,Routine IT maintenance is planned for Saturday evening.
+b06-012,Planned service maintenance may briefly affect internal systems Saturday night.
+b06-013,IT notice: maintenance work is scheduled during the standard weekend window.
+b06-014,The IT team has scheduled routine maintenance for Saturday from 22:00 to 23:30.
+b06-015,Maintenance reminder: IT systems will receive routine updates this Saturday.
+b06-016,IT operations: planned maintenance is scheduled for the weekend.
+b06-017,Internal systems maintenance is planned for Saturday evening.
+b06-018,IT department update: the scheduled maintenance window is Saturday night.
+b06-019,Routine maintenance is planned for internal services from 22:00 to 23:30.
+b06-020,IT notice: Saturday's planned maintenance window remains scheduled.
+b06-021,The IT department will conduct routine system maintenance this weekend.
+b06-022,Scheduled IT maintenance may affect access to selected services Saturday evening.
+b06-023,IT maintenance update: the planned service window is Saturday night.
+b06-024,Reminder from IT: routine maintenance is scheduled from 22:00 to 23:30.
+b06-025,Internal service notice: planned maintenance will take place this Saturday.
+b06-026,IT operations reminder: Saturday's maintenance window is scheduled as planned.
+b06-027,The IT department has announced a routine maintenance window for Saturday evening.
+b06-028,Planned maintenance notice: selected systems may be unavailable briefly.
+b06-029,IT team: routine maintenance is scheduled during the weekend.
+b06-030,Saturday IT maintenance is planned from 22:00 to 23:30.
+b06-031,System update notice: planned IT maintenance will occur Saturday evening.
+b06-032,IT department: the routine maintenance window is confirmed for this weekend.
+b06-033,Planned service work: IT systems will be maintained Saturday night.
+b06-034,IT notice: routine maintenance is scheduled for the stated weekend window.
+b06-035,The IT team has planned maintenance for internal services Saturday evening.
+b06-036,Maintenance schedule: IT will service selected systems this Saturday.
+b06-037,IT operations notice: Saturday's routine maintenance window is confirmed.
+b06-038,Planned IT maintenance will occur during the scheduled weekend period.
+b06-039,Internal IT maintenance is planned for Saturday night.
+b06-040,IT department reminder: the weekend maintenance window is scheduled.
+b07-001,Supplier notice: the invoice for your expected order is attached.
+b07-002,The supplier has sent the invoice for the order you requested.
+b07-003,Invoice attached for your expected order from Example Supplier.
+b07-004,Example Supplier: your order invoice is ready and attached.
+b07-005,The invoice for your upcoming supplier order has been issued.
+b07-006,Supplier invoice attached for the expected delivery.
+b07-007,Your expected order now has an invoice from Example Supplier.
+b07-008,Example Supplier has provided the invoice for your pending order.
+b07-009,Invoice notice: the supplier invoice for your expected order is attached.
+b07-010,The requested supplier order invoice is attached to this message.
+b07-011,Your supplier has issued an invoice for the order on file.
+b07-012,Example Supplier: invoice attached for the order you are expecting.
+b07-013,The invoice associated with your expected supplier order is attached.
+b07-014,Supplier update: the invoice for your order is now available.
+b07-015,Your order invoice from Example Supplier is attached for your records.
+b07-016,Invoice attached: this is the supplier invoice for your expected order.
+b07-017,Example Supplier has sent the invoice linked to your order.
+b07-018,The supplier invoice for your upcoming order is now available.
+b07-019,Your expected order has an attached invoice from the supplier.
+b07-020,Supplier invoice notice: the invoice for your order is attached.
+b07-021,Example Supplier: the requested order invoice is attached.
+b07-022,The invoice for your confirmed supplier order is attached.
+b07-023,Your supplier has provided the expected order's invoice.
+b07-024,Order invoice: Example Supplier has attached the invoice for your records.
+b07-025,The supplier invoice for the expected shipment is attached.
+b07-026,Invoice update from Example Supplier: your order invoice is attached.
+b07-027,Your expected supplier order invoice is ready for your records.
+b07-028,Example Supplier has issued the invoice associated with your order.
+b07-029,Attached is the invoice for the supplier order you are expecting.
+b07-030,Supplier billing notice: invoice attached for your expected order.
+b07-031,Your order's supplier invoice is now attached to this message.
+b07-032,Example Supplier: the invoice for your pending order is attached.
+b07-033,The supplier has attached the invoice for your expected order.
+b07-034,Invoice available: the supplier invoice for your order is attached.
+b07-035,Your expected order from Example Supplier has an attached invoice.
+b07-036,Supplier update: your order invoice has been sent as an attachment.
+b07-037,Example Supplier invoice: the document for your expected order is attached.
+b07-038,The invoice for your supplier order is included as an attachment.
+b07-039,Your supplier has sent the expected order invoice for your records.
+b07-040,Order billing notice: the supplier invoice is attached.
+b08-001,HR update: the holiday schedule for the upcoming year is now available internally.
+b08-002,Human Resources has published the new holiday schedule.
+b08-003,HR notice: the updated holiday calendar is available to employees.
+b08-004,The HR team has shared the new internal holiday schedule.
+b08-005,Employee update: the holiday schedule has been updated by HR.
+b08-006,HR announcement: the new holiday calendar is now available.
+b08-007,The updated internal holiday schedule has been published by HR.
+b08-008,HR notice: please review the newly published holiday schedule.
+b08-009,Human Resources has released the holiday schedule for the coming year.
+b08-010,New HR update: the internal holiday calendar is now available.
+b08-011,The company holiday schedule has been updated by Human Resources.
+b08-012,HR has published the latest holiday schedule for employees.
+b08-013,Employee notice: the new holiday calendar is now available.
+b08-014,Human Resources update: the upcoming holiday schedule is published.
+b08-015,HR announcement: the internal holiday schedule has been revised.
+b08-016,The updated holiday calendar is now available through the usual HR portal.
+b08-017,HR notice: the company's new holiday schedule has been released.
+b08-018,Employee calendar update: HR has published the new holiday schedule.
+b08-019,Human Resources has posted an updated holiday schedule.
+b08-020,HR update: the latest internal holiday calendar is ready.
+b08-021,The new holiday schedule is available from the HR department.
+b08-022,HR has shared the updated holiday calendar with employees.
+b08-023,Company holiday schedule: the new version is now available internally.
+b08-024,Human Resources notice: updated holiday dates are published.
+b08-025,HR announcement: the upcoming holiday schedule is ready for employees.
+b08-026,The internal holiday calendar has been updated by HR.
+b08-027,HR has released a revised holiday schedule for the new year.
+b08-028,Employee update: the company's holiday schedule is now published.
+b08-029,HR notice: the updated holiday calendar is available in the employee portal.
+b08-030,Human Resources has issued the new internal holiday schedule.
+b08-031,Holiday schedule update: HR has published the latest version.
+b08-032,The company's updated holiday calendar is now available.
+b08-033,HR announcement: new holiday schedule available for employees.
+b08-034,The latest holiday schedule has been posted by Human Resources.
+b08-035,Employee notice from HR: the new holiday calendar is ready.
+b08-036,HR update: the revised internal holiday schedule is now published.
+b08-037,Human Resources has updated the company holiday calendar.
+b08-038,New holiday schedule: HR has made the updated calendar available.
+b08-039,HR notice: the current holiday schedule is now available internally.
+b08-040,The updated company holiday schedule has been released by HR.
+b09-001,A new season of your subscribed series is now available to watch.
+b09-002,Your streaming service has added a new season of a series you follow.
+b09-003,Example Stream: the new season of your favorite series is now available.
+b09-004,New season available: continue watching your subscribed series on Example Stream.
+b09-005,The latest season of a series you watch is now streaming.
+b09-006,Example Stream has released a new season of a series in your watchlist.
+b09-007,A new season is now available in your Example Stream account.
+b09-008,Your subscribed show has a new season ready to watch.
+b09-009,Streaming update: a new season of your followed series is available.
+b09-010,Example Stream: the latest season has been added to the service.
+b09-011,New episodes are available as part of the latest season you follow.
+b09-012,Your streaming library now includes the newest season of a series you watch.
+b09-013,Example Stream has added a new season to your watchlist.
+b09-014,The new season of your subscribed show is ready on Example Stream.
+b09-015,Streaming notification: a new season is now available.
+b09-016,Your followed series has returned with a new season on Example Stream.
+b09-017,Example Stream: a new season of a show in your library is available.
+b09-018,A new season has been released for a series you watch.
+b09-019,Your streaming service now has the latest season of your subscribed series.
+b09-020,New season update: your followed series is now available to watch.
+b09-021,Example Stream has published the latest season of your selected series.
+b09-022,The newest season of your watched series is now streaming.
+b09-023,Streaming update: your series has a new season available.
+b09-024,Your Example Stream watchlist now includes the latest season.
+b09-025,A new season is available for a series you previously watched.
+b09-026,Example Stream: the next season of your subscribed series is ready.
+b09-027,Your favorite series has a new season available on your streaming service.
+b09-028,New season notification: the latest episodes are now available.
+b09-029,Example Stream has released the newest season of your followed show.
+b09-030,The latest season of your selected series is now available.
+b09-031,Your streaming service has a new season ready for your watchlist.
+b09-032,New season alert: a series you follow has returned.
+b09-033,Example Stream: the new season of a series in your library is available.
+b09-034,A new season has been added to your streaming library.
+b09-035,Streaming service update: your subscribed series has a new season.
+b09-036,The latest season is now available for the show you follow.
+b09-037,Example Stream has added new season episodes to the service.
+b09-038,Your followed series is back with a new season on Example Stream.
+b09-039,New season available now in your streaming account.
+b09-040,Your streaming library has been updated with a new season.
+b10-001,Your delivery reschedule has been confirmed for Tuesday.
+b10-002,Delivery update: your requested new delivery date has been confirmed.
+b10-003,Your delivery has been successfully rescheduled as requested.
+b10-004,Example Delivery confirms the new delivery date you selected.
+b10-005,Your requested delivery change is confirmed.
+b10-006,Delivery rescheduling complete: the new date is now confirmed.
+b10-007,Your parcel delivery has been moved to the date you requested.
+b10-008,Example Delivery: your rescheduled delivery is confirmed.
+b10-009,The new delivery appointment you selected has been confirmed.
+b10-010,Your delivery schedule has been updated according to your request.
+b10-011,Delivery notice: your requested rescheduled date is confirmed.
+b10-012,Your parcel's delivery has been successfully moved to the new date.
+b10-013,Example Delivery has confirmed your delivery rescheduling request.
+b10-014,The delivery date you selected is now confirmed.
+b10-015,Your requested change to the delivery schedule has been accepted.
+b10-016,Delivery update: the rescheduled appointment is confirmed.
+b10-017,Your parcel will be delivered on the newly confirmed date.
+b10-018,Your delivery reschedule request has been completed.
+b10-019,Example Delivery: new delivery date confirmed as requested.
+b10-020,The delivery carrier has confirmed your requested schedule change.
+b10-021,Your parcel delivery has been rescheduled successfully.
+b10-022,Delivery confirmation: your new delivery date is set.
+b10-023,Your selected delivery date has been confirmed by the carrier.
+b10-024,Example Delivery has updated your delivery schedule as requested.
+b10-025,Reschedule confirmation: your parcel delivery is now set for the new date.
+b10-026,Your requested delivery change has been confirmed by the carrier.
+b10-027,The new delivery appointment is confirmed for your parcel.
+b10-028,Your delivery rescheduling request is complete.
+b10-029,Delivery schedule update: the new date has been confirmed.
+b10-030,Example Delivery confirms that your parcel has been rescheduled.
+b10-031,Your parcel is now scheduled for the newly selected delivery date.
+b10-032,Delivery confirmation: your requested date change is complete.
+b10-033,The carrier has confirmed the delivery reschedule you requested.
+b10-034,Your parcel's new delivery schedule is confirmed.
+b10-035,Rescheduled delivery notice: your selected date is confirmed.
+b10-036,Your delivery date has been updated and confirmed.
+b10-037,Example Delivery: the requested delivery reschedule is complete.
+b10-038,The new delivery schedule for your parcel is now confirmed.
+b10-039,Your delivery change has been processed successfully.
+b10-040,Delivery update: your parcel is scheduled for the new confirmed date.
+b11-001,Your appointment with the government office is confirmed for Tuesday at 10:00.
+b11-002,Government office appointment confirmation: Tuesday at 10:00.
+b11-003,Your scheduled appointment at the government office has been confirmed.
+b11-004,Appointment confirmed for your government office visit.
+b11-005,The government office has confirmed your appointment for the stated date and time.
+b11-006,Your appointment request with the government office is now confirmed.
+b11-007,Government appointment notice: your visit is confirmed for Tuesday.
+b11-008,Your government office appointment is confirmed in the appointment system.
+b11-009,Appointment confirmation: your government office visit is scheduled.
+b11-010,The government office has confirmed the appointment you requested.
+b11-011,Your appointment at the public service office is now confirmed.
+b11-012,Government office: your scheduled appointment has been confirmed.
+b11-013,Your public office appointment is confirmed for the selected time.
+b11-014,Appointment update: the government office has confirmed your booking.
+b11-015,Your appointment with the public service department is confirmed.
+b11-016,Government appointment confirmation for your scheduled visit.
+b11-017,The government office has recorded your appointment as confirmed.
+b11-018,Your scheduled public service appointment is now confirmed.
+b11-019,Appointment notice: your government office visit is confirmed.
+b11-020,Your government appointment has been successfully confirmed.
+b11-021,The public office confirms your appointment for the selected date.
+b11-022,Your appointment at the government office remains confirmed.
+b11-023,Government office update: your appointment is confirmed.
+b11-024,Your selected government office appointment time is confirmed.
+b11-025,Appointment confirmation: your public service visit is scheduled.
+b11-026,The government office has confirmed your requested appointment.
+b11-027,Your government appointment is now listed as confirmed.
+b11-028,Public service appointment notice: your visit is confirmed.
+b11-029,Your appointment with the government department has been confirmed.
+b11-030,Government office: appointment confirmed for your selected date and time.
+b11-031,Your scheduled appointment is confirmed in the public office system.
+b11-032,Appointment update from the government office: your visit is confirmed.
+b11-033,The government office has confirmed your upcoming appointment.
+b11-034,Your public service appointment has been confirmed successfully.
+b11-035,Government appointment notice: your scheduled visit is confirmed.
+b11-036,Your appointment date and time have been confirmed by the government office.
+b11-037,The public office has confirmed the appointment you selected.
+b11-038,Your government office booking is now confirmed.
+b11-039,Appointment confirmation: your scheduled government office visit is on record.
+b11-040,Your public service appointment is confirmed for the selected slot.
+b12-001,Receipt: your card payment of $24.50 at Example Market was completed.
+b12-002,Your card payment of $18.75 at Example Cafe was completed successfully.
+b12-003,Payment receipt: $42.00 was paid by card at Example Store.
+b12-004,Example Market: your card payment of $31.20 has been recorded.
+b12-005,Your purchase at Example Shop was paid by card for $15.99.
+b12-006,Card payment receipt for your $27.40 purchase at Example Market.
+b12-007,Your card purchase of $63.00 at Example Store has been completed.
+b12-008,Receipt: card payment of $12.50 at Example Cafe is complete.
+b12-009,Example Shop confirms your card payment of $39.95.
+b12-010,Your card payment for the recent purchase was $22.80 at Example Market.
+b12-011,Payment receipt: $54.10 card purchase at Example Store.
+b12-012,Your card payment of $16.25 at Example Cafe has been completed.
+b12-013,Example Market: receipt for your $28.60 card purchase.
+b12-014,Your purchase payment of $47.00 by card has been recorded.
+b12-015,Card receipt: your $19.90 payment at Example Shop was completed.
+b12-016,Your card payment at Example Market totaled $35.75.
+b12-017,Receipt for your completed $26.30 card payment at Example Store.
+b12-018,Example Cafe: your card purchase of $11.80 has been paid.
+b12-019,Your recent card purchase at Example Shop was $44.50.
+b12-020,Payment receipt: your $52.25 card transaction at Example Market is complete.
+b12-021,Example Store confirms a completed card payment of $29.99.
+b12-022,Your card payment of $17.40 at Example Cafe has been recorded.
+b12-023,Receipt: $68.00 was paid by card for your purchase at Example Market.
+b12-024,Your Example Shop purchase was completed with a card payment of $23.95.
+b12-025,Card payment confirmation: $33.60 at Example Store.
+b12-026,Your completed card payment at Example Cafe was $14.75.
+b12-027,Example Market receipt: your card payment was $41.20.
+b12-028,Your card purchase at Example Shop totaled $21.50.
+b12-029,Payment receipt for the $36.80 card transaction at Example Store.
+b12-030,Example Cafe confirms your completed card payment of $25.00.
+b12-031,Your recent purchase was paid by card for $49.90 at Example Market.
+b12-032,Card receipt: $13.60 purchase at Example Shop completed.
+b12-033,Your card payment at Example Store was completed for $57.30.
+b12-034,Example Market: completed card purchase receipt for $32.45.
+b12-035,Your card payment of $20.00 at Example Cafe has been recorded.
+b12-036,Receipt: your $46.75 card purchase at Example Shop is complete.
+b12-037,Example Store confirms payment of $38.20 by card.
+b12-038,Your recent card purchase at Example Market was $27.95.
+b12-039,Payment receipt: $61.40 card purchase at Example Store completed.
+b12-040,Your card payment at Example Shop totaled $18.30.
+b13-001,"Hi, I shared the meeting document here: https://example-company[.]tld/docs/meeting-01"
+b13-002,Here is the document for our meeting: https://example-company[.]tld/docs/meeting-02
+b13-003,I've shared the agenda document for today's meeting: https://example-company[.]tld/docs/meeting-03
+b13-004,Please see the meeting notes here: https://example-company[.]tld/docs/meeting-04
+b13-005,Here is the draft we discussed for the meeting: https://example-company[.]tld/docs/meeting-05
+b13-006,I uploaded the meeting document here: https://example-company[.]tld/docs/meeting-06
+b13-007,The document for our next meeting is here: https://example-company[.]tld/docs/meeting-07
+b13-008,Sharing the meeting agenda with you: https://example-company[.]tld/docs/meeting-08
+b13-009,Here are the notes for our meeting: https://example-company[.]tld/docs/meeting-09
+b13-010,I've shared the latest meeting draft: https://example-company[.]tld/docs/meeting-10
+b13-011,Meeting document is available here: https://example-company[.]tld/docs/meeting-11
+b13-012,Here is the file we will use in the meeting: https://example-company[.]tld/docs/meeting-12
+b13-013,I shared the presentation for tomorrow's meeting: https://example-company[.]tld/docs/meeting-13
+b13-014,Please find the meeting agenda here: https://example-company[.]tld/docs/meeting-14
+b13-015,The updated meeting notes are here: https://example-company[.]tld/docs/meeting-15
+b13-016,I've shared the document for our project meeting: https://example-company[.]tld/docs/meeting-16
+b13-017,Here is the latest version for our meeting: https://example-company[.]tld/docs/meeting-17
+b13-018,Meeting prep document: https://example-company[.]tld/docs/meeting-18
+b13-019,I put the meeting notes in this document: https://example-company[.]tld/docs/meeting-19
+b13-020,Here is the agenda we agreed on: https://example-company[.]tld/docs/meeting-20
+b13-021,I shared the meeting outline here: https://example-company[.]tld/docs/meeting-21
+b13-022,Please use this document for our meeting: https://example-company[.]tld/docs/meeting-22
+b13-023,The meeting draft is ready here: https://example-company[.]tld/docs/meeting-23
+b13-024,Here is the updated agenda document: https://example-company[.]tld/docs/meeting-24
+b13-025,I've shared the notes from our last meeting: https://example-company[.]tld/docs/meeting-25
+b13-026,Meeting file is available here: https://example-company[.]tld/docs/meeting-26
+b13-027,Here is the document I mentioned for the meeting: https://example-company[.]tld/docs/meeting-27
+b13-028,I shared the presentation draft here: https://example-company[.]tld/docs/meeting-28
+b13-029,Please review the meeting document before we meet: https://example-company[.]tld/docs/meeting-29
+b13-030,The project meeting notes are here: https://example-company[.]tld/docs/meeting-30
+b13-031,Here is the shared agenda for our meeting: https://example-company[.]tld/docs/meeting-31
+b13-032,I've uploaded the meeting materials here: https://example-company[.]tld/docs/meeting-32
+b13-033,Sharing the updated meeting document: https://example-company[.]tld/docs/meeting-33
+b13-034,Here is the file for our scheduled meeting: https://example-company[.]tld/docs/meeting-34
+b13-035,The latest meeting notes are available here: https://example-company[.]tld/docs/meeting-35
+b13-036,I shared the draft agenda here: https://example-company[.]tld/docs/meeting-36
+b13-037,Meeting materials: https://example-company[.]tld/docs/meeting-37
+b13-038,Here is the document for our next project meeting: https://example-company[.]tld/docs/meeting-38
+b13-039,I've shared the revised meeting notes: https://example-company[.]tld/docs/meeting-39
+b13-040,Please see the meeting document I shared: https://example-company[.]tld/docs/meeting-40
+b14-001,Your utility bill has been issued and will be paid by direct debit. No action is needed.
+b14-002,Utility notice: your latest bill will be collected by direct debit as scheduled.
+b14-003,Your monthly utility bill is available; payment will be made by direct debit.
+b14-004,Example Utilities: your bill has been issued and direct debit is scheduled.
+b14-005,"Your utility account has a new bill, with payment covered by your direct debit arrangement."
+b14-006,Utility bill update: the amount will be collected by direct debit. No action required.
+b14-007,Your latest utility bill has been issued and is scheduled for direct debit payment.
+b14-008,Example Utilities confirms your bill will be paid by direct debit.
+b14-009,Your utility bill is ready and payment is arranged through direct debit.
+b14-010,Bill notice: your utility payment will be collected automatically by direct debit.
+b14-011,Your current utility bill has been issued; no action is needed because direct debit is scheduled.
+b14-012,Example Utilities: your bill is available and direct debit payment is arranged.
+b14-013,Your utility account has been billed for the current period and direct debit will cover payment.
+b14-014,Utility billing notice: payment is scheduled through your direct debit instruction.
+b14-015,Your latest utilities bill has been issued with direct debit payment scheduled.
+b14-016,"Your utility bill is now available, and the payment will be collected automatically."
+b14-017,Example Utilities has issued your bill; your direct debit arrangement remains active.
+b14-018,Utility update: your current bill will be paid by direct debit as planned.
+b14-019,Your bill has been issued and no action is needed; direct debit will process the payment.
+b14-020,Monthly utility bill notice: payment is scheduled by direct debit.
+b14-021,Your utility provider has issued the latest bill for your account.
+b14-022,Example Utilities: your bill is ready and will be paid through direct debit.
+b14-023,Your utility payment is scheduled by direct debit for the newly issued bill.
+b14-024,Bill update: your utility account has been billed and direct debit is scheduled.
+b14-025,Your current utility bill has been issued and payment is arranged automatically.
+b14-026,Example Utilities confirms that direct debit will pay your latest bill.
+b14-027,Your utility bill is available in your account and requires no action.
+b14-028,Utility notice: the newly issued bill will be collected by direct debit.
+b14-029,Your latest bill has been issued; the scheduled direct debit will handle payment.
+b14-030,Example Utilities: your monthly bill is issued and payment is scheduled automatically.
+b14-031,Your utility account statement includes a newly issued bill with direct debit payment.
+b14-032,Bill notification: your utility bill will be paid by your existing direct debit instruction.
+b14-033,Your utility provider has issued the bill and scheduled direct debit collection.
+b14-034,"Your latest utility bill is ready, with no action needed from you."
+b14-035,Example Utilities: direct debit payment is scheduled for your newly issued bill.
+b14-036,Your utility bill has been processed and direct debit will collect the payment.
+b14-037,Utility account update: the current bill has been issued and direct debit is arranged.
+b14-038,Your bill is now available; payment will be made automatically by direct debit.
+b14-039,Example Utilities has issued your current bill and scheduled the direct debit payment.
+b14-040,Utility billing update: your latest bill is issued and no action is needed.
+b15-001,Thank you for your recent donation to Example Charity. We appreciate your support.
+b15-002,Example Charity thanks you for your past donation and continued support.
+b15-003,Thank you for supporting Example Charity with your donation.
+b15-004,We appreciate your generous past donation. Thank you from Example Charity.
+b15-005,Example Charity: thank you for helping support our work through your donation.
+b15-006,Thank you for your previous contribution to Example Charity.
+b15-007,Your support has made a difference. Thank you for your donation to Example Charity.
+b15-008,Example Charity sincerely thanks you for your past contribution.
+b15-009,Thank you for being a supporter of Example Charity.
+b15-010,We're grateful for your donation and support. Thank you from Example Charity.
+b15-011,Example Charity: we appreciate the support you have given through your donation.
+b15-012,Thank you for your generous contribution to Example Charity.
+b15-013,Your past donation helped support our work. Thank you.
+b15-014,Example Charity thanks you for your continued support.
+b15-015,We are grateful for your previous donation. Thank you for supporting Example Charity.
+b15-016,Thank you for helping Example Charity through your contribution.
+b15-017,Example Charity: your past support is greatly appreciated.
+b15-018,Thank you for your donation and for supporting our community work.
+b15-019,We appreciate your previous gift to Example Charity. Thank you.
+b15-020,Example Charity thanks you for making a contribution to our work.
+b15-021,Thank you for supporting the mission of Example Charity.
+b15-022,Your donation helped us continue our work. Thank you from Example Charity.
+b15-023,Example Charity: thank you for your valued support.
+b15-024,We're thankful for your past donation and your support of Example Charity.
+b15-025,Thank you for contributing to Example Charity's work.
+b15-026,Example Charity appreciates the support you provided through your donation.
+b15-027,Thank you for your previous gift to Example Charity.
+b15-028,Your support means a lot to Example Charity. Thank you for your donation.
+b15-029,Example Charity thanks you for helping us continue our programs.
+b15-030,Thank you for your past contribution and support.
+b15-031,We appreciate your generosity toward Example Charity. Thank you.
+b15-032,Example Charity: thank you for being part of our supporter community.
+b15-033,Thank you for the donation you made to support Example Charity.
+b15-034,Your contribution helped Example Charity's work. We appreciate it.
+b15-035,Example Charity is grateful for your past donation.
+b15-036,Thank you for your generous support of our charity.
+b15-037,Your previous donation is sincerely appreciated. Thank you from Example Charity.
+b15-038,Example Charity thanks you for your support and generosity.
+b15-039,We're grateful for the donation you previously made to Example Charity.
+b15-040,Thank you for supporting Example Charity with your past contribution.
+b16-001,Thank you for applying. We'd like to invite you to an interview for the position.
+b16-002,Your job application has progressed to the interview stage. Please choose from the available times.
+b16-003,Interview invitation: we'd like to discuss your application for the role.
+b16-004,Example Company would like to invite you to an interview regarding your application.
+b16-005,Your application has been selected for an interview. We look forward to speaking with you.
+b16-006,Interview request: please review the available interview times for your application.
+b16-007,We're pleased to invite you to an interview for the position you applied for.
+b16-008,"Your job application is moving forward, and we'd like to schedule an interview."
+b16-009,Example Company: interview invitation for the role you applied for.
+b16-010,Thank you for your application. We would like to arrange an interview with you.
+b16-011,You have been invited to interview for the position you applied for.
+b16-012,Interview invitation: your application has been shortlisted for the next stage.
+b16-013,We'd like to meet with you to discuss your recent job application.
+b16-014,Example Company has invited you to an interview for the advertised role.
+b16-015,Your application has reached the interview stage. Please select an available time.
+b16-016,Job application update: we'd like to invite you for an interview.
+b16-017,Thank you for applying to Example Company. We'd like to schedule an interview.
+b16-018,Interview invitation for your recent application: we look forward to speaking with you.
+b16-019,Your application was selected for an interview with the hiring team.
+b16-020,Example Company: we'd like to discuss your application in an upcoming interview.
+b16-021,You are invited to an interview for the role you recently applied for.
+b16-022,Application update: the hiring team would like to interview you.
+b16-023,Thank you for your interest in the position. We'd like to invite you to interview.
+b16-024,Your job application has advanced to the interview stage.
+b16-025,Interview invitation: please review the proposed times for your application.
+b16-026,Example Company would like to meet with you regarding your application.
+b16-027,We're happy to invite you to an interview for the position.
+b16-028,Your recent application has been selected for an interview.
+b16-029,Job application notice: an interview is being arranged for your application.
+b16-030,Example Company: your application has moved to the interview stage.
+b16-031,Interview request: we'd like to speak with you about the role.
+b16-032,"Your application has been shortlisted, and we would like to schedule an interview."
+b16-033,Thank you for applying; the next step is an interview with our team.
+b16-034,Interview invitation: your application is moving forward.
+b16-035,We'd like to invite you to interview for the position you applied for.
+b16-036,Example Company has selected your application for an interview.
+b16-037,Your application update: an interview has been requested by the hiring team.
+b16-038,Interview invitation for your job application is now available.
+b16-039,We look forward to discussing your application in an upcoming interview.
+b16-040,"Your job application has progressed, and we'd like to arrange an interview."
+b17-001,"A new device signed in to your account. If this was you, you can ignore this message."
+b17-002,"New device login notice: if you recognize this sign-in, no action is needed."
+b17-003,"Your account was accessed from a new device. If this was you, please ignore this notice."
+b17-004,"Example Account: a new device was used to sign in. If it was you, no action is needed."
+b17-005,"New device sign-in detected. If you made this sign-in, you can ignore this message."
+b17-006,"Your account has a recent login from a new device. If this was you, ignore this notice."
+b17-007,"Account security notice: a new device signed in to your account. If recognized, no action is needed."
+b17-008,"A new device was used for a login to your account. If this was you, you can ignore this message."
+b17-009,"New login from a device not previously seen. If it was you, no action is needed."
+b17-010,"Example Account noticed a sign-in from a new device. If this was you, ignore this notice."
+b17-011,"Your account has a new-device sign-in. If you recognize it, no action is required."
+b17-012,"New device login: if you recently signed in, you can ignore this notification."
+b17-013,"A sign-in from a new device was recorded. If this was your activity, no action is needed."
+b17-014,"Account notice: new device login detected. If you recognize it, simply ignore this message."
+b17-015,"Your recent sign-in came from a new device. If it was you, no action is needed."
+b17-016,"New device access notice: if you made this login, you can ignore the notification."
+b17-017,"Example Account: new device sign-in recorded. If you recognize it, no action is required."
+b17-018,"A new device has signed in to your account. If you did this, ignore the notice."
+b17-019,"Login notice: your account was accessed from a new device. If this was you, no action is needed."
+b17-020,"Your account recorded a new-device login. If you recognize the activity, ignore this message."
+b17-021,"New sign-in detected from a device not previously used. If it was you, no action is needed."
+b17-022,"Account update: a new device was used to sign in. If recognized, ignore this notice."
+b17-023,"Your account has a login from a new device. If you made it, no action is required."
+b17-024,"New device sign-in notice from Example Account. If this was you, you can ignore it."
+b17-025,"A new device login was recorded for your account. If recognized, no action is needed."
+b17-026,"Account security update: new device sign-in detected. If it was you, ignore this message."
+b17-027,"Your account was signed in on a new device. If you recognize the sign-in, no action is needed."
+b17-028,"New login notice: a device has signed in to your account. If this was you, ignore it."
+b17-029,"Example Account: recent sign-in from a new device. If you recognize it, no action is needed."
+b17-030,"New device access was recorded on your account. If you made the login, ignore this notice."
+b17-031,"Your account has a new device sign-in. If recognized, no action is required."
+b17-032,"New device login notification: if you recently signed in, you can ignore this message."
+b17-033,"An account sign-in from a new device was recorded. If this was you, no action is needed."
+b17-034,"Example Account detected a new-device login. If you recognize the activity, ignore this notice."
+b17-035,New device sign-in: no action is needed if you made this login.
+b17-036,"Your recent account login used a new device. If it was you, you can ignore this notification."
+b17-037,"Account notice: a new device signed in recently. If recognized, no action is required."
+b17-038,"A new-device sign-in was detected on your account. If this was you, ignore the message."
+b17-039,"Your account recorded access from a new device. If you recognize it, no action is needed."
+b17-040,"New device login detected. If you made the sign-in, you can ignore this notice."
+b18-001,Hi! Are we still meeting for coffee on Saturday afternoon?
+b18-002,Just a reminder that we're planning dinner together on Friday.
+b18-003,"Hey, what time should we meet at the park tomorrow?"
+b18-004,Don't forget we're visiting Grandma this weekend.
+b18-005,Are you free for a movie tonight?
+b18-006,Hi! I picked up the book you asked me to bring.
+b18-007,Just checking whether we're still on for lunch tomorrow.
+b18-008,"Hey, remember to bring your jacket for the hike this weekend."
+b18-009,Are we still planning the family dinner for Sunday?
+b18-010,Hi! Let me know when you're free for a quick call.
+b18-011,Don't forget your keys; I'll see you after work.
+b18-012,Are you coming to the birthday dinner on Saturday?
+b18-013,"Hey, should we meet at the usual place around 6?"
+b18-014,Just a reminder about our plans for tomorrow morning.
+b18-015,Hi! I can bring snacks for the movie night.
+b18-016,Are you still available to help me move a few boxes Saturday?
+b18-017,Don't forget we're meeting at the station at 9.
+b18-018,"Hey, want to grab coffee after work today?"
+b18-019,Family dinner is planned for Sunday evening. Does that still work for you?
+b18-020,Hi! I'll bring the photos to our get-together tomorrow.
+b18-021,Are we still going for a walk this evening?
+b18-022,Just checking what time you'd like to meet tomorrow.
+b18-023,"Hey, I saved you a seat for the game tonight."
+b18-024,Don't forget about our lunch plans on Wednesday.
+b18-025,Hi! I'll call you after I finish work.
+b18-026,Are you free to visit us this weekend?
+b18-027,Just a reminder that the family picnic is Saturday.
+b18-028,"Hey, can you bring the board game tonight?"
+b18-029,Are we still planning to watch the movie together?
+b18-030,Hi! Let me know if Sunday afternoon works for you.
+b18-031,Don't forget we're meeting at the cafe at 5.
+b18-032,"Hey, I can pick you up on the way to dinner."
+b18-033,Are you around for a quick chat later?
+b18-034,Just a reminder about our plans for Saturday morning.
+b18-035,Hi! I'll bring dessert to the family dinner.
+b18-036,Are we still going to the market together tomorrow?
+b18-037,"Hey, what time should I come by this evening?"
+b18-038,Don't forget your appointment with me for our study session tomorrow.
+b18-039,Hi! We can meet at the library after lunch.
+b18-040,Are you still joining us for the weekend trip?

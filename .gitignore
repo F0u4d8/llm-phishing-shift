@@ -3,13 +3,26 @@
 !*/
 !.gitignore
 !README.md
+!LICENSE
+!DATA_LICENSE.md
 !requirements.txt
 !phishing_uda.ipynb
+!jisa_legit_generation_prompts.md
 !revision/*.py
+!revision/*.sh
 !data/generated/*.csv
-!results/revision/*.csv
-!results/revision/figures/*.png
+!results/revision/**
+!results/v2*/**
+!jisa_submission/figures/*.png
 # third-party corpora: NOT redistributed (licences, size) -- see README
 data/real/**
-# broken file excluded from the corrected experiments
-data/generated/legit_*
+revision/data/**
+# raw pastes, backups, logs, caches
+data/generated/raw/**
+data/generated/_backup*/**
+*.log
+*.bak*
+__pycache__/
+!results/numbers_v3.txt
+!results/a4_a7_a9_summary.txt
+!results/a4_human_linkrates.csv

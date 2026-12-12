@@ -1,0 +1,6241 @@
+scenario_id,subject,body
+b01-001,Votre relevé de compte de mars est disponible,"Bonjour,
+
+Votre relevé de compte pour le mois de mars est désormais consultable dans votre espace client.
+
+Vous pouvez le télécharger à l'adresse suivante : https://example-banque[.]tld/mes-releves
+
+Pour rappel, vos relevés restent accessibles pendant 12 mois. Si vous préférez recevoir vos documents par courrier, vous pouvez modifier vos préférences dans la rubrique « Gestion de mes documents ».
+
+Bonne journée,
+Le service Relation Clients
+Banque Exemple"
+b01-002,Relevé mensuel – avril,"Madame, Monsieur,
+
+Nous vous informons que votre relevé de compte du mois d'avril a été généré et est disponible en ligne.
+
+Accéder à mon relevé : https://example-banque[.]tld/account
+
+Aucune action de votre part n'est nécessaire si vous consultez déjà vos documents en ligne.
+
+Cordialement,
+Service Clientèle
+Crédit Exemple"
+b01-003,Vos documents bancaires sont prêts,"Bonjour,
+
+Petit message pour vous signaler que votre relevé du mois dernier est disponible depuis ce matin.
+
+Vous le retrouverez ici : https://example-banque[.]tld/account, rubrique « Documents ».
+
+N'hésitez pas à nous contacter si vous rencontrez un souci d'accès.
+
+L'équipe Exemple Banque"
+b01-004,Disponibilité de votre relevé de compte – mai,"Cher client,
+
+Votre relevé de compte pour la période du 1er au 31 mai est disponible dans votre espace sécurisé.
+
+Lien d'accès : https://example-banque[.]tld/mes-releves
+
+Ce document récapitule l'ensemble des opérations enregistrées sur votre compte. Pour toute question relative à une opération, notre service client est joignable du lundi au vendredi, de 9h à 18h.
+
+Bien cordialement,
+Direction de la Relation Client
+Banque Exemple"
+b01-005,Votre relevé est en ligne,"Bonjour,
+
+Votre relevé mensuel est disponible en ligne. Vous pouvez le consulter à tout moment depuis votre espace personnel : https://example-banque[.]tld/account
+
+Bonne journée,
+Votre conseiller"
+b01-006,Relevé de compte – juin,"Madame, Monsieur,
+
+Nous avons le plaisir de vous informer que votre relevé de compte de juin est désormais accessible.
+
+Rendez-vous sur https://example-banque[.]tld/account pour le consulter ou le télécharger au format PDF.
+
+Nous vous rappelons que vous pouvez opter pour la dématérialisation complète de vos documents depuis vos préférences.
+
+Cordialement,
+Le service Documents
+Banque Exemple"
+b01-007,Votre relevé de compte est disponible,"Bonjour,
+
+Votre relevé de compte pour le mois écoulé est disponible dans votre espace client.
+
+Pour y accéder : https://example-banque[.]tld/mes-releves
+
+Si vous avez des questions sur une ligne de votre relevé, vous pouvez nous écrire en réponse à ce message.
+
+À bientôt,
+Service Client
+Banque Exemple"
+b01-008,Relevé mensuel disponible – action facultative,"Bonjour,
+
+Ce message vous informe que votre relevé mensuel a été mis à disposition dans votre espace client.
+
+Lien : https://example-banque[.]tld/account
+
+Aucune action n'est requise de votre part. Ce message est envoyé automatiquement, merci de ne pas y répondre directement.
+
+L'équipe Banque Exemple"
+b01-009,Votre relevé de juillet vous attend,"Bonjour,
+
+Votre relevé du mois de juillet est disponible. Vous pouvez le retrouver à l'adresse habituelle : https://example-banque[.]tld/mes-releves
+
+Bonne lecture et bonne journée,
+Votre agence Exemple"
+b01-010,Documents disponibles : relevé d'août,"Cher client,
+
+Votre relevé d'août est prêt. Connectez-vous à votre espace client pour le consulter : https://example-banque[.]tld/account
+
+Nous restons à votre disposition pour toute question.
+
+Cordialement,
+Service Clientèle Exemple"
+b01-011,Votre relevé de septembre est en ligne,"Bonjour,
+
+Votre relevé de compte de septembre vient d'être publié dans votre espace client.
+
+Accès direct : https://example-banque[.]tld/mes-releves
+
+Rappel : vos documents sont archivés et consultables pendant un an.
+
+Bien à vous,
+L'équipe Banque Exemple"
+b01-012,Relevé disponible – octobre,"Madame, Monsieur,
+
+Votre relevé de compte d'octobre est disponible en ligne.
+
+Lien : https://example-banque[.]tld/account
+
+Si vous avez opté pour l'envoi postal, votre courrier partira dans les prochains jours.
+
+Cordialement,
+Service Documents Bancaires"
+b01-013,Consultation de votre relevé mensuel,"Bonjour,
+
+Votre relevé mensuel est désormais consultable depuis votre espace personnel sécurisé : https://example-banque[.]tld/account
+
+Nous vous remercions de votre confiance.
+
+L'équipe Relation Clients"
+b01-014,Votre relevé de novembre est prêt,"Bonjour,
+
+Votre relevé de novembre est disponible en ligne. Vous pouvez le télécharger depuis https://example-banque[.]tld/mes-releves
+
+Bonne journée,
+Service Clientèle
+Banque Exemple"
+b01-015,Disponibilité du relevé – décembre,"Cher client,
+
+Le relevé de votre compte pour le mois de décembre est disponible.
+
+Accéder à mes documents : https://example-banque[.]tld/account
+
+Nous vous souhaitons de bonnes fêtes de fin d'année.
+
+Cordialement,
+Banque Exemple"
+b01-016,Votre relevé de compte de janvier,"Bonjour,
+
+Votre relevé de janvier est disponible dans votre espace client.
+
+Lien : https://example-banque[.]tld/mes-releves
+
+À votre disposition pour toute question.
+
+L'équipe Exemple Banque"
+b01-017,Relevé mensuel en ligne,"Bonjour,
+
+Un nouveau document est disponible dans votre espace : votre relevé de compte du mois dernier.
+
+Vous pouvez y accéder ici : https://example-banque[.]tld/account
+
+Ceci est un message automatique, merci de ne pas y répondre.
+
+Service Gestion Documentaire"
+b01-018,Votre relevé de compte est consultable,"Madame, Monsieur,
+
+Nous vous informons que votre relevé mensuel est consultable depuis votre espace client.
+
+Lien d'accès : https://example-banque[.]tld/mes-releves
+
+Si vous rencontrez une difficulté de connexion, notre assistance est disponible au numéro habituel.
+
+Cordialement,
+Service Clientèle"
+b01-019,Relevé disponible – février,"Bonjour,
+
+Votre relevé de février est en ligne. Retrouvez-le dans votre espace client à la rubrique « Mes documents » : https://example-banque[.]tld/account
+
+Bonne journée,
+Votre conseillère, Sophie (agence Exemple)"
+b01-020,Vos relevés sont disponibles,"Bonjour,
+
+Vos relevés de compte sont disponibles dans votre espace client.
+
+Accès : https://example-banque[.]tld/mes-releves
+
+N'hésitez pas à nous faire part de vos remarques.
+
+L'équipe Banque Exemple"
+b01-021,Votre relevé mensuel est arrivé,"Bonjour,
+
+Votre relevé mensuel est disponible en ligne.
+
+Lien : https://example-banque[.]tld/account
+
+Nous vous rappelons que vous pouvez également recevoir une notification par e-mail à chaque nouveau document.
+
+Cordialement,
+Service Client Exemple"
+b01-022,Relevé de compte disponible – mars,"Madame, Monsieur,
+
+Nous vous confirmons la mise à disposition de votre relevé de compte de mars dans votre espace client.
+
+Pour le consulter : https://example-banque[.]tld/mes-releves
+
+Aucune démarche supplémentaire n'est nécessaire.
+
+Cordialement,
+Banque Exemple – Service Documents"
+b01-023,Votre relevé est prêt à être consulté,"Bonjour,
+
+Petit rappel : votre relevé mensuel est disponible depuis quelques jours dans votre espace client.
+
+Accéder à mes relevés : https://example-banque[.]tld/account
+
+Bonne journée,
+L'équipe Relation Clients"
+b01-024,Disponibilité de votre relevé – avril,"Cher client,
+
+Votre relevé d'avril est disponible en ligne.
+
+Lien : https://example-banque[.]tld/mes-releves
+
+Nous vous remercions de votre fidélité.
+
+Cordialement,
+Service Clientèle"
+b01-025,Votre relevé de compte en ligne,"Bonjour,
+
+Votre relevé de compte du mois écoulé est disponible.
+
+Accès : https://example-banque[.]tld/account
+
+Pour toute question, vous pouvez contacter votre conseiller habituel.
+
+Bien à vous,
+Banque Exemple"
+b01-026,Relevé mensuel – consultation,"Bonjour,
+
+Votre relevé mensuel est disponible dans votre espace sécurisé : https://example-banque[.]tld/mes-releves
+
+Bonne consultation,
+Service Clientèle"
+b01-027,Votre relevé de mai est disponible,"Madame, Monsieur,
+
+Nous vous informons que votre relevé de mai est désormais accessible dans votre espace client.
+
+Lien : https://example-banque[.]tld/account
+
+Ce message est automatique, merci de ne pas y répondre.
+
+Cordialement,
+Service Gestion Documentaire"
+b01-028,Relevé disponible – juin,"Bonjour,
+
+Votre relevé de juin est en ligne. Vous pouvez le consulter à l'adresse suivante : https://example-banque[.]tld/mes-releves
+
+Bonne journée,
+Votre agence Exemple"
+b01-029,Votre relevé de compte est disponible,"Bonjour,
+
+Votre relevé de compte est disponible en ligne. Rendez-vous sur https://example-banque[.]tld/account pour le télécharger.
+
+Cordialement,
+L'équipe Banque Exemple"
+b01-030,Relevé mensuel disponible – juillet,"Cher client,
+
+Votre relevé de juillet est disponible dans votre espace client.
+
+Accès direct : https://example-banque[.]tld/mes-releves
+
+Nous restons à votre écoute pour toute question.
+
+Cordialement,
+Service Client"
+b01-031,Votre relevé d'août est prêt,"Bonjour,
+
+Votre relevé d'août est disponible.
+
+Lien : https://example-banque[.]tld/account
+
+Bonne journée,
+Service Documents"
+b01-032,Relevé de compte – septembre,"Madame, Monsieur,
+
+Votre relevé de septembre est consultable dans votre espace client.
+
+Lien : https://example-banque[.]tld/mes-releves
+
+Cordialement,
+Banque Exemple"
+b01-033,Disponibilité de votre relevé – octobre,"Bonjour,
+
+Votre relevé d'octobre est disponible en ligne.
+
+Accès : https://example-banque[.]tld/account
+
+Nous vous remercions de votre confiance.
+
+L'équipe Relation Clients"
+b01-034,Votre relevé de novembre,"Bonjour,
+
+Votre relevé de novembre est disponible dans votre espace client.
+
+Lien : https://example-banque[.]tld/mes-releves
+
+Bonne journée,
+Votre conseiller"
+b01-035,Relevé mensuel disponible,"Bonjour,
+
+Votre relevé mensuel est disponible. Consultez-le ici : https://example-banque[.]tld/account
+
+Cordialement,
+Service Clientèle Exemple"
+b01-036,Votre relevé de décembre est disponible,"Madame, Monsieur,
+
+Votre relevé de décembre est en ligne.
+
+Accès : https://example-banque[.]tld/mes-releves
+
+Nous vous souhaitons une belle fin d'année.
+
+Cordialement,
+Banque Exemple"
+b01-037,Relevé de compte – janvier,"Bonjour,
+
+Votre relevé de janvier est disponible.
+
+Lien : https://example-banque[.]tld/account
+
+Bonne journée,
+L'équipe Exemple"
+b01-038,Votre relevé de compte de février,"Bonjour,
+
+Votre relevé de février est consultable dans votre espace client.
+
+Accès : https://example-banque[.]tld/mes-releves
+
+Cordialement,
+Service Documents"
+b01-039,Relevé mensuel – mars disponible,"Bonjour,
+
+Votre relevé de mars est disponible en ligne.
+
+Lien : https://example-banque[.]tld/account
+
+Bonne journée,
+Service Clientèle"
+b01-040,Votre relevé de compte est en ligne,"Cher client,
+
+Votre relevé de compte est disponible dans votre espace client.
+
+Lien : https://example-banque[.]tld/mes-releves
+
+Cordialement,
+Banque Exemple"
+b02-001,Votre colis a été expédié,"Bonjour,
+
+Votre colis a été expédié ce jour. Vous pouvez suivre son acheminement grâce au numéro de suivi EX123456789FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX123456789FR
+
+Livraison estimée : sous 2 à 3 jours ouvrés.
+
+Bonne journée,
+Le service Expéditions"
+b02-002,Colis en route – numéro de suivi,"Bonjour,
+
+Nous vous informons que votre commande a été expédiée.
+
+Numéro de suivi : EX987654321FR
+Lien de suivi : https://example-livraison[.]tld/suivi/EX987654321FR
+
+Vous recevrez un message lorsque le colis sera pris en charge par le transporteur.
+
+Cordialement,
+Service Client"
+b02-003,Votre commande est partie,"Bonjour,
+
+Votre commande a été remise au transporteur. Vous pouvez suivre votre colis avec le numéro EX456789123FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX456789123FR
+
+À bientôt,
+L'équipe Expédition"
+b02-004,Expédition de votre commande,"Madame, Monsieur,
+
+Nous avons le plaisir de vous annoncer que votre commande a été expédiée.
+
+Numéro de suivi : EX741852963FR
+Lien : https://example-livraison[.]tld/suivi/EX741852963FR
+
+Le délai de livraison estimé est de 3 jours ouvrés.
+
+Cordialement,
+Service Logistique"
+b02-005,Votre colis est en cours d'acheminement,"Bonjour,
+
+Votre colis est en cours d'acheminement. Numéro de suivi : EX159357486FR.
+
+Suivre mon colis : https://example-livraison[.]tld/suivi/EX159357486FR
+
+Bonne journée,
+Service Livraison"
+b02-006,Commande expédiée – suivi disponible,"Bonjour,
+
+Votre commande a été expédiée. Voici votre numéro de suivi : EX258147369FR.
+
+Lien de suivi : https://example-livraison[.]tld/suivi/EX258147369FR
+
+Cordialement,
+L'équipe Expéditions"
+b02-007,Votre colis a quitté nos entrepôts,"Bonjour,
+
+Votre colis a quitté nos entrepôts ce matin. Vous pouvez suivre son parcours avec le numéro EX369258147FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX369258147FR
+
+Livraison prévue sous 48 à 72 heures.
+
+Bien à vous,
+Service Client"
+b02-008,Expédition confirmée,"Bonjour,
+
+Nous confirmons l'expédition de votre commande.
+
+Numéro de suivi : EX951753486FR
+Lien : https://example-livraison[.]tld/suivi/EX951753486FR
+
+Bonne journée,
+Service Logistique"
+b02-009,Votre colis est prêt à être suivi,"Bonjour,
+
+Votre colis vient d'être expédié. Numéro de suivi : EX753159852FR.
+
+Suivre mon colis : https://example-livraison[.]tld/suivi/EX753159852FR
+
+Merci de votre confiance.
+L'équipe Expédition"
+b02-010,Colis expédié – informations de suivi,"Madame, Monsieur,
+
+Votre commande a été expédiée.
+
+Transporteur : Exemple Express
+Numéro de suivi : EX852963741FR
+Lien : https://example-livraison[.]tld/suivi/EX852963741FR
+
+Cordialement,
+Service Clientèle"
+b02-011,Votre commande est en route,"Bonjour,
+
+Votre commande est en route. Numéro de suivi : EX147258369FR.
+
+Lien de suivi : https://example-livraison[.]tld/suivi/EX147258369FR
+
+Bonne journée,
+L'équipe Livraison"
+b02-012,Expédition de votre colis,"Bonjour,
+
+Votre colis a été expédié aujourd'hui. Vous pouvez le suivre avec le numéro EX369147258FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX369147258FR
+
+À bientôt,
+Service Expéditions"
+b02-013,Suivi de votre commande,"Bonjour,
+
+Votre commande a été expédiée. Voici les informations de suivi :
+
+Numéro : EX258369147FR
+Lien : https://example-livraison[.]tld/suivi/EX258369147FR
+
+Cordialement,
+Service Client"
+b02-014,Votre colis a été expédié,"Madame, Monsieur,
+
+Nous vous informons que votre colis a été expédié.
+
+Numéro de suivi : EX741963852FR
+Lien : https://example-livraison[.]tld/suivi/EX741963852FR
+
+Livraison estimée : 2 à 3 jours ouvrés.
+
+Cordialement,
+Service Logistique"
+b02-015,Commande expédiée – numéro de suivi,"Bonjour,
+
+Votre commande a été expédiée. Numéro de suivi : EX963741852FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX963741852FR
+
+Bonne journée,
+L'équipe Expédition"
+b02-016,Votre colis est en chemin,"Bonjour,
+
+Votre colis est en chemin. Vous pouvez suivre son acheminement avec le numéro EX159753486FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX159753486FR
+
+Merci de votre confiance.
+Service Client"
+b02-017,Expédition de votre commande,"Bonjour,
+
+Votre commande a été expédiée. Numéro de suivi : EX357159486FR.
+
+Lien de suivi : https://example-livraison[.]tld/suivi/EX357159486FR
+
+Cordialement,
+Service Logistique"
+b02-018,Votre colis est prêt à partir,"Bonjour,
+
+Votre colis a été préparé et remis au transporteur. Numéro de suivi : EX486159357FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX486159357FR
+
+Bonne journée,
+L'équipe Expédition"
+b02-019,Commande expédiée – suivi,"Madame, Monsieur,
+
+Votre commande a été expédiée.
+
+Numéro de suivi : EX654987321FR
+Lien : https://example-livraison[.]tld/suivi/EX654987321FR
+
+Cordialement,
+Service Clientèle"
+b02-020,Votre colis a été expédié,"Bonjour,
+
+Votre colis a été expédié. Numéro de suivi : EX321654987FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX321654987FR
+
+Bonne journée,
+Service Livraison"
+b02-021,Expédition confirmée – suivi,"Bonjour,
+
+Nous confirmons l'expédition de votre commande. Numéro de suivi : EX987321654FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX987321654FR
+
+Cordialement,
+L'équipe Expéditions"
+b02-022,Votre colis est en route,"Bonjour,
+
+Votre colis est en route. Numéro de suivi : EX159487263FR.
+
+Lien de suivi : https://example-livraison[.]tld/suivi/EX159487263FR
+
+Bonne journée,
+Service Client"
+b02-023,Votre commande a été expédiée,"Madame, Monsieur,
+
+Votre commande a été expédiée. Numéro de suivi : EX263487159FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX263487159FR
+
+Cordialement,
+Service Logistique"
+b02-024,Suivi de votre colis,"Bonjour,
+
+Votre colis est expédié. Numéro de suivi : EX487263159FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX487263159FR
+
+Bonne journée,
+L'équipe Expédition"
+b02-025,Votre colis est parti,"Bonjour,
+
+Votre colis a été remis au transporteur. Numéro de suivi : EX159263487FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX159263487FR
+
+Cordialement,
+Service Client"
+b02-026,Commande expédiée,"Bonjour,
+
+Votre commande a été expédiée. Numéro de suivi : EX263159487FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX263159487FR
+
+Bonne journée,
+L'équipe Livraison"
+b02-027,Votre colis est en cours de livraison,"Madame, Monsieur,
+
+Votre colis est en cours d'acheminement. Numéro de suivi : EX487159263FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX487159263FR
+
+Cordialement,
+Service Logistique"
+b02-028,Expédition de votre commande – suivi,"Bonjour,
+
+Votre commande a été expédiée. Numéro de suivi : EX159357159FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX159357159FR
+
+Bonne journée,
+Service Client"
+b02-029,Votre colis a été expédié,"Bonjour,
+
+Votre colis a été expédié. Numéro de suivi : EX357159357FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX357159357FR
+
+Cordialement,
+L'équipe Expédition"
+b02-030,Suivi de commande,"Bonjour,
+
+Votre commande a été expédiée. Numéro de suivi : EX159753159FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX159753159FR
+
+Bonne journée,
+Service Livraison"
+b02-031,Votre colis est en chemin,"Bonjour,
+
+Votre colis est en chemin. Numéro de suivi : EX753159753FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX753159753FR
+
+Cordialement,
+Service Client"
+b02-032,Commande expédiée – informations,"Madame, Monsieur,
+
+Votre commande a été expédiée. Numéro de suivi : EX951357951FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX951357951FR
+
+Cordialement,
+Service Logistique"
+b02-033,Votre colis a été expédié,"Bonjour,
+
+Votre colis a été expédié. Numéro de suivi : EX357951357FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX357951357FR
+
+Bonne journée,
+L'équipe Expédition"
+b02-034,Expédition confirmée – colis en route,"Bonjour,
+
+Votre commande a été expédiée. Numéro de suivi : EX159951357FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX159951357FR
+
+Cordialement,
+Service Client"
+b02-035,Votre colis est en route,"Bonjour,
+
+Votre colis est en route. Numéro de suivi : EX951159357FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX951159357FR
+
+Bonne journée,
+Service Livraison"
+b02-036,Votre commande a été expédiée,"Madame, Monsieur,
+
+Votre commande a été expédiée. Numéro de suivi : EX357159951FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX357159951FR
+
+Cordialement,
+Service Logistique"
+b02-037,Suivi de votre colis,"Bonjour,
+
+Votre colis est expédié. Numéro de suivi : EX159357951FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX159357951FR
+
+Bonne journée,
+L'équipe Expédition"
+b02-038,Votre colis est parti,"Bonjour,
+
+Votre colis a été remis au transporteur. Numéro de suivi : EX951357159FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX951357159FR
+
+Cordialement,
+Service Client"
+b02-039,Commande expédiée – suivi disponible,"Bonjour,
+
+Votre commande a été expédiée. Numéro de suivi : EX357951159FR.
+
+Suivi : https://example-livraison[.]tld/suivi/EX357951159FR
+
+Bonne journée,
+Service Livraison"
+b02-040,Votre colis est en cours d'acheminement,"Madame, Monsieur,
+
+Votre colis est en cours d'acheminement. Numéro de suivi : EX159753951FR.
+
+Lien : https://example-livraison[.]tld/suivi/EX159753951FR
+
+Cordialement,
+Service Logistique"
+b03-001,Rappel : échéance de déclaration de revenus,"Bonjour,
+
+Nous vous rappelons que la période de déclaration de vos revenus se termine le 15 juin à 23h59.
+
+Vous pouvez effectuer votre déclaration en ligne à l'adresse suivante : https://example-impots[.]tld/declaration
+
+Si vous avez déjà déclaré vos revenus, vous pouvez ignorer ce message.
+
+Cordialement,
+Service des impôts des particuliers"
+b03-002,Déclaration de revenus – date limite,"Madame, Monsieur,
+
+La date limite pour déposer votre déclaration de revenus approche : elle est fixée au 30 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Nous vous invitons à vérifier que votre déclaration a bien été prise en compte.
+
+Cordialement,
+Centre des finances publiques"
+b03-003,Rappel de l'échéance fiscale,"Bonjour,
+
+Ce message est un rappel : la date limite de déclaration de vos revenus est fixée au 12 juin.
+
+Accéder au service de déclaration : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Service des impôts"
+b03-004,Votre déclaration de revenus – échéance prochaine,"Cher contribuable,
+
+Nous vous rappelons que vous avez jusqu'au 25 juin pour déclarer vos revenus.
+
+Déclaration en ligne : https://example-impots[.]tld/declaration
+
+Si votre déclaration est déjà déposée, aucune action n'est nécessaire.
+
+Cordialement,
+Direction des finances publiques"
+b03-005,Rappel : déclaration de revenus à effectuer,"Bonjour,
+
+La campagne de déclaration de revenus se termine le 8 juin. Nous vous invitons à vérifier que votre déclaration a bien été effectuée.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Service des impôts des particuliers"
+b03-006,Échéance déclarative – rappel,"Madame, Monsieur,
+
+Nous vous rappelons que la date limite de déclaration de vos revenus est le 15 juin.
+
+Accès au service : https://example-impots[.]tld/declaration
+
+Ce message est envoyé à titre informatif. Si vous avez déjà déclaré, vous pouvez l'ignorer.
+
+Cordialement,
+Centre des finances publiques"
+b03-007,Déclaration de revenus : date limite proche,"Bonjour,
+
+La date limite pour votre déclaration de revenus approche (15 juin).
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Nous restons à votre disposition pour toute question.
+
+Service des impôts"
+b03-008,Rappel échéance – déclaration,"Bonjour,
+
+Nous vous rappelons que la déclaration de vos revenus doit être effectuée avant le 20 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Centre des finances publiques"
+b03-009,Votre déclaration de revenus – rappel,"Cher contribuable,
+
+La date limite de déclaration est fixée au 30 juin.
+
+Accéder à la déclaration : https://example-impots[.]tld/declaration
+
+Nous vous remercions de votre attention.
+
+Cordialement,
+Service des impôts"
+b03-010,Rappel : échéance de déclaration,"Bonjour,
+
+Ceci est un rappel concernant l'échéance de déclaration de vos revenus, fixée au 12 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Direction des finances publiques"
+b03-011,Déclaration de revenus – échéance,"Madame, Monsieur,
+
+La date limite de dépôt de votre déclaration de revenus est le 25 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Si vous avez déjà déclaré, merci de ne pas tenir compte de ce message.
+
+Cordialement,
+Service des impôts des particuliers"
+b03-012,Rappel échéance déclarative,"Bonjour,
+
+Nous vous rappelons que vous avez jusqu'au 8 juin pour déclarer vos revenus.
+
+Lien : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Centre des finances publiques"
+b03-013,Votre déclaration de revenus est attendue,"Bonjour,
+
+La campagne déclarative se termine le 15 juin.
+
+Accès au service : https://example-impots[.]tld/declaration
+
+Cordialement,
+Service des impôts"
+b03-014,Échéance fiscale – rappel,"Madame, Monsieur,
+
+Nous vous rappelons l'échéance de déclaration de revenus du 30 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Direction des finances publiques"
+b03-015,Rappel : déclaration de revenus,"Bonjour,
+
+La date limite de déclaration de vos revenus est le 12 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Service des impôts"
+b03-016,Déclaration de revenus – rappel d'échéance,"Cher contribuable,
+
+Nous vous rappelons que la déclaration de vos revenus doit être déposée avant le 25 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Centre des finances publiques"
+b03-017,Rappel échéance – déclaration de revenus,"Bonjour,
+
+La date limite de déclaration est le 8 juin.
+
+Accès : https://example-impots[.]tld/declaration
+
+Service des impôts des particuliers"
+b03-018,Votre déclaration de revenus – échéance prochaine,"Bonjour,
+
+Nous vous rappelons que l'échéance de déclaration de revenus est fixée au 15 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Service des impôts"
+b03-019,Échéance de déclaration – rappel,"Madame, Monsieur,
+
+La date limite pour déclarer vos revenus est le 30 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Cordialement,
+Direction des finances publiques"
+b03-020,Rappel : échéance de déclaration fiscale,"Bonjour,
+
+Nous vous rappelons que la déclaration de vos revenus doit être effectuée avant le 12 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Centre des finances publiques"
+b03-021,Déclaration de revenus – date limite,"Bonjour,
+
+La date limite de déclaration de vos revenus approche : 25 juin.
+
+Accès : https://example-impots[.]tld/declaration
+
+Service des impôts"
+b03-022,Rappel échéance – déclaration de revenus,"Cher contribuable,
+
+Nous vous rappelons l'échéance du 8 juin pour la déclaration de vos revenus.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Service des impôts des particuliers"
+b03-023,Votre déclaration de revenus – rappel,"Bonjour,
+
+La date limite de déclaration est le 15 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Centre des finances publiques"
+b03-024,Échéance déclarative – rappel,"Madame, Monsieur,
+
+Nous vous rappelons que vous avez jusqu'au 30 juin pour déclarer vos revenus.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Direction des finances publiques"
+b03-025,Rappel : déclaration de revenus à déposer,"Bonjour,
+
+La date limite de déclaration de vos revenus est le 12 juin.
+
+Accès : https://example-impots[.]tld/declaration
+
+Service des impôts"
+b03-026,Déclaration de revenus – échéance,"Bonjour,
+
+Nous vous rappelons l'échéance de déclaration du 25 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Centre des finances publiques"
+b03-027,Rappel échéance – déclaration fiscale,"Cher contribuable,
+
+La date limite de déclaration de vos revenus est le 8 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Cordialement,
+Service des impôts des particuliers"
+b03-028,Votre déclaration de revenus – échéance proche,"Bonjour,
+
+Nous vous rappelons que la déclaration de vos revenus doit être effectuée avant le 15 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Service des impôts"
+b03-029,Échéance de déclaration – rappel,"Bonjour,
+
+La date limite de déclaration de vos revenus est fixée au 30 juin.
+
+Accès : https://example-impots[.]tld/declaration
+
+Cordialement,
+Direction des finances publiques"
+b03-030,Rappel : déclaration de revenus,"Madame, Monsieur,
+
+Nous vous rappelons l'échéance du 12 juin pour la déclaration de vos revenus.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Centre des finances publiques"
+b03-031,Déclaration de revenus – date limite proche,"Bonjour,
+
+La date limite de déclaration de vos revenus est le 25 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Service des impôts"
+b03-032,Rappel échéance déclarative,"Cher contribuable,
+
+Nous vous rappelons que vous avez jusqu'au 8 juin pour déclarer vos revenus.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Service des impôts des particuliers"
+b03-033,Votre déclaration de revenus – rappel d'échéance,"Bonjour,
+
+La date limite de déclaration de vos revenus est le 15 juin.
+
+Accès : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Centre des finances publiques"
+b03-035,Rappel : échéance de déclaration,"Bonjour,
+
+La date limite de déclaration de vos revenus est le 12 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Service des impôts"
+b03-036,Déclaration de revenus – rappel,"Bonjour,
+
+Nous vous rappelons que la déclaration de vos revenus doit être déposée avant le 25 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Centre des finances publiques"
+b03-037,Rappel échéance – déclaration de revenus,"Cher contribuable,
+
+La date limite de déclaration de vos revenus est le 8 juin.
+
+Accès : https://example-impots[.]tld/declaration
+
+Cordialement,
+Service des impôts des particuliers"
+b03-038,Votre déclaration de revenus – échéance,"Bonjour,
+
+Nous vous rappelons que l'échéance de déclaration de vos revenus est fixée au 15 juin.
+
+Lien : https://example-impots[.]tld/declaration
+
+Bonne journée,
+Service des impôts"
+b03-039,Échéance de déclaration – rappel,"Madame, Monsieur,
+
+La date limite de déclaration de vos revenus est le 30 juin.
+
+Déclarer en ligne : https://example-impots[.]tld/declaration
+
+Cordialement,
+Direction des finances publiques"
+b03-040,Rappel : déclaration de revenus à effectuer,"Bonjour,
+
+Nous vous rappelons l'échéance du 12 juin pour la déclaration de vos revenus.
+
+Lien : https://example-impots[.]tld/declaration
+
+Cordialement,
+Centre des finances publiques"
+b04-001,Résumé mensuel de votre stockage,"Bonjour,
+
+Voici votre résumé d'utilisation du stockage pour le mois écoulé :
+
+Espace utilisé : 12,4 Go sur 50 Go
+Fichiers : 1 248
+Dossiers partagés : 3
+
+Consulter le détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+L'équipe Exemple Cloud"
+b04-002,Votre utilisation du stockage en avril,"Bonjour,
+
+Votre résumé d'utilisation mensuel est disponible.
+
+Stockage utilisé : 8,2 Go / 100 Go
+Nouveaux fichiers ce mois-ci : 42
+
+Voir le détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+Service Cloud"
+b04-003,Résumé d'utilisation – mai,"Madame, Monsieur,
+
+Voici votre résumé mensuel d'utilisation du stockage.
+
+Utilisation : 24,7 Go sur 50 Go
+Partages actifs : 5
+
+Détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-004,Votre stockage : récapitulatif mensuel,"Bonjour,
+
+Votre récapitulatif d'utilisation du stockage pour le mois écoulé :
+
+Espace utilisé : 3,1 Go / 15 Go
+Fichiers synchronisés : 312
+
+Consulter : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-005,Résumé mensuel – stockage cloud,"Bonjour,
+
+Voici les chiffres de votre utilisation du stockage ce mois-ci :
+
+Utilisé : 18,9 Go sur 50 Go
+Nouveaux fichiers : 27
+
+Lien : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-006,Votre utilisation mensuelle du stockage,"Madame, Monsieur,
+
+Votre résumé d'utilisation du stockage est disponible.
+
+Utilisation : 6,4 Go / 20 Go
+Dossiers partagés : 2
+
+Détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-007,Récapitulatif stockage – mois écoulé,"Bonjour,
+
+Voici votre récapitulatif d'utilisation du stockage :
+
+Espace utilisé : 31,2 Go / 50 Go
+Fichiers : 2 015
+
+Consulter le détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+L'équipe Exemple Cloud"
+b04-008,Résumé d'utilisation du cloud,"Bonjour,
+
+Votre résumé mensuel est prêt.
+
+Stockage utilisé : 14,5 Go sur 50 Go
+Partages actifs : 4
+
+Lien : https://example-cloud[.]tld/usage
+
+Cordialement,
+Service Client"
+b04-009,Votre stockage en un coup d'œil,"Madame, Monsieur,
+
+Voici votre résumé mensuel d'utilisation.
+
+Utilisation : 9,8 Go / 20 Go
+Fichiers synchronisés : 841
+
+Détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-010,Résumé mensuel de stockage,"Bonjour,
+
+Votre utilisation du stockage ce mois-ci :
+
+Espace utilisé : 27,3 Go / 50 Go
+Nouveaux fichiers : 58
+
+Consulter : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-011,Votre utilisation du stockage – avril,"Bonjour,
+
+Voici le résumé de votre utilisation du stockage pour avril.
+
+Utilisé : 5,6 Go / 15 Go
+Dossiers partagés : 2
+
+Lien : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-012,Récapitulatif de votre stockage,"Bonjour,
+
+Votre récapitulatif mensuel d'utilisation du stockage est disponible.
+
+Espace utilisé : 19,7 Go / 50 Go
+Fichiers : 1 532
+
+Détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-013,Résumé d'utilisation – mai,"Madame, Monsieur,
+
+Voici votre résumé d'utilisation mensuel.
+
+Utilisation : 11,3 Go / 20 Go
+Nouveaux fichiers : 35
+
+Consulter : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-014,Votre stockage ce mois-ci,"Bonjour,
+
+Un petit récapitulatif de votre utilisation du stockage :
+
+Espace utilisé : 22,8 Go sur 50 Go
+Partages actifs : 6
+
+Lien : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-015,Résumé mensuel du stockage cloud,"Bonjour,
+
+Votre résumé d'utilisation pour le mois écoulé :
+
+Utilisé : 7,2 Go / 15 Go
+Fichiers synchronisés : 289
+
+Détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-016,Votre utilisation du stockage – juin,"Madame, Monsieur,
+
+Voici votre résumé mensuel.
+
+Utilisation : 16,4 Go / 50 Go
+Nouveaux fichiers : 41
+
+Lien : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-017,Récapitulatif stockage – juin,"Bonjour,
+
+Votre récapitulatif d'utilisation du stockage est disponible.
+
+Espace utilisé : 29,1 Go / 50 Go
+Fichiers : 1 874
+
+Consulter : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-018,Résumé d'utilisation du stockage,"Bonjour,
+
+Voici votre résumé mensuel :
+
+Utilisation : 4,9 Go / 15 Go
+Dossiers partagés : 1
+
+Détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-019,Votre stockage en chiffres,"Madame, Monsieur,
+
+Votre utilisation du stockage ce mois-ci :
+
+Espace utilisé : 13,7 Go / 20 Go
+Fichiers synchronisés : 532
+
+Lien : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-020,Résumé mensuel de votre espace cloud,"Bonjour,
+
+Voici votre résumé d'utilisation du stockage.
+
+Utilisé : 21,5 Go / 50 Go
+Nouveaux fichiers : 49
+
+Consulter : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-021,Votre utilisation du stockage – juillet,"Bonjour,
+
+Votre résumé mensuel est disponible.
+
+Utilisation : 10,2 Go / 20 Go
+Partages actifs : 3
+
+Détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-022,Récapitulatif de votre stockage,"Madame, Monsieur,
+
+Voici votre récapitulatif mensuel d'utilisation.
+
+Espace utilisé : 25,6 Go / 50 Go
+Fichiers : 1 698
+
+Lien : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-023,Résumé d'utilisation – août,"Bonjour,
+
+Voici votre résumé mensuel d'utilisation du stockage :
+
+Utilisé : 6,8 Go / 15 Go
+Nouveaux fichiers : 23
+
+Consulter : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-024,Votre stockage ce mois-ci,"Bonjour,
+
+Votre utilisation du stockage pour le mois écoulé :
+
+Espace utilisé : 17,9 Go / 50 Go
+Dossiers partagés : 4
+
+Lien : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-025,Résumé mensuel – septembre,"Madame, Monsieur,
+
+Voici votre résumé d'utilisation du stockage.
+
+Utilisation : 12,6 Go / 20 Go
+Fichiers synchronisés : 612
+
+Détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-026,Votre utilisation du stockage,"Bonjour,
+
+Un récapitulatif de votre utilisation ce mois-ci :
+
+Espace utilisé : 23,4 Go / 50 Go
+Nouveaux fichiers : 37
+
+Consulter : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-027,Récapitulatif stockage – octobre,"Bonjour,
+
+Voici votre récapitulatif d'utilisation du stockage :
+
+Utilisé : 8,7 Go / 15 Go
+Partages actifs : 2
+
+Lien : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-028,Résumé d'utilisation du cloud,"Madame, Monsieur,
+
+Votre résumé mensuel est disponible.
+
+Utilisation : 28,3 Go / 50 Go
+Fichiers : 1 943
+
+Détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-029,Votre stockage en un coup d'œil,"Bonjour,
+
+Voici votre résumé d'utilisation mensuel.
+
+Utilisé : 3,8 Go / 15 Go
+Nouveaux fichiers : 19
+
+Consulter : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-030,Résumé mensuel de stockage,"Bonjour,
+
+Votre utilisation du stockage ce mois-ci :
+
+Espace utilisé : 14,1 Go / 20 Go
+Dossiers partagés : 5
+
+Lien : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-031,Votre utilisation du stockage – novembre,"Madame, Monsieur,
+
+Voici votre résumé mensuel d'utilisation.
+
+Utilisation : 20,8 Go / 50 Go
+Fichiers synchronisés : 721
+
+Détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-032,Récapitulatif de votre stockage,"Bonjour,
+
+Votre récapitulatif mensuel d'utilisation du stockage :
+
+Espace utilisé : 9,4 Go / 20 Go
+Nouveaux fichiers : 31
+
+Consulter : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-033,Résumé d'utilisation – décembre,"Bonjour,
+
+Voici votre résumé mensuel d'utilisation du stockage.
+
+Utilisé : 26,7 Go / 50 Go
+Partages actifs : 3
+
+Lien : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-034,Votre stockage ce mois-ci,"Madame, Monsieur,
+
+Votre utilisation du stockage pour le mois écoulé :
+
+Espace utilisé : 11,9 Go / 20 Go
+Fichiers : 1 327
+
+Détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-035,Résumé mensuel du stockage cloud,"Bonjour,
+
+Voici votre résumé d'utilisation pour le mois écoulé :
+
+Utilisé : 18,2 Go / 50 Go
+Nouveaux fichiers : 44
+
+Consulter : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-036,Votre utilisation du stockage – janvier,"Bonjour,
+
+Votre résumé mensuel est disponible.
+
+Utilisation : 5,3 Go / 15 Go
+Dossiers partagés : 1
+
+Lien : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b04-037,Récapitulatif stockage – janvier,"Madame, Monsieur,
+
+Voici votre récapitulatif d'utilisation du stockage :
+
+Espace utilisé : 24,5 Go / 50 Go
+Fichiers synchronisés : 1 058
+
+Détail : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Cloud"
+b04-038,Résumé d'utilisation du stockage,"Bonjour,
+
+Voici votre résumé mensuel :
+
+Utilisation : 7,7 Go / 20 Go
+Nouveaux fichiers : 26
+
+Consulter : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Cloud Exemple"
+b04-039,Votre stockage en chiffres,"Bonjour,
+
+Votre utilisation du stockage ce mois-ci :
+
+Espace utilisé : 30,1 Go / 50 Go
+Partages actifs : 4
+
+Lien : https://example-cloud[.]tld/usage
+
+Cordialement,
+L'équipe Exemple Cloud"
+b04-040,Résumé mensuel de votre espace cloud,"Madame, Monsieur,
+
+Voici votre résumé d'utilisation du stockage.
+
+Utilisé : 13,2 Go / 20 Go
+Fichiers : 985
+
+Détail : https://example-cloud[.]tld/usage
+
+Bonne journée,
+Service Client"
+b05-001,Les nouveautés de la semaine chez Exemple Boutique,"Bonjour,
+
+Voici les nouveautés de la semaine : de la vaisselle en terre cuite, des plaids en laine et quelques accessoires pour la maison.
+
+Découvrir la sélection : https://example-boutique[.]tld/nouveautes
+
+Bonne lecture et à bientôt,
+L'équipe Exemple Boutique"
+b05-002,Votre newsletter mensuelle,"Bonjour,
+
+Ce mois-ci, nous vous proposons une sélection de produits pour préparer l'arrivée des beaux jours.
+
+Voir la sélection : https://example-boutique[.]tld/selection
+
+Bonne journée,
+L'équipe de la boutique"
+b05-003,Nos conseils pour bien débuter le printemps,"Bonjour,
+
+Dans cette newsletter, retrouvez nos conseils pour entretenir vos plantes d'intérieur et une sélection de pots en céramique.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+À bientôt,
+L'équipe Exemple Boutique"
+b05-004,Nouveautés et promotions,"Bonjour,
+
+Découvrez les nouveautés de la saison et quelques offres sur une sélection d'articles.
+
+Voir les offres : https://example-boutique[.]tld/offres
+
+Bonne journée,
+L'équipe Exemple"
+b05-005,La newsletter de la boutique,"Bonjour,
+
+Au programme cette semaine : nos coups de cœur, un tutoriel pour entretenir le bois et une sélection de cadeaux.
+
+Lire la suite : https://example-boutique[.]tld/newsletter
+
+Bonne lecture,
+L'équipe"
+b05-006,Vos idées déco du mois,"Bonjour,
+
+Ce mois-ci, nous vous proposons quelques idées pour réaménager votre salon sans vous ruiner.
+
+Découvrir : https://example-boutique[.]tld/idees
+
+À bientôt,
+Exemple Boutique"
+b05-007,Les nouveautés sont arrivées,"Bonjour,
+
+Les nouveautés sont en ligne : de la papeterie, des carnets et des stylos.
+
+Voir la collection : https://example-boutique[.]tld/nouveautes
+
+Bonne journée,
+L'équipe Exemple Boutique"
+b05-008,Votre rendez-vous mensuel,"Bonjour,
+
+Voici votre newsletter mensuelle : conseils, nouveautés et une sélection de produits à prix doux.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+À bientôt,
+L'équipe"
+b05-009,Une sélection pour la rentrée,"Bonjour,
+
+La rentrée approche : retrouvez notre sélection de fournitures et d'accessoires.
+
+Voir la sélection : https://example-boutique[.]tld/rentree
+
+Bonne journée,
+Exemple Boutique"
+b05-010,Nos coups de cœur du moment,"Bonjour,
+
+Cette semaine, nous vous partageons nos coups de cœur : livres, objets et petites attentions.
+
+Découvrir : https://example-boutique[.]tld/coups-de-coeur
+
+Bonne lecture,
+L'équipe"
+b05-011,Nouveautés en boutique,"Bonjour,
+
+Découvrez les dernières arrivées en boutique : des bougies parfumées et des coussins en lin.
+
+Voir les nouveautés : https://example-boutique[.]tld/nouveautes
+
+À bientôt,
+L'équipe Exemple Boutique"
+b05-012,Votre newsletter – édition spéciale,"Bonjour,
+
+Une édition spéciale pour vous présenter notre nouvelle collection de printemps.
+
+Découvrir la collection : https://example-boutique[.]tld/collection
+
+Bonne journée,
+L'équipe"
+b05-013,Les conseils de la boutique,"Bonjour,
+
+Dans cette newsletter : comment choisir un tapis, entretenir le cuir et une sélection d'accessoires.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+Bonne lecture,
+L'équipe Exemple Boutique"
+b05-014,Nos idées cadeaux,"Bonjour,
+
+Vous cherchez une idée cadeau ? Retrouvez notre sélection pour toutes les occasions.
+
+Voir la sélection : https://example-boutique[.]tld/idees-cadeaux
+
+À bientôt,
+L'équipe"
+b05-015,La newsletter de la semaine,"Bonjour,
+
+Au programme : nouveautés, conseils et une petite surprise pour nos abonnés.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+Bonne journée,
+Exemple Boutique"
+b05-016,Découvrez nos nouveautés,"Bonjour,
+
+Les nouveautés de la semaine sont en ligne : des articles pour la cuisine et la table.
+
+Voir les nouveautés : https://example-boutique[.]tld/nouveautes
+
+Bonne journée,
+L'équipe"
+b05-017,Votre newsletter mensuelle,"Bonjour,
+
+Ce mois-ci : une sélection de produits pour le bureau, des carnets et des accessoires.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+À bientôt,
+L'équipe Exemple Boutique"
+b05-018,Nos conseils déco,"Bonjour,
+
+Retrouvez nos conseils pour choisir une lampe adaptée à votre intérieur.
+
+Lire l'article : https://example-boutique[.]tld/conseils
+
+Bonne lecture,
+L'équipe"
+b05-019,Les nouveautés de la boutique,"Bonjour,
+
+Voici les nouveautés : des plaids, des coussins et quelques objets pour la maison.
+
+Voir la sélection : https://example-boutique[.]tld/nouveautes
+
+Bonne journée,
+Exemple Boutique"
+b05-020,Votre rendez-vous du mois,"Bonjour,
+
+Votre newsletter mensuelle est arrivée : conseils, nouveautés et idées déco.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+À bientôt,
+L'équipe"
+b05-021,Une sélection pour l'été,"Bonjour,
+
+Retrouvez notre sélection d'articles pour profiter de l'été : accessoires, jeux et décoration.
+
+Voir la sélection : https://example-boutique[.]tld/ete
+
+Bonne journée,
+Exemple Boutique"
+b05-022,Nos coups de cœur,"Bonjour,
+
+Cette semaine, nous vous partageons nos coups de cœur : papeterie, livres et petites attentions.
+
+Découvrir : https://example-boutique[.]tld/coups-de-coeur
+
+Bonne lecture,
+L'équipe"
+b05-023,Nouveautés en ligne,"Bonjour,
+
+Découvrez les dernières arrivées : des articles pour la maison et le jardin.
+
+Voir les nouveautés : https://example-boutique[.]tld/nouveautes
+
+À bientôt,
+L'équipe Exemple Boutique"
+b05-024,Votre newsletter – édition d'automne,"Bonjour,
+
+Une édition spéciale pour vous présenter notre sélection d'automne.
+
+Découvrir la sélection : https://example-boutique[.]tld/automne
+
+Bonne journée,
+L'équipe"
+b05-025,Les conseils de la boutique,"Bonjour,
+
+Dans cette newsletter : comment entretenir vos textiles et une sélection de produits d'entretien.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+Bonne lecture,
+L'équipe Exemple Boutique"
+b05-026,Nos idées pour Noël,"Bonjour,
+
+Vous cherchez des idées pour Noël ? Retrouvez notre sélection de cadeaux.
+
+Voir la sélection : https://example-boutique[.]tld/noel
+
+À bientôt,
+L'équipe"
+b05-027,La newsletter de la semaine,"Bonjour,
+
+Au programme : nouveautés, conseils et une sélection de produits à petits prix.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+Bonne journée,
+Exemple Boutique"
+b05-028,Découvrez nos nouveautés,"Bonjour,
+
+Les nouveautés de la semaine sont en ligne : des articles pour la chambre et le salon.
+
+Voir les nouveautés : https://example-boutique[.]tld/nouveautes
+
+Bonne journée,
+L'équipe"
+b05-029,Votre newsletter mensuelle,"Bonjour,
+
+Ce mois-ci : une sélection de produits pour la cuisine et des accessoires pratiques.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+À bientôt,
+L'équipe Exemple Boutique"
+b05-030,Nos conseils maison,"Bonjour,
+
+Retrouvez nos conseils pour organiser votre entrée et gagner de la place.
+
+Lire l'article : https://example-boutique[.]tld/conseils
+
+Bonne lecture,
+L'équipe"
+b05-031,Les nouveautés de la boutique,"Bonjour,
+
+Voici les nouveautés : des paniers, des boîtes de rangement et quelques objets utiles.
+
+Voir la sélection : https://example-boutique[.]tld/nouveautes
+
+Bonne journée,
+Exemple Boutique"
+b05-032,Votre rendez-vous du mois,"Bonjour,
+
+Votre newsletter mensuelle est arrivée : conseils, nouveautés et idées pour la maison.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+À bientôt,
+L'équipe"
+b05-033,Une sélection pour le printemps,"Bonjour,
+
+Retrouvez notre sélection d'articles pour le printemps : accessoires, décoration et petit mobilier.
+
+Voir la sélection : https://example-boutique[.]tld/printemps
+
+Bonne journée,
+Exemple Boutique"
+b05-034,Nos coups de cœur,"Bonjour,
+
+Cette semaine, nous vous partageons nos coups de cœur : carnets, stylos et accessoires de bureau.
+
+Découvrir : https://example-boutique[.]tld/coups-de-coeur
+
+Bonne lecture,
+L'équipe"
+b05-035,Nouveautés en ligne,"Bonjour,
+
+Découvrez les dernières arrivées : des articles pour la cuisine et la table.
+
+Voir les nouveautés : https://example-boutique[.]tld/nouveautes
+
+À bientôt,
+L'équipe Exemple Boutique"
+b05-036,Votre newsletter – édition d'hiver,"Bonjour,
+
+Une édition spéciale pour vous présenter notre sélection d'hiver.
+
+Découvrir la sélection : https://example-boutique[.]tld/hiver
+
+Bonne journée,
+L'équipe"
+b05-037,Les conseils de la boutique,"Bonjour,
+
+Dans cette newsletter : comment choisir une literie adaptée et une sélection de linge de maison.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+Bonne lecture,
+L'équipe Exemple Boutique"
+b05-038,Nos idées cadeaux,"Bonjour,
+
+Vous cherchez une idée cadeau ? Retrouvez notre sélection pour les fêtes.
+
+Voir la sélection : https://example-boutique[.]tld/idees-cadeaux
+
+À bientôt,
+L'équipe"
+b05-039,La newsletter de la semaine,"Bonjour,
+
+Au programme : nouveautés, conseils et une sélection de produits pour le bureau.
+
+Lire la newsletter : https://example-boutique[.]tld/newsletter
+
+Bonne journée,
+Exemple Boutique"
+b05-040,Découvrez nos nouveautés,"Bonjour,
+
+Les nouveautés de la semaine sont en ligne : des articles pour la maison et le jardin.
+
+Voir les nouveautés : https://example-boutique[.]tld/nouveautes
+
+Bonne journée,
+L'équipe"
+b06-001,Maintenance planifiée – samedi 12 avril,"Bonjour à tous,
+
+Une maintenance planifiée aura lieu le samedi 12 avril entre 8h et 12h.
+
+Pendant cette période, l'accès au serveur de fichiers et à la messagerie pourra être interrompu. Vos données ne seront pas affectées.
+
+Si vous constatez un problème après la maintenance, merci d'ouvrir un ticket auprès du service informatique.
+
+Cordialement,
+Le service informatique"
+b06-002,Fenêtre de maintenance – vendredi soir,"Bonjour,
+
+Le service informatique procédera à une mise à jour des serveurs le vendredi 18 avril de 20h à 23h.
+
+Les applications suivantes seront indisponibles : intranet, messagerie et outil de gestion des congés.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-003,Maintenance prévue – accès VPN,"Bonjour,
+
+Une opération de maintenance sur l'accès VPN est prévue le mercredi 9 avril de 18h à 20h.
+
+Durant cette fenêtre, les connexions à distance pourront être interrompues. Nous vous invitons à enregistrer votre travail en cours avant 17h45.
+
+Cordialement,
+L'équipe Informatique"
+b06-004,Intervention planifiée sur la messagerie,"Bonjour,
+
+Une intervention est planifiée sur le serveur de messagerie le jeudi 24 avril de 19h à 21h.
+
+L'envoi et la réception des messages pourront être retardés pendant cette période.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-005,Maintenance – samedi 3 mai,"Bonjour,
+
+Le service informatique réalisera une maintenance le samedi 3 mai de 9h à 13h.
+
+Les postes de travail ne seront pas accessibles à distance. Les sauvegardes automatiques se poursuivront normalement.
+
+Cordialement,
+Le service informatique"
+b06-006,Fenêtre de maintenance – réseau,"Bonjour,
+
+Une maintenance sur le réseau interne est prévue le mardi 15 avril de 12h30 à 14h.
+
+Des coupures ponctuelles de connexion peuvent survenir. Nous vous remercions de votre patience.
+
+Service Informatique"
+b06-007,Maintenance planifiée – serveur de fichiers,"Bonjour,
+
+Le serveur de fichiers sera en maintenance le samedi 26 avril de 8h à 11h.
+
+L'accès aux dossiers partagés sera indisponible pendant cette période. Merci d'anticiper vos enregistrements.
+
+Cordialement,
+L'équipe Informatique"
+b06-008,Intervention sur les serveurs – vendredi,"Bonjour,
+
+Une intervention technique est prévue le vendredi 11 avril de 21h à 23h30.
+
+Les services concernés : intranet, gestion des congés et notes de frais.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-009,Maintenance – mise à jour de sécurité,"Bonjour,
+
+Une mise à jour de sécurité sera déployée le jeudi 17 avril entre 18h et 20h.
+
+Un redémarrage des postes peut être nécessaire le lendemain matin. Vos fichiers personnels ne seront pas modifiés.
+
+Cordialement,
+L'équipe Informatique"
+b06-010,Fenêtre de maintenance – samedi matin,"Bonjour,
+
+Le service informatique procédera à une maintenance le samedi 10 mai de 8h à 12h.
+
+L'accès aux applications métier sera interrompu. Les sauvegardes seront réalisées comme prévu.
+
+Service Informatique"
+b06-011,Maintenance planifiée – téléphonie,"Bonjour,
+
+Une maintenance sur le système de téléphonie est prévue le mardi 22 avril de 19h à 20h.
+
+Les appels internes pourront être perturbés pendant cette période.
+
+Cordialement,
+Le service informatique"
+b06-012,Intervention planifiée – serveurs,"Bonjour,
+
+Une opération de maintenance aura lieu le samedi 5 avril de 9h à 12h.
+
+Les services suivants seront indisponibles : messagerie, intranet et accès aux fichiers.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-013,Maintenance – accès aux applications,"Bonjour,
+
+Une maintenance est prévue le mercredi 30 avril de 18h à 21h.
+
+L'accès aux applications de gestion sera interrompu. Les données seront sauvegardées avant l'intervention.
+
+Cordialement,
+L'équipe Informatique"
+b06-014,Fenêtre de maintenance – réseau et VPN,"Bonjour,
+
+Le service informatique réalisera une maintenance sur le réseau et le VPN le jeudi 8 mai de 20h à 23h.
+
+Les connexions à distance pourront être interrompues.
+
+Service Informatique"
+b06-015,Maintenance planifiée – sauvegarde,"Bonjour,
+
+Une maintenance sur le système de sauvegarde est prévue le samedi 17 mai de 8h à 10h.
+
+Aucune action de votre part n'est nécessaire. Les sauvegardes reprendront normalement après l'intervention.
+
+Cordialement,
+Le service informatique"
+b06-016,Intervention sur l'intranet,"Bonjour,
+
+L'intranet sera indisponible le mardi 29 avril de 12h à 14h pour une intervention technique.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-017,Maintenance – postes de travail,"Bonjour,
+
+Une maintenance sur les postes de travail est prévue le vendredi 25 avril de 17h à 19h.
+
+Les mises à jour seront déployées automatiquement. Merci de laisser votre poste allumé en fin de journée.
+
+Cordialement,
+L'équipe Informatique"
+b06-018,Fenêtre de maintenance – messagerie,"Bonjour,
+
+Une maintenance sur la messagerie est prévue le samedi 19 avril de 9h à 11h.
+
+L'envoi et la réception des messages pourront être retardés.
+
+Service Informatique"
+b06-019,Maintenance planifiée – outils collaboratifs,"Bonjour,
+
+Les outils collaboratifs seront en maintenance le jeudi 3 avril de 20h à 22h.
+
+Les documents partagés resteront accessibles en lecture seule.
+
+Cordialement,
+Le service informatique"
+b06-020,Intervention planifiée – serveur de messagerie,"Bonjour,
+
+Une intervention est prévue sur le serveur de messagerie le samedi 26 avril de 8h à 10h.
+
+Les messages reçus pendant l'intervention seront délivrés à l'issue de la maintenance.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-021,Maintenance – VPN et accès distant,"Bonjour,
+
+Une maintenance sur le VPN est prévue le mercredi 7 mai de 18h à 19h30.
+
+Les connexions à distance pourront être interrompues. Merci d'anticiper votre travail.
+
+Cordialement,
+L'équipe Informatique"
+b06-022,Maintenance planifiée – sauvegardes,"Bonjour,
+
+Le système de sauvegarde sera en maintenance le samedi 3 mai de 8h à 11h.
+
+Les sauvegardes reprendront normalement après l'intervention. Aucune action de votre part n'est nécessaire.
+
+Service Informatique"
+b06-023,Fenêtre de maintenance – applications métier,"Bonjour,
+
+Les applications métier seront indisponibles le vendredi 16 mai de 19h à 22h pour une mise à jour.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-024,Maintenance – réseau local,"Bonjour,
+
+Une intervention sur le réseau local est prévue le mardi 6 mai de 12h30 à 13h30.
+
+Des coupures ponctuelles peuvent survenir. Nous vous remercions de votre patience.
+
+Cordialement,
+L'équipe Informatique"
+b06-025,Maintenance planifiée – serveur de fichiers,"Bonjour,
+
+Le serveur de fichiers sera indisponible le samedi 31 mai de 8h à 11h pour une maintenance.
+
+Merci d'enregistrer vos documents avant vendredi 17h.
+
+Service Informatique"
+b06-026,Intervention planifiée – messagerie et intranet,"Bonjour,
+
+Une maintenance est prévue le jeudi 15 mai de 20h à 22h.
+
+La messagerie et l'intranet seront indisponibles pendant cette période.
+
+Cordialement,
+Le service informatique"
+b06-027,Maintenance – postes de travail,"Bonjour,
+
+Une mise à jour des postes de travail sera déployée le vendredi 23 mai de 17h à 19h.
+
+Merci de laisser votre poste allumé en fin de journée.
+
+Service Informatique"
+b06-028,Fenêtre de maintenance – VPN,"Bonjour,
+
+Le VPN sera en maintenance le mercredi 14 mai de 18h à 19h.
+
+Les connexions à distance pourront être interrompues.
+
+Cordialement,
+L'équipe Informatique"
+b06-029,Maintenance planifiée – outils de gestion,"Bonjour,
+
+Les outils de gestion seront indisponibles le samedi 24 mai de 9h à 12h.
+
+Aucune action de votre part n'est nécessaire.
+
+Service Informatique"
+b06-030,Intervention sur le réseau – samedi,"Bonjour,
+
+Une maintenance sur le réseau est prévue le samedi 7 juin de 8h à 12h.
+
+Des coupures ponctuelles de connexion peuvent survenir.
+
+Cordialement,
+Le service informatique"
+b06-031,Maintenance – messagerie,"Bonjour,
+
+La messagerie sera en maintenance le vendredi 13 juin de 20h à 22h.
+
+Les messages envoyés pendant cette période seront délivrés après l'intervention.
+
+Service Informatique"
+b06-032,Fenêtre de maintenance – sauvegardes,"Bonjour,
+
+Le système de sauvegarde sera en maintenance le samedi 14 juin de 9h à 11h.
+
+Les sauvegardes reprendront normalement ensuite.
+
+Cordialement,
+L'équipe Informatique"
+b06-033,Maintenance planifiée – serveur de fichiers,"Bonjour,
+
+Le serveur de fichiers sera en maintenance le samedi 21 juin de 8h à 10h.
+
+Merci d'anticiper vos enregistrements.
+
+Service Informatique"
+b06-034,Intervention planifiée – applications,"Bonjour,
+
+Une intervention est prévue sur les applications métier le jeudi 19 juin de 19h à 21h.
+
+Merci de votre compréhension.
+Service Informatique"
+b06-035,Maintenance – réseau et téléphonie,"Bonjour,
+
+Le réseau et la téléphonie seront en maintenance le mardi 17 juin de 18h à 20h.
+
+Des perturbations ponctuelles sont possibles.
+
+Cordialement,
+L'équipe Informatique"
+b06-036,Maintenance planifiée – intranet,"Bonjour,
+
+L'intranet sera indisponible le mercredi 25 juin de 12h à 14h pour une intervention.
+
+Service Informatique"
+b06-037,Fenêtre de maintenance – postes de travail,"Bonjour,
+
+Une mise à jour des postes de travail est prévue le vendredi 27 juin de 17h à 19h.
+
+Merci de laisser votre poste allumé.
+
+Cordialement,
+Le service informatique"
+b06-038,Maintenance – VPN et accès distant,"Bonjour,
+
+Le VPN sera en maintenance le mercredi 2 juillet de 18h à 19h.
+
+Les connexions à distance pourront être interrompues.
+
+Service Informatique"
+b06-039,Maintenance planifiée – sauvegardes,"Bonjour,
+
+Le système de sauvegarde sera en maintenance le samedi 5 juillet de 8h à 10h.
+
+Aucune action de votre part n'est nécessaire.
+
+Cordialement,
+L'équipe Informatique"
+b06-040,Intervention sur la messagerie,"Bonjour,
+
+La messagerie sera en maintenance le vendredi 11 juillet de 20h à 22h.
+
+Merci de votre compréhension.
+Service Informatique"
+b07-001,Facture fournisseur – commande n° 2024-0117,"Bonjour,
+
+Veuillez trouver ci-joint la facture correspondant à votre commande n° 2024-0117.
+
+Montant : 845,20 € HT, soit 1 014,24 € TTC.
+Échéance : 30 jours à compter de la date de facture.
+
+Le document est joint à ce message. N'hésitez pas à nous signaler toute anomalie.
+
+Cordialement,
+Service Facturation
+Exemple Fournitures"
+b07-002,Votre facture fournisseur est disponible,"Bonjour,
+
+Nous vous adressons la facture relative à votre commande du 2 avril.
+
+Référence : F-2024-04-112
+Montant TTC : 342,60 €
+
+La facture est en pièce jointe. Nous restons à votre disposition pour toute question.
+
+Cordialement,
+Exemple Distribution"
+b07-003,Facture n° 2024-0387 – commande livrée,"Madame, Monsieur,
+
+Veuillez trouver en pièce jointe la facture de votre commande livrée le 28 mars.
+
+Montant : 1 240,00 € HT
+Référence : 2024-0387
+
+Nous vous remercions de votre confiance.
+
+Service Facturation"
+b07-004,Facture jointe – commande n° C-2024-88,"Bonjour,
+
+Comme convenu, vous trouverez ci-joint la facture de votre commande n° C-2024-88.
+
+Montant : 560,00 € TTC
+Règlement attendu sous 30 jours.
+
+Bien cordialement,
+Exemple Fournitures"
+b07-005,Facture fournisseur – mars,"Bonjour,
+
+Vous trouverez ci-joint la facture correspondant à la commande passée le 5 mars.
+
+Référence : FA-2024-03-045
+Montant TTC : 712,80 €
+
+Cordialement,
+Service Facturation"
+b07-006,Votre facture – commande n° 1187,"Bonjour,
+
+Veuillez trouver ci-joint la facture de votre commande n° 1187.
+
+Montant : 219,00 € HT, soit 262,80 € TTC.
+Échéance : 15 jours.
+
+Cordialement,
+Exemple Fournitures"
+b07-007,Facture relative à votre commande,"Madame, Monsieur,
+
+Nous vous adressons la facture relative à votre commande du 12 avril.
+
+Référence : F-2024-04-128
+Montant TTC : 1 458,00 €
+
+Document joint. Nous restons à votre écoute.
+
+Service Facturation"
+b07-008,Facture n° 2024-0421,"Bonjour,
+
+Veuillez trouver ci-joint la facture de votre commande.
+
+Montant : 96,40 € TTC
+Référence : 2024-0421
+
+Nous vous remercions de votre confiance.
+
+Cordialement,
+Exemple Distribution"
+b07-009,Facture fournisseur – avril,"Bonjour,
+
+La facture correspondant à votre commande d'avril est jointe à ce message.
+
+Référence : FA-2024-04-067
+Montant : 1 875,00 € HT
+
+Cordialement,
+Service Facturation"
+b07-010,Votre facture – commande n° 2034,"Bonjour,
+
+Veuillez trouver en pièce jointe la facture de votre commande n° 2034.
+
+Montant : 468,00 € TTC
+Échéance : 30 jours.
+
+Bien à vous,
+Exemple Fournitures"
+b07-011,Facture jointe – commande n° 2014-055,"Bonjour,
+
+Comme convenu, la facture de votre commande n° 2014-055 est jointe à ce message.
+
+Montant : 1 120,00 € HT
+Référence : 2014-055
+
+Service Facturation"
+b07-012,Facture fournisseur – commande livrée,"Bonjour,
+
+La commande a été livrée la semaine dernière. Vous trouverez ci-joint la facture correspondante.
+
+Montant : 730,50 € TTC
+Référence : F-2024-04-141
+
+Cordialement,
+Exemple Distribution"
+b07-013,Votre facture – commande n° 3021,"Madame, Monsieur,
+
+Veuillez trouver ci-joint la facture de votre commande n° 3021.
+
+Montant : 186,00 € HT
+Échéance : 30 jours à réception.
+
+Cordialement,
+Service Facturation"
+b07-014,Facture relative à la commande du 3 avril,"Bonjour,
+
+Veuillez trouver ci-joint la facture relative à votre commande du 3 avril.
+
+Référence : FA-2024-04-072
+Montant TTC : 924,00 €
+
+Service Facturation"
+b07-015,Facture n° 2024-0455,"Bonjour,
+
+La facture de votre commande est jointe à ce message.
+
+Montant : 615,60 € TTC
+Référence : 2024-0455
+
+Cordialement,
+Exemple Fournitures"
+b07-016,Facture fournisseur – commande n° 4412,"Bonjour,
+
+Vous trouverez en pièce jointe la facture de votre commande n° 4412.
+
+Montant : 2 340,00 € HT
+Échéance : 45 jours.
+
+Cordialement,
+Service Facturation"
+b07-017,Votre facture – commande n° 5510,"Bonjour,
+
+Veuillez trouver ci-joint la facture de votre commande n° 5510.
+
+Montant : 342,00 € TTC
+Référence : F-2024-04-158
+
+Exemple Distribution"
+b07-018,Facture relative à votre commande,"Bonjour,
+
+Comme convenu, veuillez trouver la facture relative à votre commande.
+
+Référence : FA-2024-04-083
+Montant : 1 512,00 € HT
+
+Service Facturation"
+b07-019,Facture n° 2024-0470,"Madame, Monsieur,
+
+Veuillez trouver ci-joint la facture de votre commande.
+
+Montant : 278,40 € TTC
+Référence : 2024-0470
+
+Cordialement,
+Exemple Fournitures"
+b07-020,Facture fournisseur – mai,"Bonjour,
+
+La facture correspondant à votre commande de mai est jointe.
+
+Référence : FA-2024-05-012
+Montant TTC : 1 080,00 €
+
+Cordialement,
+Service Facturation"
+b07-021,Votre facture – commande n° 6120,"Bonjour,
+
+Veuillez trouver en pièce jointe la facture de votre commande n° 6120.
+
+Montant : 430,80 € TTC
+Échéance : 30 jours.
+
+Bien à vous,
+Exemple Distribution"
+b07-022,Facture jointe – commande n° 6789,"Bonjour,
+
+La facture de votre commande n° 6789 est jointe à ce message.
+
+Montant : 985,00 € HT
+Référence : F-2024-05-024
+
+Service Facturation"
+b07-023,Facture fournisseur – commande livrée,"Bonjour,
+
+Votre commande a été livrée. Vous trouverez ci-joint la facture correspondante.
+
+Montant : 1 267,20 € TTC
+Référence : FA-2024-05-031
+
+Cordialement,
+Exemple Fournitures"
+b07-024,Votre facture – commande n° 7012,"Madame, Monsieur,
+
+Veuillez trouver ci-joint la facture de votre commande n° 7012.
+
+Montant : 156,00 € HT
+Échéance : 30 jours à réception.
+
+Cordialement,
+Service Facturation"
+b07-025,Facture relative à la commande du 6 mai,"Bonjour,
+
+Veuillez trouver ci-joint la facture relative à votre commande du 6 mai.
+
+Référence : FA-2024-05-039
+Montant TTC : 792,00 €
+
+Service Facturation"
+b07-026,Facture n° 2024-0512,"Bonjour,
+
+La facture de votre commande est jointe à ce message.
+
+Montant : 548,40 € TTC
+Référence : 2024-0512
+
+Cordialement,
+Exemple Distribution"
+b07-027,Facture fournisseur – commande n° 7889,"Bonjour,
+
+Vous trouverez en pièce jointe la facture de votre commande n° 7889.
+
+Montant : 1 950,00 € HT
+Échéance : 45 jours.
+
+Cordialement,
+Service Facturation"
+b07-028,Votre facture – commande n° 8012,"Bonjour,
+
+Veuillez trouver ci-joint la facture de votre commande n° 8012.
+
+Montant : 312,00 € TTC
+Référence : F-2024-05-047
+
+Exemple Fournitures"
+b07-029,Facture relative à votre commande,"Bonjour,
+
+Comme convenu, veuillez trouver la facture relative à votre commande.
+
+Référence : FA-2024-05-055
+Montant : 1 368,00 € HT
+
+Service Facturation"
+b07-030,Facture n° 2024-0538,"Madame, Monsieur,
+
+Veuillez trouver ci-joint la facture de votre commande.
+
+Montant : 246,00 € TTC
+Référence : 2024-0538
+
+Cordialement,
+Exemple Distribution"
+b07-031,Facture fournisseur – juin,"Bonjour,
+
+La facture correspondant à votre commande de juin est jointe.
+
+Référence : FA-2024-06-003
+Montant TTC : 1 116,00 €
+
+Cordialement,
+Service Facturation"
+b07-032,Votre facture – commande n° 9012,"Bonjour,
+
+Veuillez trouver en pièce jointe la facture de votre commande n° 9012.
+
+Montant : 384,00 € TTC
+Échéance : 30 jours.
+
+Bien à vous,
+Exemple Fournitures"
+b07-033,Facture jointe – commande n° 9345,"Bonjour,
+
+La facture de votre commande n° 9345 est jointe à ce message.
+
+Montant : 1 044,00 € HT
+Référence : F-2024-06-011
+
+Service Facturation"
+b07-034,Facture fournisseur – commande livrée,"Bonjour,
+
+Votre commande a été livrée. Vous trouverez ci-joint la facture correspondante.
+
+Montant : 876,00 € TTC
+Référence : FA-2024-06-019
+
+Cordialement,
+Exemple Distribution"
+b07-035,Votre facture – commande n° 9678,"Madame, Monsieur,
+
+Veuillez trouver ci-joint la facture de votre commande n° 9678.
+
+Montant : 228,00 € HT
+Échéance : 30 jours à réception.
+
+Cordialement,
+Service Facturation"
+b07-036,Facture relative à la commande du 10 juin,"Bonjour,
+
+Veuillez trouver ci-joint la facture relative à votre commande du 10 juin.
+
+Référence : FA-2024-06-028
+Montant TTC : 696,00 €
+
+Service Facturation"
+b07-037,Facture n° 2024-0621,"Bonjour,
+
+La facture de votre commande est jointe à ce message.
+
+Montant : 459,60 € TTC
+Référence : 2024-0621
+
+Cordialement,
+Exemple Fournitures"
+b07-038,Facture fournisseur – commande n° 10234,"Bonjour,
+
+Vous trouverez en pièce jointe la facture de votre commande n° 10234.
+
+Montant : 1 680,00 € HT
+Échéance : 45 jours.
+
+Cordialement,
+Service Facturation"
+b07-039,Votre facture – commande n° 10567,"Bonjour,
+
+Veuillez trouver ci-joint la facture de votre commande n° 10567.
+
+Montant : 264,00 € TTC
+Référence : F-2024-06-035
+
+Exemple Distribution"
+b07-040,Facture relative à votre commande,"Bonjour,
+
+Comme convenu, veuillez trouver la facture relative à votre commande.
+
+Référence : FA-2024-06-042
+Montant : 1 260,00 € HT
+
+Service Facturation"
+b08-001,Calendrier des congés 2025,"Bonjour à tous,
+
+Le calendrier des congés pour l'année 2025 est désormais disponible sur l'intranet, rubrique Ressources humaines.
+
+Nous vous invitons à consulter le document et à poser vos congés en respectant les règles de continuité de service.
+
+Cordialement,
+Le service des ressources humaines"
+b08-002,Nouvelle politique de télétravail,"Bonjour,
+
+À compter du 1er mai, la politique de télétravail évolue : deux jours par semaine sont désormais possibles, avec accord préalable du manager.
+
+Le document détaillé est disponible sur l'intranet : https://example-entreprise[.]tld/intranet/rh
+
+Cordialement,
+Service RH"
+b08-003,Jours fériés et ponts 2025,"Bonjour,
+
+Veuillez trouver ci-dessous le calendrier des jours fériés et des ponts pour l'année 2025.
+
+Le calendrier complet est disponible sur l'intranet, rubrique Ressources humaines.
+
+Bonne journée,
+Le service RH"
+b08-004,Mise à jour du règlement intérieur,"Bonjour à tous,
+
+Le règlement intérieur a été mis à jour pour préciser les modalités de réservation des salles de réunion.
+
+La nouvelle version est consultable sur l'intranet. Nous vous invitons à en prendre connaissance.
+
+Cordialement,
+Service RH"
+b08-005,Politique de congés – rappel,"Bonjour,
+
+Nous vous rappelons que les demandes de congés doivent être déposées au moins 15 jours avant la date de départ.
+
+Le formulaire est disponible sur l'intranet, rubrique Ressources humaines.
+
+Bonne journée,
+Le service des ressources humaines"
+b08-006,Calendrier des congés d'été,"Bonjour à tous,
+
+Le calendrier des congés d'été est affiché sur l'intranet. Merci de vérifier la continuité de service au sein de votre équipe.
+
+Cordialement,
+Service RH"
+b08-007,Nouvelle procédure de note de frais,"Bonjour,
+
+À compter du 1er juin, les notes de frais devront être transmises via l'outil dédié disponible sur l'intranet.
+
+Un guide est à votre disposition dans la rubrique Ressources humaines.
+
+Cordialement,
+Service RH"
+b08-008,Horaires d'été,"Bonjour à tous,
+
+Du 1er juillet au 31 août, les horaires d'été s'appliquent : arrivée entre 8h et 9h30, départ entre 16h et 17h30.
+
+Merci de votre compréhension.
+Service RH"
+b08-009,Politique de formation,"Bonjour,
+
+Le plan de formation 2025 est disponible sur l'intranet. Les demandes peuvent être déposées jusqu'au 30 juin.
+
+Cordialement,
+Le service des ressources humaines"
+b08-010,Jours de fermeture exceptionnelle,"Bonjour à tous,
+
+L'entreprise sera fermée le vendredi 15 août. Les équipes sont invitées à anticiper leurs échéances.
+
+Cordialement,
+Service RH"
+b08-011,Nouvelle politique de santé et sécurité,"Bonjour,
+
+Une nouvelle politique de santé et sécurité est entrée en vigueur. Elle est consultable sur l'intranet, rubrique Ressources humaines.
+
+Merci d'en prendre connaissance.
+Service RH"
+b08-012,Calendrier des congés – rappel,"Bonjour,
+
+Un rappel : les demandes de congés pour la période estivale doivent être déposées avant le 30 avril.
+
+Le formulaire est disponible sur l'intranet.
+
+Cordialement,
+Le service RH"
+b08-013,Mise à jour des avantages salariés,"Bonjour à tous,
+
+Le catalogue des avantages salariés a été mis à jour. Vous le retrouverez sur l'intranet, rubrique Ressources humaines.
+
+Bonne journée,
+Service RH"
+b08-014,Politique de mobilité interne,"Bonjour,
+
+La politique de mobilité interne a été mise à jour. Le document est disponible sur l'intranet.
+
+Cordialement,
+Le service des ressources humaines"
+b08-015,Horaires des fêtes de fin d'année,"Bonjour à tous,
+
+Pendant les fêtes, les horaires seront aménagés. Le détail est disponible sur l'intranet.
+
+Service RH"
+b08-016,Nouvelle procédure d'onboarding,"Bonjour,
+
+La procédure d'accueil des nouveaux collaborateurs a été mise à jour. Elle est consultable sur l'intranet.
+
+Cordialement,
+Service RH"
+b08-017,Calendrier des congés 2026,"Bonjour à tous,
+
+Le calendrier prévisionnel des congés 2026 est en ligne sur l'intranet.
+
+Merci de votre attention.
+Service RH"
+b08-018,Politique de télétravail – rappel,"Bonjour,
+
+Nous vous rappelons que la politique de télétravail prévoit deux jours par semaine, avec accord préalable du manager.
+
+Le document est disponible sur l'intranet.
+
+Cordialement,
+Service RH"
+b08-019,Jours fériés – rappel,"Bonjour à tous,
+
+Un rappel des jours fériés du semestre est disponible sur l'intranet, rubrique Ressources humaines.
+
+Bonne journée,
+Service RH"
+b08-020,Nouveau guide des congés,"Bonjour,
+
+Un guide pratique des congés a été publié sur l'intranet. Il répond aux questions les plus fréquentes.
+
+Cordialement,
+Le service des ressources humaines"
+b08-021,Politique de remboursement des frais,"Bonjour,
+
+La politique de remboursement des frais professionnels a été mise à jour. Merci de la consulter sur l'intranet.
+
+Service RH"
+b08-022,Horaires d'été – rappel,"Bonjour à tous,
+
+Les horaires d'été sont applicables jusqu'au 31 août. Merci de vérifier votre planning.
+
+Cordialement,
+Service RH"
+b08-023,Nouvelle politique de diversité et inclusion,"Bonjour,
+
+La politique de diversité et inclusion a été publiée sur l'intranet. Nous vous invitons à en prendre connaissance.
+
+Service RH"
+b08-024,Calendrier des congés – hiver,"Bonjour à tous,
+
+Le calendrier des congés d'hiver est affiché sur l'intranet. Merci de vérifier la continuité de service.
+
+Cordialement,
+Service RH"
+b08-025,Mise à jour du guide du salarié,"Bonjour,
+
+Le guide du salarié a été mis à jour. La nouvelle version est disponible sur l'intranet.
+
+Service RH"
+b08-026,Politique de formation – rappel,"Bonjour,
+
+Un rappel : les demandes de formation doivent être déposées avant le 30 juin.
+
+Le formulaire est disponible sur l'intranet.
+
+Cordialement,
+Le service des ressources humaines"
+b08-027,Jours de fermeture – fin d'année,"Bonjour à tous,
+
+L'entreprise sera fermée du 24 décembre au 1er janvier inclus. Merci d'anticiper vos échéances.
+
+Service RH"
+b08-028,Nouvelle procédure de réservation de salle,"Bonjour,
+
+La réservation des salles de réunion se fait désormais via l'outil disponible sur l'intranet.
+
+Cordialement,
+Service RH"
+b08-029,Politique de congés – mise à jour,"Bonjour,
+
+La politique de congés a été mise à jour pour préciser les règles de report. Le document est sur l'intranet.
+
+Service RH"
+b08-030,Horaires d'hiver,"Bonjour à tous,
+
+Du 1er novembre au 31 mars, les horaires d'hiver s'appliquent. Le détail est disponible sur l'intranet.
+
+Cordialement,
+Service RH"
+b08-031,Nouvelle politique de télétravail – rappel,"Bonjour,
+
+Un rappel : les demandes de télétravail doivent être déposées via l'outil dédié sur l'intranet.
+
+Service RH"
+b08-032,Calendrier des congés – printemps,"Bonjour à tous,
+
+Le calendrier des congés de printemps est affiché sur l'intranet. Merci de vérifier votre planning.
+
+Cordialement,
+Service RH"
+b08-033,Mise à jour des procédures RH,"Bonjour,
+
+Plusieurs procédures RH ont été mises à jour. Elles sont consultables sur l'intranet, rubrique Ressources humaines.
+
+Service RH"
+b08-034,Politique de remboursement – rappel,"Bonjour,
+
+Un rappel : les notes de frais doivent être transmises via l'outil dédié.
+
+Cordialement,
+Service RH"
+b08-035,Jours fériés – second semestre,"Bonjour à tous,
+
+Le calendrier des jours fériés du second semestre est disponible sur l'intranet.
+
+Service RH"
+b08-036,Nouveau guide du manager,"Bonjour,
+
+Un guide à destination des managers a été publié sur l'intranet. Il regroupe les bonnes pratiques et les procédures internes.
+
+Cordialement,
+Le service des ressources humaines"
+b08-037,Politique de mobilité – rappel,"Bonjour,
+
+La politique de mobilité interne est disponible sur l'intranet. Les demandes peuvent être déposées jusqu'au 30 septembre.
+
+Service RH"
+b08-038,Horaires aménagés – rentrée,"Bonjour à tous,
+
+À partir du 1er septembre, les horaires aménagés de rentrée s'appliquent. Le détail est disponible sur l'intranet.
+
+Cordialement,
+Service RH"
+b08-039,Mise à jour de la politique de santé,"Bonjour,
+
+La politique de santé et sécurité a été mise à jour. Merci de la consulter sur l'intranet.
+
+Service RH"
+b08-040,Calendrier des congés – rappel,"Bonjour à tous,
+
+Un rappel : les demandes de congés pour la période de fin d'année doivent être déposées avant le 15 novembre.
+
+Le formulaire est disponible sur l'intranet.
+
+Cordialement,
+Le service RH"
+b09-001,Nouvelle saison disponible,"Bonjour,
+
+La nouvelle saison de votre série préférée est désormais disponible sur Exemple Streaming.
+
+Regarder maintenant : https://example-streaming[.]tld/series
+
+Bon visionnage !
+L'équipe Exemple Streaming"
+b09-002,Une nouvelle saison vous attend,"Bonjour,
+
+La saison 3 de votre série est disponible dès aujourd'hui.
+
+Accéder à la série : https://example-streaming[.]tld/series
+
+Bonne découverte,
+L'équipe Exemple Streaming"
+b09-003,Nouveautés – nouvelle saison en ligne,"Bonjour,
+
+La nouvelle saison est en ligne. Retrouvez tous les épisodes sur votre espace.
+
+Lien : https://example-streaming[.]tld/series
+
+Bonne journée,
+Exemple Streaming"
+b09-004,Votre série revient pour une nouvelle saison,"Bonjour,
+
+La nouvelle saison de votre série est disponible. Vous pouvez reprendre là où vous vous êtes arrêté.
+
+Accéder : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-005,Saison 2 disponible,"Bonjour,
+
+La saison 2 est désormais disponible sur Exemple Streaming.
+
+Lien : https://example-streaming[.]tld/series
+
+Bon visionnage !
+L'équipe Exemple Streaming"
+b09-006,Nouvelle saison – à voir dès maintenant,"Bonjour,
+
+La nouvelle saison est disponible. Retrouvez les épisodes inédits dans votre espace.
+
+Lien : https://example-streaming[.]tld/series
+
+Bonne découverte,
+Exemple Streaming"
+b09-007,Votre série préférée est de retour,"Bonjour,
+
+La nouvelle saison de votre série préférée est disponible dès aujourd'hui.
+
+Accéder à la série : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-008,Nouveautés du mois,"Bonjour,
+
+Ce mois-ci, découvrez la nouvelle saison de votre série, ainsi que plusieurs documentaires.
+
+Lien : https://example-streaming[.]tld/series
+
+Bon visionnage,
+Exemple Streaming"
+b09-009,Nouvelle saison disponible – bon visionnage,"Bonjour,
+
+La nouvelle saison est en ligne. Retrouvez tous les épisodes dans votre espace.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-010,Une nouvelle saison à découvrir,"Bonjour,
+
+La nouvelle saison de votre série est disponible sur Exemple Streaming.
+
+Accéder : https://example-streaming[.]tld/series
+
+Bonne découverte,
+L'équipe Exemple Streaming"
+b09-011,Nouveautés – saison 4 disponible,"Bonjour,
+
+La saison 4 est désormais disponible.
+
+Lien : https://example-streaming[.]tld/series
+
+Bon visionnage,
+Exemple Streaming"
+b09-012,Votre série revient,"Bonjour,
+
+La nouvelle saison de votre série est disponible. Retrouvez les épisodes inédits.
+
+Accéder : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-013,Nouvelle saison en ligne,"Bonjour,
+
+La nouvelle saison est disponible. Bon visionnage !
+
+Lien : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-014,Saison 5 disponible,"Bonjour,
+
+La saison 5 est en ligne. Retrouvez tous les épisodes dans votre espace.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-015,Nouvelle saison à voir,"Bonjour,
+
+La nouvelle saison est disponible sur Exemple Streaming.
+
+Accéder : https://example-streaming[.]tld/series
+
+Bonne découverte,
+L'équipe Exemple Streaming"
+b09-017,Nouveautés – nouvelle saison,"Bonjour,
+
+La nouvelle saison de votre série est disponible dès aujourd'hui.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-018,Saison 6 disponible,"Bonjour,
+
+La saison 6 est en ligne. Retrouvez tous les épisodes dans votre espace.
+
+Lien : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-019,Nouvelle saison – bon visionnage,"Bonjour,
+
+La nouvelle saison est disponible. Retrouvez les épisodes inédits.
+
+Accéder : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-020,Votre série revient pour une nouvelle saison,"Bonjour,
+
+La nouvelle saison est disponible dès aujourd'hui.
+
+Lien : https://example-streaming[.]tld/series
+
+Bonne découverte,
+Exemple Streaming"
+b09-021,Nouveautés – saison 7 disponible,"Bonjour,
+
+La saison 7 est en ligne. Bon visionnage !
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-022,Nouvelle saison à découvrir,"Bonjour,
+
+La nouvelle saison est disponible. Retrouvez les épisodes dans votre espace.
+
+Lien : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-023,Saison 8 disponible,"Bonjour,
+
+La saison 8 est en ligne.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-024,Votre série préférée est de retour,"Bonjour,
+
+La nouvelle saison est disponible. Bon visionnage !
+
+Accéder : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-025,Nouveautés – nouvelle saison en ligne,"Bonjour,
+
+La nouvelle saison est disponible dès aujourd'hui.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-026,Saison 9 disponible,"Bonjour,
+
+La saison 9 est en ligne. Retrouvez tous les épisodes.
+
+Lien : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-027,Nouvelle saison – à voir dès maintenant,"Bonjour,
+
+La nouvelle saison est disponible. Bon visionnage !
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-028,Votre série revient,"Bonjour,
+
+La nouvelle saison est disponible. Retrouvez les épisodes inédits.
+
+Accéder : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-030,Saison 10 disponible,"Bonjour,
+
+La saison 10 est en ligne.
+
+Lien : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-031,Nouveautés – nouvelle saison,"Bonjour,
+
+La nouvelle saison de votre série est disponible.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-033,Saison 11 disponible,"Bonjour,
+
+La saison 11 est en ligne. Retrouvez tous les épisodes.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-034,Votre série préférée revient,"Bonjour,
+
+La nouvelle saison est disponible dès aujourd'hui.
+
+Accéder : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-036,Saison 12 disponible,"Bonjour,
+
+La saison 12 est en ligne.
+
+Lien : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-037,Nouvelle saison – bon visionnage,"Bonjour,
+
+La nouvelle saison est disponible. Retrouvez les épisodes inédits.
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b09-038,Votre série revient pour une nouvelle saison,"Bonjour,
+
+La nouvelle saison est disponible.
+
+Lien : https://example-streaming[.]tld/series
+
+Exemple Streaming"
+b09-039,Nouveautés – saison 13 disponible,"Bonjour,
+
+La saison 13 est en ligne. Bon visionnage !
+
+Lien : https://example-streaming[.]tld/series
+
+L'équipe Exemple Streaming"
+b10-001,Confirmation de reprogrammation de livraison,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au jeudi 17 avril, entre 9h et 12h.
+
+Référence : LIV-2024-0417
+Lien de suivi : https://example-livraison[.]tld/suivi/LIV-2024-0417
+
+Merci de votre compréhension.
+Service Livraison"
+b10-002,Votre nouvelle date de livraison est confirmée,"Bonjour,
+
+La livraison a été reprogrammée au vendredi 18 avril après-midi, à votre demande.
+
+Référence : LIV-2024-0418
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0418
+
+Cordialement,
+Service Client"
+b10-003,Reprogrammation confirmée,"Bonjour,
+
+Votre livraison est confirmée pour le lundi 21 avril entre 14h et 17h.
+
+Référence : LIV-2024-0421
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0421
+
+Bonne journée,
+Service Livraison"
+b10-004,Livraison reprogrammée – confirmation,"Bonjour,
+
+Nous confirmons la nouvelle date de livraison : mardi 22 avril, entre 10h et 13h.
+
+Référence : LIV-2024-0422
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0422
+
+Cordialement,
+Service Client"
+b10-005,Votre livraison a été reprogrammée,"Bonjour,
+
+La livraison a été reprogrammée au mercredi 23 avril, entre 9h et 12h, à votre demande.
+
+Référence : LIV-2024-0423
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0423
+
+Service Livraison"
+b10-006,Confirmation de la nouvelle date de livraison,"Bonjour,
+
+Votre livraison est reprogrammée au jeudi 24 avril après-midi.
+
+Référence : LIV-2024-0424
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0424
+
+Cordialement,
+Service Client"
+b10-007,Reprogrammation de livraison confirmée,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au vendredi 25 avril, entre 8h et 11h.
+
+Référence : LIV-2024-0425
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0425
+
+Bonne journée,
+Service Livraison"
+b10-008,Nouvelle date de livraison confirmée,"Bonjour,
+
+La livraison est confirmée pour le lundi 28 avril entre 13h et 16h.
+
+Référence : LIV-2024-0428
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0428
+
+Cordialement,
+Service Client"
+b10-009,Livraison reprogrammée,"Bonjour,
+
+Votre livraison a été reprogrammée au mardi 29 avril, entre 9h et 12h.
+
+Référence : LIV-2024-0429
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0429
+
+Service Livraison"
+b10-010,Confirmation de reprogrammation,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au mercredi 30 avril après-midi.
+
+Référence : LIV-2024-0430
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0430
+
+Cordialement,
+Service Client"
+b10-011,Votre livraison est confirmée,"Bonjour,
+
+La livraison est confirmée pour le jeudi 2 mai entre 10h et 13h.
+
+Référence : LIV-2024-0502
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0502
+
+Service Livraison"
+b10-012,Reprogrammation confirmée,"Bonjour,
+
+Votre livraison est reprogrammée au vendredi 3 mai, entre 9h et 12h.
+
+Référence : LIV-2024-0503
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0503
+
+Bonne journée,
+Service Client"
+b10-013,Nouvelle date de livraison,"Bonjour,
+
+La livraison a été reprogrammée au lundi 6 mai après-midi, à votre demande.
+
+Référence : LIV-2024-0506
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0506
+
+Service Livraison"
+b10-014,Confirmation de livraison reprogrammée,"Bonjour,
+
+Nous confirmons la nouvelle date de livraison : mardi 7 mai, entre 14h et 17h.
+
+Référence : LIV-2024-0507
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0507
+
+Cordialement,
+Service Client"
+b10-015,Votre livraison a été reprogrammée,"Bonjour,
+
+La livraison est reprogrammée au mercredi 8 mai, entre 9h et 12h.
+
+Référence : LIV-2024-0508
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0508
+
+Service Livraison"
+b10-016,Reprogrammation de livraison confirmée,"Bonjour,
+
+Votre livraison est confirmée pour le jeudi 9 mai après-midi.
+
+Référence : LIV-2024-0509
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0509
+
+Cordialement,
+Service Client"
+b10-017,Nouvelle livraison confirmée,"Bonjour,
+
+La livraison est reprogrammée au vendredi 10 mai, entre 8h et 11h.
+
+Référence : LIV-2024-0510
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0510
+
+Service Livraison"
+b10-018,Confirmation de reprogrammation,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au lundi 13 mai, entre 13h et 16h.
+
+Référence : LIV-2024-0513
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0513
+
+Cordialement,
+Service Client"
+b10-019,Livraison reprogrammée,"Bonjour,
+
+Votre livraison est reprogrammée au mardi 14 mai, entre 9h et 12h.
+
+Référence : LIV-2024-0514
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0514
+
+Service Livraison"
+b10-020,Votre nouvelle date de livraison,"Bonjour,
+
+La livraison est confirmée pour le mercredi 15 mai après-midi.
+
+Référence : LIV-2024-0515
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0515
+
+Cordialement,
+Service Client"
+b10-021,Reprogrammation confirmée,"Bonjour,
+
+Votre livraison est reprogrammée au jeudi 16 mai, entre 10h et 13h.
+
+Référence : LIV-2024-0516
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0516
+
+Service Livraison"
+b10-022,Confirmation de la reprogrammation,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au vendredi 17 mai, entre 9h et 12h.
+
+Référence : LIV-2024-0517
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0517
+
+Cordialement,
+Service Client"
+b10-023,Nouvelle date de livraison confirmée,"Bonjour,
+
+La livraison est confirmée pour le lundi 20 mai après-midi.
+
+Référence : LIV-2024-0520
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0520
+
+Service Livraison"
+b10-024,Livraison reprogrammée – confirmation,"Bonjour,
+
+Votre livraison est reprogrammée au mardi 21 mai, entre 14h et 17h.
+
+Référence : LIV-2024-0521
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0521
+
+Cordialement,
+Service Client"
+b10-025,Confirmation de livraison,"Bonjour,
+
+La livraison est confirmée pour le mercredi 22 mai, entre 9h et 12h.
+
+Référence : LIV-2024-0522
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0522
+
+Service Livraison"
+b10-026,Reprogrammation de livraison,"Bonjour,
+
+Votre livraison est reprogrammée au jeudi 23 mai après-midi.
+
+Référence : LIV-2024-0523
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0523
+
+Cordialement,
+Service Client"
+b10-027,Votre livraison est reprogrammée,"Bonjour,
+
+La livraison est confirmée pour le vendredi 24 mai, entre 8h et 11h.
+
+Référence : LIV-2024-0524
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0524
+
+Service Livraison"
+b10-028,Confirmation de reprogrammation,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au lundi 27 mai, entre 13h et 16h.
+
+Référence : LIV-2024-0527
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0527
+
+Cordialement,
+Service Client"
+b10-029,Nouvelle livraison confirmée,"Bonjour,
+
+Votre livraison est reprogrammée au mardi 28 mai, entre 9h et 12h.
+
+Référence : LIV-2024-0528
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0528
+
+Service Livraison"
+b10-030,Livraison reprogrammée,"Bonjour,
+
+La livraison est confirmée pour le mercredi 29 mai après-midi.
+
+Référence : LIV-2024-0529
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0529
+
+Cordialement,
+Service Client"
+b10-031,Reprogrammation confirmée,"Bonjour,
+
+Votre livraison est reprogrammée au jeudi 30 mai, entre 10h et 13h.
+
+Référence : LIV-2024-0530
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0530
+
+Service Livraison"
+b10-032,Confirmation de la nouvelle date,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au vendredi 31 mai, entre 9h et 12h.
+
+Référence : LIV-2024-0531
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0531
+
+Cordialement,
+Service Client"
+b10-033,Votre livraison est confirmée,"Bonjour,
+
+La livraison est confirmée pour le lundi 3 juin après-midi.
+
+Référence : LIV-2024-0603
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0603
+
+Service Livraison"
+b10-034,Livraison reprogrammée – confirmation,"Bonjour,
+
+Votre livraison est reprogrammée au mardi 4 juin, entre 14h et 17h.
+
+Référence : LIV-2024-0604
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0604
+
+Cordialement,
+Service Client"
+b10-035,Confirmation de reprogrammation,"Bonjour,
+
+La livraison est confirmée pour le mercredi 5 juin, entre 9h et 12h.
+
+Référence : LIV-2024-0605
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0605
+
+Service Livraison"
+b10-036,Reprogrammation de livraison,"Bonjour,
+
+Votre livraison est reprogrammée au jeudi 6 juin après-midi.
+
+Référence : LIV-2024-0606
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0606
+
+Cordialement,
+Service Client"
+b10-037,Nouvelle date de livraison,"Bonjour,
+
+La livraison est confirmée pour le vendredi 7 juin, entre 8h et 11h.
+
+Référence : LIV-2024-0607
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0607
+
+Service Livraison"
+b10-038,Confirmation de livraison reprogrammée,"Bonjour,
+
+Nous confirmons la reprogrammation de votre livraison au lundi 10 juin, entre 13h et 16h.
+
+Référence : LIV-2024-0610
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0610
+
+Cordialement,
+Service Client"
+b10-039,Votre livraison a été reprogrammée,"Bonjour,
+
+Votre livraison est reprogrammée au mardi 11 juin, entre 9h et 12h.
+
+Référence : LIV-2024-0611
+Lien : https://example-livraison[.]tld/suivi/LIV-2024-0611
+
+Service Livraison"
+b10-040,Reprogrammation confirmée,"Bonjour,
+
+La livraison est confirmée pour le mercredi 12 juin après-midi.
+
+Référence : LIV-2024-0612
+Suivi : https://example-livraison[.]tld/suivi/LIV-2024-0612
+
+Cordialement,
+Service Client"
+b11-001,Confirmation de rendez-vous,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le mardi 22 avril à 10h30, au guichet 3 de nos bureaux.
+
+Référence : RDV-2024-0422
+Lien : https://example-administration[.]tld/rendez-vous
+
+Merci de vous munir d'une pièce d'identité.
+
+Cordialement,
+Service des rendez-vous"
+b11-002,Votre rendez-vous est confirmé,"Bonjour,
+
+Votre rendez-vous est confirmé pour le jeudi 24 avril à 14h00.
+
+Référence : RDV-2024-0424
+Lien : https://example-administration[.]tld/rendez-vous
+
+Merci de vous présenter 5 minutes avant l'heure.
+
+Cordialement,
+Service Accueil"
+b11-003,Confirmation de rendez-vous – préfecture,"Bonjour,
+
+Votre rendez-vous est confirmé le lundi 28 avril à 9h15.
+
+Référence : RDV-2024-0428
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-004,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du mardi 29 avril à 11h00.
+
+Référence : RDV-2024-0429
+Lien : https://example-administration[.]tld/rendez-vous
+
+Merci de vous munir des documents demandés.
+
+Service Accueil"
+b11-005,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le mercredi 30 avril à 15h30.
+
+Référence : RDV-2024-0430
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-006,Votre rendez-vous est fixé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le jeudi 2 mai à 9h00.
+
+Référence : RDV-2024-0502
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-007,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le vendredi 3 mai à 10h45.
+
+Référence : RDV-2024-0503
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-008,Rendez-vous confirmé – mairie,"Bonjour,
+
+Nous confirmons votre rendez-vous du lundi 6 mai à 14h15.
+
+Référence : RDV-2024-0506
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-009,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le mardi 7 mai à 11h30.
+
+Référence : RDV-2024-0507
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-010,Votre rendez-vous est confirmé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le mercredi 8 mai à 9h45.
+
+Référence : RDV-2024-0508
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-011,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le jeudi 9 mai à 15h00.
+
+Référence : RDV-2024-0509
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-012,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du vendredi 10 mai à 10h00.
+
+Référence : RDV-2024-0510
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-013,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le lundi 13 mai à 14h30.
+
+Référence : RDV-2024-0513
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-014,Votre rendez-vous est fixé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le mardi 14 mai à 9h30.
+
+Référence : RDV-2024-0514
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-015,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le mercredi 15 mai à 11h15.
+
+Référence : RDV-2024-0515
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-016,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du jeudi 16 mai à 15h45.
+
+Référence : RDV-2024-0516
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-017,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le vendredi 17 mai à 9h00.
+
+Référence : RDV-2024-0517
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-018,Votre rendez-vous est confirmé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le lundi 20 mai à 14h00.
+
+Référence : RDV-2024-0520
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-019,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le mardi 21 mai à 10h30.
+
+Référence : RDV-2024-0521
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-020,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du mercredi 22 mai à 11h00.
+
+Référence : RDV-2024-0522
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-021,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le jeudi 23 mai à 15h15.
+
+Référence : RDV-2024-0523
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-022,Votre rendez-vous est fixé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le vendredi 24 mai à 9h15.
+
+Référence : RDV-2024-0524
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-023,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le lundi 27 mai à 14h45.
+
+Référence : RDV-2024-0527
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-024,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du mardi 28 mai à 10h00.
+
+Référence : RDV-2024-0528
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-025,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le mercredi 29 mai à 11h30.
+
+Référence : RDV-2024-0529
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-026,Votre rendez-vous est confirmé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le jeudi 30 mai à 15h00.
+
+Référence : RDV-2024-0530
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-027,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le vendredi 31 mai à 9h30.
+
+Référence : RDV-2024-0531
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-028,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du lundi 3 juin à 14h15.
+
+Référence : RDV-2024-0603
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-029,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le mardi 4 juin à 10h45.
+
+Référence : RDV-2024-0604
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-030,Votre rendez-vous est fixé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le mercredi 5 juin à 11h15.
+
+Référence : RDV-2024-0605
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-031,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le jeudi 6 juin à 15h30.
+
+Référence : RDV-2024-0606
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-032,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du vendredi 7 juin à 9h00.
+
+Référence : RDV-2024-0607
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-033,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le lundi 10 juin à 14h00.
+
+Référence : RDV-2024-0610
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-034,Votre rendez-vous est confirmé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le mardi 11 juin à 10h30.
+
+Référence : RDV-2024-0611
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-035,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le mercredi 12 juin à 11h00.
+
+Référence : RDV-2024-0612
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-036,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du jeudi 13 juin à 15h15.
+
+Référence : RDV-2024-0613
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-037,Confirmation de votre rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé pour le vendredi 14 juin à 9h15.
+
+Référence : RDV-2024-0614
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-038,Votre rendez-vous est fixé,"Bonjour,
+
+Nous vous confirmons votre rendez-vous le lundi 17 juin à 14h45.
+
+Référence : RDV-2024-0617
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b11-039,Confirmation de rendez-vous,"Bonjour,
+
+Votre rendez-vous est confirmé le mardi 18 juin à 10h00.
+
+Référence : RDV-2024-0618
+Lien : https://example-administration[.]tld/rendez-vous
+
+Cordialement,
+Service des rendez-vous"
+b11-040,Rendez-vous confirmé,"Bonjour,
+
+Nous confirmons votre rendez-vous du mercredi 19 juin à 11h30.
+
+Référence : RDV-2024-0619
+Lien : https://example-administration[.]tld/rendez-vous
+
+Service Accueil"
+b12-001,Reçu de paiement par carte,"Bonjour,
+
+Nous vous confirmons le paiement de votre achat par carte bancaire.
+
+Montant : 24,90 €
+Date : 12 avril
+Référence : CB-2024-0412-001
+
+Ce reçu est conservé dans votre espace client : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-002,Votre reçu de paiement,"Bonjour,
+
+Votre paiement a bien été enregistré.
+
+Montant : 57,30 €
+Date : 14 avril
+Référence : CB-2024-0414-002
+
+Reçu disponible : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-003,Confirmation de paiement,"Bonjour,
+
+Nous confirmons votre paiement par carte.
+
+Montant : 129,00 €
+Date : 15 avril
+Référence : CB-2024-0415-003
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-004,Reçu de votre achat,"Bonjour,
+
+Votre paiement a été accepté.
+
+Montant : 18,50 €
+Date : 16 avril
+Référence : CB-2024-0416-004
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-005,Paiement confirmé,"Bonjour,
+
+Nous vous confirmons le paiement de votre commande.
+
+Montant : 89,90 €
+Date : 17 avril
+Référence : CB-2024-0417-005
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-006,Votre reçu de paiement,"Bonjour,
+
+Votre paiement a bien été pris en compte.
+
+Montant : 42,00 €
+Date : 18 avril
+Référence : CB-2024-0418-006
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-007,Reçu de paiement par carte,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 75,60 €
+Date : 19 avril
+Référence : CB-2024-0419-007
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-008,Confirmation d'achat,"Bonjour,
+
+Votre achat a bien été enregistré.
+
+Montant : 33,90 €
+Date : 20 avril
+Référence : CB-2024-0420-008
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-009,Votre reçu,"Bonjour,
+
+Nous confirmons le paiement de votre achat.
+
+Montant : 112,50 €
+Date : 21 avril
+Référence : CB-2024-0421-009
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-010,Reçu de paiement,"Bonjour,
+
+Votre paiement par carte a été accepté.
+
+Montant : 49,00 €
+Date : 22 avril
+Référence : CB-2024-0422-010
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-011,Confirmation de paiement,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 22,80 €
+Date : 23 avril
+Référence : CB-2024-0423-011
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-012,Reçu de votre commande,"Bonjour,
+
+Votre paiement a bien été enregistré.
+
+Montant : 64,20 €
+Date : 24 avril
+Référence : CB-2024-0424-012
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-013,Paiement confirmé,"Bonjour,
+
+Nous vous confirmons le paiement de votre achat.
+
+Montant : 39,90 €
+Date : 25 avril
+Référence : CB-2024-0425-013
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-014,Votre reçu de paiement,"Bonjour,
+
+Votre paiement a été accepté.
+
+Montant : 87,00 €
+Date : 26 avril
+Référence : CB-2024-0426-014
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-015,Reçu de paiement par carte,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 14,90 €
+Date : 27 avril
+Référence : CB-2024-0427-015
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-016,Confirmation d'achat,"Bonjour,
+
+Votre achat a bien été enregistré.
+
+Montant : 54,00 €
+Date : 28 avril
+Référence : CB-2024-0428-016
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-017,Votre reçu,"Bonjour,
+
+Nous confirmons le paiement de votre achat.
+
+Montant : 96,75 €
+Date : 29 avril
+Référence : CB-2024-0429-017
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-018,Reçu de paiement,"Bonjour,
+
+Votre paiement par carte a été accepté.
+
+Montant : 28,40 €
+Date : 30 avril
+Référence : CB-2024-0430-018
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-019,Confirmation de paiement,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 71,10 €
+Date : 2 mai
+Référence : CB-2024-0502-019
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-020,Reçu de votre achat,"Bonjour,
+
+Votre paiement a bien été enregistré.
+
+Montant : 45,30 €
+Date : 3 mai
+Référence : CB-2024-0503-020
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-021,Paiement confirmé,"Bonjour,
+
+Nous vous confirmons le paiement de votre commande.
+
+Montant : 132,00 €
+Date : 4 mai
+Référence : CB-2024-0504-021
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-022,Votre reçu de paiement,"Bonjour,
+
+Votre paiement a été accepté.
+
+Montant : 19,90 €
+Date : 5 mai
+Référence : CB-2024-0505-022
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-023,Reçu de paiement par carte,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 67,80 €
+Date : 6 mai
+Référence : CB-2024-0506-023
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-024,Confirmation d'achat,"Bonjour,
+
+Votre achat a bien été enregistré.
+
+Montant : 35,50 €
+Date : 7 mai
+Référence : CB-2024-0507-024
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-025,Votre reçu,"Bonjour,
+
+Nous confirmons le paiement de votre achat.
+
+Montant : 81,20 €
+Date : 8 mai
+Référence : CB-2024-0508-025
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-026,Reçu de paiement,"Bonjour,
+
+Votre paiement par carte a été accepté.
+
+Montant : 25,00 €
+Date : 9 mai
+Référence : CB-2024-0509-026
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-027,Confirmation de paiement,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 58,90 €
+Date : 10 mai
+Référence : CB-2024-0510-027
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-028,Reçu de votre commande,"Bonjour,
+
+Votre paiement a bien été enregistré.
+
+Montant : 43,70 €
+Date : 11 mai
+Référence : CB-2024-0511-028
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-029,Paiement confirmé,"Bonjour,
+
+Nous vous confirmons le paiement de votre achat.
+
+Montant : 99,00 €
+Date : 12 mai
+Référence : CB-2024-0512-029
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-030,Votre reçu de paiement,"Bonjour,
+
+Votre paiement a été accepté.
+
+Montant : 16,50 €
+Date : 13 mai
+Référence : CB-2024-0513-030
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-031,Reçu de paiement par carte,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 73,40 €
+Date : 14 mai
+Référence : CB-2024-0514-031
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-032,Confirmation d'achat,"Bonjour,
+
+Votre achat a bien été enregistré.
+
+Montant : 38,20 €
+Date : 15 mai
+Référence : CB-2024-0515-032
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-033,Votre reçu,"Bonjour,
+
+Nous confirmons le paiement de votre achat.
+
+Montant : 61,80 €
+Date : 16 mai
+Référence : CB-2024-0516-033
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-034,Reçu de paiement,"Bonjour,
+
+Votre paiement par carte a été accepté.
+
+Montant : 27,60 €
+Date : 17 mai
+Référence : CB-2024-0517-034
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-035,Confirmation de paiement,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 85,00 €
+Date : 18 mai
+Référence : CB-2024-0518-035
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-036,Reçu de votre achat,"Bonjour,
+
+Votre paiement a bien été enregistré.
+
+Montant : 47,90 €
+Date : 19 mai
+Référence : CB-2024-0519-036
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-037,Paiement confirmé,"Bonjour,
+
+Nous vous confirmons le paiement de votre commande.
+
+Montant : 104,00 €
+Date : 20 mai
+Référence : CB-2024-0520-037
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-038,Votre reçu de paiement,"Bonjour,
+
+Votre paiement a été accepté.
+
+Montant : 21,90 €
+Date : 21 mai
+Référence : CB-2024-0521-038
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b12-039,Reçu de paiement par carte,"Bonjour,
+
+Nous confirmons votre paiement.
+
+Montant : 59,30 €
+Date : 22 mai
+Référence : CB-2024-0522-039
+
+Lien : https://example-boutique[.]tld/account
+
+Cordialement,
+Service Client"
+b12-040,Confirmation d'achat,"Bonjour,
+
+Votre achat a bien été enregistré.
+
+Montant : 36,80 €
+Date : 23 mai
+Référence : CB-2024-0523-040
+
+Reçu : https://example-boutique[.]tld/account
+
+Bonne journée,
+Service Client"
+b13-001,Document partagé pour la réunion de demain,"Bonjour,
+
+Je t'ai partagé le document de préparation pour la réunion de demain.
+
+Lien : https://example-cloud[.]tld/document/reunion
+
+N'hésite pas à me dire si tu as des remarques avant ce soir.
+
+À demain,
+Camille"
+b13-002,Document pour la réunion du 15,"Bonjour,
+
+Voici le lien vers le document pour la réunion du 15 :
+
+https://example-cloud[.]tld/document/reunion-15
+
+Peux-tu le relire avant vendredi ?
+
+Merci,
+Alex"
+b13-003,Compte rendu de réunion,"Bonjour,
+
+Le compte rendu de la réunion de lundi est disponible ici :
+
+https://example-cloud[.]tld/document/cr
+
+Dis-moi si tu veux ajouter quelque chose.
+
+Bonne journée,
+Sarah"
+b13-004,Document de travail,"Bonjour,
+
+Je te partage le document de travail pour la réunion de jeudi.
+
+Lien : https://example-cloud[.]tld/document/travail
+
+Merci de me faire un retour avant mercredi midi.
+
+Camille"
+b13-005,Ordre du jour de la réunion,"Bonjour,
+
+Voici l'ordre du jour de la réunion de demain :
+
+https://example-cloud[.]tld/document/ordre-du-jour
+
+À demain,
+Thomas"
+b13-006,Présentation pour la réunion,"Bonjour,
+
+La présentation pour la réunion de vendredi est en ligne ici :
+
+https://example-cloud[.]tld/document/presentation
+
+Peux-tu vérifier les chiffres de la partie 2 ?
+
+Merci,
+Julie"
+b13-007,Document partagé,"Bonjour,
+
+Je t'ai partagé le document de synthèse.
+
+Lien : https://example-cloud[.]tld/document/synthese
+
+Dis-moi si tu as des questions.
+
+Alex"
+b13-008,Préparation de la réunion,"Bonjour,
+
+Voici le document de préparation pour la réunion de mardi :
+
+https://example-cloud[.]tld/document/preparation
+
+Merci de le compléter avant lundi soir.
+
+Camille"
+b13-009,Lien vers le document de travail,"Bonjour,
+
+Voici le lien vers le document de travail :
+
+https://example-cloud[.]tld/document/travail-2
+
+On en parle demain.
+
+Sarah"
+b13-010,Document pour la réunion de l'équipe,"Bonjour,
+
+Le document pour la réunion de l'équipe est disponible ici :
+
+https://example-cloud[.]tld/document/equipe
+
+Merci de le lire avant jeudi.
+
+Thomas"
+b13-011,Notes de réunion,"Bonjour,
+
+Les notes de la réunion de ce matin sont ici :
+
+https://example-cloud[.]tld/document/notes
+
+N'hésite pas à me signaler toute erreur.
+
+Julie"
+b13-012,Document de cadrage,"Bonjour,
+
+Je te partage le document de cadrage pour le projet.
+
+Lien : https://example-cloud[.]tld/document/cadrage
+
+Peux-tu y jeter un œil avant lundi ?
+
+Alex"
+b13-013,Support de présentation,"Bonjour,
+
+Le support de présentation est en ligne ici :
+
+https://example-cloud[.]tld/document/support
+
+Merci de me faire un retour avant mercredi.
+
+Camille"
+b13-014,Ordre du jour,"Bonjour,
+
+Voici l'ordre du jour de la réunion de vendredi :
+
+https://example-cloud[.]tld/document/ordre-du-jour-2
+
+À vendredi,
+Sarah"
+b13-015,Compte rendu,"Bonjour,
+
+Le compte rendu de la réunion de mardi est disponible ici :
+
+https://example-cloud[.]tld/document/cr-2
+
+Dis-moi si tu veux ajouter quelque chose.
+
+Thomas"
+b13-016,Document de préparation,"Bonjour,
+
+Voici le document de préparation pour la réunion de lundi :
+
+https://example-cloud[.]tld/document/preparation-2
+
+Merci de le relire avant dimanche soir.
+
+Julie"
+b13-017,Lien vers le document,"Bonjour,
+
+Voici le lien vers le document dont on a parlé :
+
+https://example-cloud[.]tld/document/discussion
+
+On en reparle demain.
+
+Alex"
+b13-018,Document de travail – réunion,"Bonjour,
+
+Je t'ai partagé le document de travail pour la réunion de mercredi.
+
+Lien : https://example-cloud[.]tld/document/travail-3
+
+Merci,
+Camille"
+b13-019,Présentation de la réunion,"Bonjour,
+
+La présentation est disponible ici :
+
+https://example-cloud[.]tld/document/presentation-2
+
+Peux-tu vérifier les slides 4 à 6 ?
+
+Sarah"
+b13-020,Notes de la réunion,"Bonjour,
+
+Les notes de la réunion de ce matin sont en ligne :
+
+https://example-cloud[.]tld/document/notes-2
+
+N'hésite pas à les compléter.
+
+Thomas"
+b13-021,Document partagé pour la réunion,"Bonjour,
+
+Voici le document pour la réunion de jeudi :
+
+https://example-cloud[.]tld/document/reunion-jeudi
+
+Merci de me faire un retour avant mercredi soir.
+
+Julie"
+b13-022,Compte rendu de la réunion,"Bonjour,
+
+Le compte rendu est disponible ici :
+
+https://example-cloud[.]tld/document/cr-3
+
+Dis-moi si tu as des remarques.
+
+Alex"
+b13-023,Document de synthèse,"Bonjour,
+
+Je te partage le document de synthèse pour la réunion de vendredi.
+
+Lien : https://example-cloud[.]tld/document/synthese-2
+
+Merci,
+Camille"
+b13-024,Ordre du jour de la réunion,"Bonjour,
+
+Voici l'ordre du jour de la réunion de demain :
+
+https://example-cloud[.]tld/document/ordre-du-jour-3
+
+À demain,
+Sarah"
+b13-025,Préparation de la réunion,"Bonjour,
+
+Le document de préparation est disponible ici :
+
+https://example-cloud[.]tld/document/preparation-3
+
+Peux-tu le relire avant lundi ?
+
+Thomas"
+b13-026,Document de travail,"Bonjour,
+
+Voici le lien vers le document de travail pour la réunion de mardi :
+
+https://example-cloud[.]tld/document/travail-4
+
+Merci de me faire un retour.
+
+Julie"
+b13-027,Support de réunion,"Bonjour,
+
+Le support de réunion est en ligne ici :
+
+https://example-cloud[.]tld/document/support-2
+
+On en parle demain matin.
+
+Alex"
+b13-028,Document partagé,"Bonjour,
+
+Je t'ai partagé le document pour la réunion de lundi.
+
+Lien : https://example-cloud[.]tld/document/reunion-lundi
+
+Merci,
+Camille"
+b13-029,Compte rendu de réunion,"Bonjour,
+
+Le compte rendu de la réunion de vendredi est disponible ici :
+
+https://example-cloud[.]tld/document/cr-4
+
+Dis-moi si tu veux ajouter des points.
+
+Sarah"
+b13-030,Ordre du jour,"Bonjour,
+
+Voici l'ordre du jour de la réunion de mercredi :
+
+https://example-cloud[.]tld/document/ordre-du-jour-4
+
+À mercredi,
+Thomas"
+b13-031,Document de préparation,"Bonjour,
+
+Voici le document de préparation pour la réunion de jeudi :
+
+https://example-cloud[.]tld/document/preparation-4
+
+Merci de le compléter avant mercredi soir.
+
+Julie"
+b13-032,Lien vers le document de travail,"Bonjour,
+
+Voici le lien vers le document de travail :
+
+https://example-cloud[.]tld/document/travail-5
+
+On en reparle demain.
+
+Alex"
+b13-033,Notes de réunion,"Bonjour,
+
+Les notes de la réunion de ce matin sont disponibles ici :
+
+https://example-cloud[.]tld/document/notes-3
+
+N'hésite pas à me faire un retour.
+
+Camille"
+b13-034,Document pour la réunion,"Bonjour,
+
+Je t'ai partagé le document pour la réunion de vendredi.
+
+Lien : https://example-cloud[.]tld/document/reunion-vendredi
+
+Merci,
+Sarah"
+b13-035,Présentation de la réunion,"Bonjour,
+
+La présentation est en ligne ici :
+
+https://example-cloud[.]tld/document/presentation-3
+
+Peux-tu vérifier les chiffres ?
+
+Thomas"
+b13-036,Compte rendu,"Bonjour,
+
+Le compte rendu de la réunion de lundi est disponible ici :
+
+https://example-cloud[.]tld/document/cr-5
+
+Dis-moi si tu as des remarques.
+
+Julie"
+b13-037,Document de travail – réunion,"Bonjour,
+
+Voici le document de travail pour la réunion de mardi :
+
+https://example-cloud[.]tld/document/travail-6
+
+Merci de le relire avant lundi.
+
+Alex"
+b13-038,Ordre du jour de la réunion,"Bonjour,
+
+Voici l'ordre du jour de la réunion de jeudi :
+
+https://example-cloud[.]tld/document/ordre-du-jour-5
+
+À jeudi,
+Camille"
+b13-039,Document partagé pour la réunion,"Bonjour,
+
+Voici le document pour la réunion de mercredi :
+
+https://example-cloud[.]tld/document/reunion-mercredi
+
+Merci de me faire un retour avant mardi soir.
+
+Sarah"
+b13-040,Document de synthèse,"Bonjour,
+
+Je te partage le document de synthèse pour la réunion de vendredi.
+
+Lien : https://example-cloud[.]tld/document/synthese-3
+
+Merci,
+Thomas"
+b14-001,Votre facture d'électricité – prélèvement automatique,"Bonjour,
+
+Votre facture d'électricité de mars a été émise et sera prélevée automatiquement le 15 avril.
+
+Montant : 78,40 €
+Référence : ELEC-2024-03
+Aucune action de votre part n'est nécessaire.
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-002,Facture d'eau – prélèvement automatique,"Bonjour,
+
+Votre facture d'eau a été émise et sera prélevée automatiquement le 20 avril.
+
+Montant : 32,10 €
+Référence : EAU-2024-04
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-003,Votre facture de gaz,"Bonjour,
+
+Votre facture de gaz d'avril a été émise et sera prélevée automatiquement le 25 avril.
+
+Montant : 64,80 €
+Référence : GAZ-2024-04
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-004,Facture d'électricité – avril,"Bonjour,
+
+Votre facture d'électricité d'avril est disponible. Elle sera prélevée automatiquement le 15 mai.
+
+Montant : 81,20 €
+Référence : ELEC-2024-04
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-005,Votre facture d'eau – mai,"Bonjour,
+
+Votre facture d'eau de mai a été émise et sera prélevée automatiquement le 20 mai.
+
+Montant : 29,50 €
+Référence : EAU-2024-05
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-006,Votre facture de gaz – mai,"Bonjour,
+
+Votre facture de gaz de mai a été émise. Le prélèvement automatique aura lieu le 25 mai.
+
+Montant : 58,30 €
+Référence : GAZ-2024-05
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-007,Facture d'électricité – mai,"Bonjour,
+
+Votre facture d'électricité de mai est disponible. Elle sera prélevée automatiquement le 15 juin.
+
+Montant : 76,90 €
+Référence : ELEC-2024-05
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-008,Votre facture d'eau – juin,"Bonjour,
+
+Votre facture d'eau de juin a été émise et sera prélevée automatiquement le 20 juin.
+
+Montant : 34,20 €
+Référence : EAU-2024-06
+
+Aucune action de votre part n'est nécessaire.
+
+Cordialement,
+Service Client"
+b14-009,Votre facture de gaz – juin,"Bonjour,
+
+Votre facture de gaz de juin a été émise. Le prélèvement automatique aura lieu le 25 juin.
+
+Montant : 61,70 €
+Référence : GAZ-2024-06
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-010,Facture d'électricité – juin,"Bonjour,
+
+Votre facture d'électricité de juin est disponible. Elle sera prélevée automatiquement le 15 juillet.
+
+Montant : 79,00 €
+Référence : ELEC-2024-06
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-011,Votre facture d'eau – juillet,"Bonjour,
+
+Votre facture d'eau de juillet a été émise et sera prélevée automatiquement le 20 juillet.
+
+Montant : 31,80 €
+Référence : EAU-2024-07
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-012,Votre facture de gaz – juillet,"Bonjour,
+
+Votre facture de gaz de juillet a été émise. Le prélèvement automatique aura lieu le 25 juillet.
+
+Montant : 56,40 €
+Référence : GAZ-2024-07
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-013,Facture d'électricité – juillet,"Bonjour,
+
+Votre facture d'électricité de juillet est disponible. Elle sera prélevée automatiquement le 15 août.
+
+Montant : 82,60 €
+Référence : ELEC-2024-07
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-014,Votre facture d'eau – août,"Bonjour,
+
+Votre facture d'eau d'août a été émise et sera prélevée automatiquement le 20 août.
+
+Montant : 30,10 €
+Référence : EAU-2024-08
+
+Aucune action de votre part n'est nécessaire.
+
+Cordialement,
+Service Client"
+b14-015,Votre facture de gaz – août,"Bonjour,
+
+Votre facture de gaz d'août a été émise. Le prélèvement automatique aura lieu le 25 août.
+
+Montant : 59,90 €
+Référence : GAZ-2024-08
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-016,Facture d'électricité – août,"Bonjour,
+
+Votre facture d'électricité d'août est disponible. Elle sera prélevée automatiquement le 15 septembre.
+
+Montant : 74,30 €
+Référence : ELEC-2024-08
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-017,Votre facture d'eau – septembre,"Bonjour,
+
+Votre facture d'eau de septembre a été émise et sera prélevée automatiquement le 20 septembre.
+
+Montant : 33,40 €
+Référence : EAU-2024-09
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-018,Votre facture de gaz – septembre,"Bonjour,
+
+Votre facture de gaz de septembre a été émise. Le prélèvement automatique aura lieu le 25 septembre.
+
+Montant : 62,50 €
+Référence : GAZ-2024-09
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-019,Facture d'électricité – septembre,"Bonjour,
+
+Votre facture d'électricité de septembre est disponible. Elle sera prélevée automatiquement le 15 octobre.
+
+Montant : 77,80 €
+Référence : ELEC-2024-09
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-020,Votre facture d'eau – octobre,"Bonjour,
+
+Votre facture d'eau d'octobre a été émise et sera prélevée automatiquement le 20 octobre.
+
+Montant : 28,90 €
+Référence : EAU-2024-10
+
+Aucune action de votre part n'est nécessaire.
+
+Cordialement,
+Service Client"
+b14-021,Votre facture de gaz – octobre,"Bonjour,
+
+Votre facture de gaz d'octobre a été émise. Le prélèvement automatique aura lieu le 25 octobre.
+
+Montant : 65,20 €
+Référence : GAZ-2024-10
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-022,Facture d'électricité – octobre,"Bonjour,
+
+Votre facture d'électricité d'octobre est disponible. Elle sera prélevée automatiquement le 15 novembre.
+
+Montant : 80,10 €
+Référence : ELEC-2024-10
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-023,Votre facture d'eau – novembre,"Bonjour,
+
+Votre facture d'eau de novembre a été émise et sera prélevée automatiquement le 20 novembre.
+
+Montant : 35,60 €
+Référence : EAU-2024-11
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-024,Votre facture de gaz – novembre,"Bonjour,
+
+Votre facture de gaz de novembre a été émise. Le prélèvement automatique aura lieu le 25 novembre.
+
+Montant : 68,40 €
+Référence : GAZ-2024-11
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-025,Facture d'électricité – novembre,"Bonjour,
+
+Votre facture d'électricité de novembre est disponible. Elle sera prélevée automatiquement le 15 décembre.
+
+Montant : 83,70 €
+Référence : ELEC-2024-11
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-026,Votre facture d'eau – décembre,"Bonjour,
+
+Votre facture d'eau de décembre a été émise et sera prélevée automatiquement le 20 décembre.
+
+Montant : 32,80 €
+Référence : EAU-2024-12
+
+Aucune action de votre part n'est nécessaire.
+
+Cordialement,
+Service Client"
+b14-027,Votre facture de gaz – décembre,"Bonjour,
+
+Votre facture de gaz de décembre a été émise. Le prélèvement automatique aura lieu le 25 décembre.
+
+Montant : 72,10 €
+Référence : GAZ-2024-12
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-028,Facture d'électricité – décembre,"Bonjour,
+
+Votre facture d'électricité de décembre est disponible. Elle sera prélevée automatiquement le 15 janvier.
+
+Montant : 85,20 €
+Référence : ELEC-2024-12
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-029,Votre facture d'eau – janvier,"Bonjour,
+
+Votre facture d'eau de janvier a été émise et sera prélevée automatiquement le 20 janvier.
+
+Montant : 30,60 €
+Référence : EAU-2025-01
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-030,Votre facture de gaz – janvier,"Bonjour,
+
+Votre facture de gaz de janvier a été émise. Le prélèvement automatique aura lieu le 25 janvier.
+
+Montant : 66,30 €
+Référence : GAZ-2025-01
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-031,Facture d'électricité – janvier,"Bonjour,
+
+Votre facture d'électricité de janvier est disponible. Elle sera prélevée automatiquement le 15 février.
+
+Montant : 79,60 €
+Référence : ELEC-2025-01
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-032,Votre facture d'eau – février,"Bonjour,
+
+Votre facture d'eau de février a été émise et sera prélevée automatiquement le 20 février.
+
+Montant : 27,90 €
+Référence : EAU-2025-02
+
+Aucune action de votre part n'est nécessaire.
+
+Cordialement,
+Service Client"
+b14-033,Votre facture de gaz – février,"Bonjour,
+
+Votre facture de gaz de février a été émise. Le prélèvement automatique aura lieu le 25 février.
+
+Montant : 63,50 €
+Référence : GAZ-2025-02
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-034,Facture d'électricité – février,"Bonjour,
+
+Votre facture d'électricité de février est disponible. Elle sera prélevée automatiquement le 15 mars.
+
+Montant : 75,40 €
+Référence : ELEC-2025-02
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-035,Votre facture d'eau – mars,"Bonjour,
+
+Votre facture d'eau de mars a été émise et sera prélevée automatiquement le 20 mars.
+
+Montant : 31,20 €
+Référence : EAU-2025-03
+
+Lien : https://example-energie[.]tld/account
+
+Cordialement,
+Service Client"
+b14-036,Votre facture de gaz – mars,"Bonjour,
+
+Votre facture de gaz de mars a été émise. Le prélèvement automatique aura lieu le 25 mars.
+
+Montant : 60,80 €
+Référence : GAZ-2025-03
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b14-037,Facture d'électricité – mars,"Bonjour,
+
+Votre facture d'électricité de mars est disponible. Elle sera prélevée automatiquement le 15 avril.
+
+Montant : 78,90 €
+Référence : ELEC-2025-03
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-038,Votre facture d'eau – avril,"Bonjour,
+
+Votre facture d'eau d'avril a été émise et sera prélevée automatiquement le 20 avril.
+
+Montant : 34,50 €
+Référence : EAU-2025-04
+
+Aucune action de votre part n'est nécessaire.
+
+Cordialement,
+Service Client"
+b14-039,Votre facture de gaz – avril,"Bonjour,
+
+Votre facture de gaz d'avril a été émise. Le prélèvement automatique aura lieu le 25 avril.
+
+Montant : 57,60 €
+Référence : GAZ-2025-04
+
+Lien : https://example-energie[.]tld/account
+
+Service Client"
+b14-040,Facture d'électricité – avril,"Bonjour,
+
+Votre facture d'électricité d'avril est disponible. Elle sera prélevée automatiquement le 15 mai.
+
+Montant : 81,30 €
+Référence : ELEC-2025-04
+
+Aucune action de votre part n'est nécessaire.
+
+Service Client"
+b15-001,Merci pour votre don,"Bonjour,
+
+Nous tenons à vous remercier chaleureusement pour votre don de 50 € reçu le mois dernier.
+
+Grâce à votre soutien, nous pouvons poursuivre nos actions sur le terrain.
+
+Référence : DON-2024-0312
+
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'équipe de l'association"
+b15-002,Votre don a bien été reçu,"Bonjour,
+
+Nous vous remercions pour votre générosité. Votre don de 30 € a bien été reçu.
+
+Référence : DON-2024-0405
+Lien : https://example-association[.]tld/nos-actions
+
+Merci de votre confiance.
+L'association Exemple"
+b15-003,Merci d'avoir soutenu notre action,"Bonjour,
+
+Votre don de 75 € a été reçu avec reconnaissance. Il contribue directement à nos projets.
+
+Référence : DON-2024-0418
+Lien : https://example-association[.]tld/nos-actions
+
+Avec nos remerciements,
+L'équipe de l'association"
+b15-004,Un grand merci pour votre don,"Bonjour,
+
+Nous vous remercions pour votre don de 120 €.
+
+Référence : DON-2024-0425
+Lien : https://example-association[.]tld/nos-actions
+
+Votre soutien est précieux.
+L'association Exemple"
+b15-005,Merci pour votre soutien,"Bonjour,
+
+Votre don de 25 € a bien été reçu. Merci pour votre confiance.
+
+Référence : DON-2024-0502
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'équipe de l'association"
+b15-006,Merci pour votre générosité,"Bonjour,
+
+Nous tenons à vous remercier pour votre don de 60 €.
+
+Référence : DON-2024-0510
+Lien : https://example-association[.]tld/nos-actions
+
+Grâce à vous, nous pouvons agir.
+L'association Exemple"
+b15-007,Votre don a été reçu,"Bonjour,
+
+Nous vous remercions pour votre don de 40 € reçu le 12 mai.
+
+Référence : DON-2024-0512
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'équipe de l'association"
+b15-008,Merci d'avoir contribué,"Bonjour,
+
+Votre don de 90 € a bien été reçu. Merci pour votre engagement à nos côtés.
+
+Référence : DON-2024-0520
+Lien : https://example-association[.]tld/nos-actions
+
+L'association Exemple"
+b15-009,Un grand merci,"Bonjour,
+
+Nous vous remercions pour votre don de 35 €.
+
+Référence : DON-2024-0601
+Lien : https://example-association[.]tld/nos-actions
+
+Votre soutien nous aide à avancer.
+L'équipe de l'association"
+b15-010,Merci pour votre don,"Bonjour,
+
+Votre don de 150 € a été reçu avec reconnaissance.
+
+Référence : DON-2024-0610
+Lien : https://example-association[.]tld/nos-actions
+
+Merci pour votre confiance.
+L'association Exemple"
+b15-011,Votre soutien compte,"Bonjour,
+
+Nous vous remercions pour votre don de 55 €.
+
+Référence : DON-2024-0618
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'équipe de l'association"
+b15-012,Merci pour votre générosité,"Bonjour,
+
+Votre don de 20 € a bien été reçu. Merci pour votre soutien.
+
+Référence : DON-2024-0625
+Lien : https://example-association[.]tld/nos-actions
+
+L'association Exemple"
+b15-013,Merci d'avoir soutenu nos actions,"Bonjour,
+
+Nous vous remercions pour votre don de 80 €.
+
+Référence : DON-2024-0702
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'équipe de l'association"
+b15-014,Votre don nous aide,"Bonjour,
+
+Votre don de 45 € a été reçu. Merci de votre confiance.
+
+Référence : DON-2024-0710
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'association Exemple"
+b15-015,Merci pour votre contribution,"Bonjour,
+
+Nous vous remercions pour votre don de 100 €.
+
+Référence : DON-2024-0718
+Lien : https://example-association[.]tld/nos-actions
+
+Votre soutien est précieux.
+L'équipe de l'association"
+b15-016,Merci pour votre don,"Bonjour,
+
+Votre don de 65 € a bien été reçu.
+
+Référence : DON-2024-0725
+Lien : https://example-association[.]tld/nos-actions
+
+Avec nos remerciements,
+L'association Exemple"
+b15-017,Votre générosité nous touche,"Bonjour,
+
+Merci pour votre don de 110 €.
+
+Référence : DON-2024-0801
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'équipe de l'association"
+b15-018,Merci d'avoir répondu présent,"Bonjour,
+
+Nous vous remercions pour votre don de 30 €.
+
+Référence : DON-2024-0810
+Lien : https://example-association[.]tld/nos-actions
+
+L'association Exemple"
+b15-019,Un grand merci pour votre soutien,"Bonjour,
+
+Votre don de 70 € a été reçu avec reconnaissance.
+
+Référence : DON-2024-0818
+Lien : https://example-association[.]tld/nos-actions
+
+Merci pour votre confiance.
+L'équipe de l'association"
+b15-020,Merci pour votre don,"Bonjour,
+
+Votre don de 40 € a bien été reçu.
+
+Référence : DON-2024-0825
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'association Exemple"
+b15-021,Votre soutien compte,"Bonjour,
+
+Nous vous remercions pour votre don de 85 €.
+
+Référence : DON-2024-0902
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'équipe de l'association"
+b15-022,Merci pour votre générosité,"Bonjour,
+
+Votre don de 50 € a été reçu. Merci pour votre soutien.
+
+Référence : DON-2024-0910
+Lien : https://example-association[.]tld/nos-actions
+
+L'association Exemple"
+b15-023,Merci d'avoir soutenu nos actions,"Bonjour,
+
+Nous vous remercions pour votre don de 95 €.
+
+Référence : DON-2024-0918
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'équipe de l'association"
+b15-024,Votre don nous aide,"Bonjour,
+
+Votre don de 55 € a été reçu. Merci de votre confiance.
+
+Référence : DON-2024-0925
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'association Exemple"
+b15-025,Merci pour votre contribution,"Bonjour,
+
+Nous vous remercions pour votre don de 130 €.
+
+Référence : DON-2024-1002
+Lien : https://example-association[.]tld/nos-actions
+
+Votre soutien est précieux.
+L'équipe de l'association"
+b15-026,Merci pour votre don,"Bonjour,
+
+Votre don de 45 € a bien été reçu.
+
+Référence : DON-2024-1010
+Lien : https://example-association[.]tld/nos-actions
+
+Avec nos remerciements,
+L'association Exemple"
+b15-027,Votre générosité nous touche,"Bonjour,
+
+Merci pour votre don de 75 €.
+
+Référence : DON-2024-1018
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'équipe de l'association"
+b15-028,Merci d'avoir répondu présent,"Bonjour,
+
+Nous vous remercions pour votre don de 60 €.
+
+Référence : DON-2024-1025
+Lien : https://example-association[.]tld/nos-actions
+
+L'association Exemple"
+b15-029,Un grand merci pour votre soutien,"Bonjour,
+
+Votre don de 35 € a été reçu avec reconnaissance.
+
+Référence : DON-2024-1102
+Lien : https://example-association[.]tld/nos-actions
+
+Merci pour votre confiance.
+L'équipe de l'association"
+b15-030,Merci pour votre don,"Bonjour,
+
+Votre don de 90 € a bien été reçu.
+
+Référence : DON-2024-1110
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'association Exemple"
+b15-031,Votre soutien compte,"Bonjour,
+
+Nous vous remercions pour votre don de 50 €.
+
+Référence : DON-2024-1118
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'équipe de l'association"
+b15-032,Merci pour votre générosité,"Bonjour,
+
+Votre don de 25 € a été reçu. Merci pour votre soutien.
+
+Référence : DON-2024-1125
+Lien : https://example-association[.]tld/nos-actions
+
+L'association Exemple"
+b15-033,Merci d'avoir soutenu nos actions,"Bonjour,
+
+Nous vous remercions pour votre don de 105 €.
+
+Référence : DON-2024-1202
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'équipe de l'association"
+b15-034,Votre don nous aide,"Bonjour,
+
+Votre don de 40 € a été reçu. Merci de votre confiance.
+
+Référence : DON-2024-1210
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'association Exemple"
+b15-035,Merci pour votre contribution,"Bonjour,
+
+Nous vous remercions pour votre don de 80 €.
+
+Référence : DON-2024-1218
+Lien : https://example-association[.]tld/nos-actions
+
+Votre soutien est précieux.
+L'équipe de l'association"
+b15-036,Merci pour votre don,"Bonjour,
+
+Votre don de 55 € a bien été reçu.
+
+Référence : DON-2024-1225
+Lien : https://example-association[.]tld/nos-actions
+
+Avec nos remerciements,
+L'association Exemple"
+b15-037,Votre générosité nous touche,"Bonjour,
+
+Merci pour votre don de 70 €.
+
+Référence : DON-2025-0102
+Lien : https://example-association[.]tld/nos-actions
+
+Bien à vous,
+L'équipe de l'association"
+b15-038,Merci d'avoir répondu présent,"Bonjour,
+
+Nous vous remercions pour votre don de 30 €.
+
+Référence : DON-2025-0110
+Lien : https://example-association[.]tld/nos-actions
+
+L'association Exemple"
+b15-039,Un grand merci pour votre soutien,"Bonjour,
+
+Votre don de 65 € a été reçu avec reconnaissance.
+
+Référence : DON-2025-0118
+Lien : https://example-association[.]tld/nos-actions
+
+Merci pour votre confiance.
+L'équipe de l'association"
+b15-040,Merci pour votre don,"Bonjour,
+
+Votre don de 85 € a bien été reçu.
+
+Référence : DON-2025-0125
+Lien : https://example-association[.]tld/nos-actions
+
+Avec toute notre gratitude,
+L'association Exemple"
+b16-001,Invitation à un entretien,"Bonjour,
+
+Nous avons bien reçu votre candidature et sommes heureux de vous inviter à un entretien.
+
+Date proposée : mardi 22 avril à 14h00, en visioconférence.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre disponibilité par retour de courriel.
+
+Cordialement,
+Service Recrutement"
+b16-002,Entretien – proposition de date,"Bonjour,
+
+Suite à votre candidature, nous souhaitons vous rencontrer.
+
+Seriez-vous disponible le jeudi 24 avril à 10h30 ?
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-003,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le lundi 28 avril à 9h30, dans nos bureaux.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service Recrutement"
+b16-004,Entretien – votre candidature,"Bonjour,
+
+Votre candidature a retenu notre attention. Nous vous proposons un entretien le mardi 29 avril à 15h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe RH"
+b16-005,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mercredi 30 avril à 11h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service Recrutement"
+b16-006,Entretien – proposition,"Bonjour,
+
+Suite à votre candidature, nous vous proposons un entretien le jeudi 2 mai à 14h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-007,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le vendredi 3 mai à 10h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service RH"
+b16-008,Entretien – votre candidature,"Bonjour,
+
+Votre profil nous intéresse. Seriez-vous disponible le lundi 6 mai à 15h30 ?
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-009,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mardi 7 mai à 9h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service Recrutement"
+b16-010,Entretien – proposition de date,"Bonjour,
+
+Suite à votre candidature, nous souhaitons vous rencontrer le mercredi 8 mai à 10h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe RH"
+b16-011,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le jeudi 9 mai à 14h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service Recrutement"
+b16-012,Entretien – votre candidature,"Bonjour,
+
+Votre candidature a retenu notre attention. Nous vous proposons un entretien le vendredi 10 mai à 11h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-013,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le lundi 13 mai à 15h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service RH"
+b16-014,Entretien – proposition,"Bonjour,
+
+Suite à votre candidature, nous vous proposons un entretien le mardi 14 mai à 9h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-015,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mercredi 15 mai à 10h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service Recrutement"
+b16-016,Entretien – votre candidature,"Bonjour,
+
+Votre profil nous intéresse. Seriez-vous disponible le jeudi 16 mai à 14h30 ?
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe RH"
+b16-017,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le vendredi 17 mai à 9h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service Recrutement"
+b16-018,Entretien – proposition de date,"Bonjour,
+
+Suite à votre candidature, nous souhaitons vous rencontrer le lundi 20 mai à 11h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-019,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mardi 21 mai à 15h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service RH"
+b16-020,Entretien – votre candidature,"Bonjour,
+
+Votre candidature a retenu notre attention. Nous vous proposons un entretien le mercredi 22 mai à 10h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-021,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le jeudi 23 mai à 14h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service Recrutement"
+b16-022,Entretien – proposition,"Bonjour,
+
+Suite à votre candidature, nous vous proposons un entretien le vendredi 24 mai à 9h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe RH"
+b16-023,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le lundi 27 mai à 11h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service Recrutement"
+b16-024,Entretien – votre candidature,"Bonjour,
+
+Votre profil nous intéresse. Seriez-vous disponible le mardi 28 mai à 15h00 ?
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-025,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mercredi 29 mai à 10h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service RH"
+b16-026,Entretien – proposition de date,"Bonjour,
+
+Suite à votre candidature, nous souhaitons vous rencontrer le jeudi 30 mai à 14h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-027,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le vendredi 31 mai à 9h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service Recrutement"
+b16-028,Entretien – votre candidature,"Bonjour,
+
+Votre candidature a retenu notre attention. Nous vous proposons un entretien le lundi 3 juin à 15h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe RH"
+b16-029,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mardi 4 juin à 10h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service Recrutement"
+b16-030,Entretien – proposition,"Bonjour,
+
+Suite à votre candidature, nous vous proposons un entretien le mercredi 5 juin à 14h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-031,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le jeudi 6 juin à 9h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service RH"
+b16-032,Entretien – votre candidature,"Bonjour,
+
+Votre profil nous intéresse. Seriez-vous disponible le vendredi 7 juin à 11h00 ?
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-033,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le lundi 10 juin à 15h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service Recrutement"
+b16-034,Entretien – proposition de date,"Bonjour,
+
+Suite à votre candidature, nous souhaitons vous rencontrer le mardi 11 juin à 10h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe RH"
+b16-035,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mercredi 12 juin à 14h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service Recrutement"
+b16-036,Entretien – votre candidature,"Bonjour,
+
+Votre candidature a retenu notre attention. Nous vous proposons un entretien le jeudi 13 juin à 9h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-037,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le vendredi 14 juin à 15h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de confirmer votre disponibilité.
+
+Service RH"
+b16-038,Entretien – proposition,"Bonjour,
+
+Suite à votre candidature, nous vous proposons un entretien le lundi 17 juin à 10h00.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b16-039,Invitation à un entretien,"Bonjour,
+
+Nous vous invitons à un entretien le mardi 18 juin à 14h30.
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Merci de nous confirmer votre présence.
+
+Service Recrutement"
+b16-040,Entretien – votre candidature,"Bonjour,
+
+Votre profil nous intéresse. Seriez-vous disponible le mercredi 19 juin à 9h30 ?
+
+Lien : https://example-entreprise[.]tld/entretien
+
+Cordialement,
+Équipe Recrutement"
+b17-001,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 12 avril à 19h42.
+
+Appareil : navigateur Chrome, système Windows
+Localisation approximative : Lyon, France
+
+Si c'est bien vous, aucune action n'est nécessaire. Dans le cas contraire, nous vous invitons à consulter vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-002,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 13 avril à 8h15
+Appareil : Safari, macOS
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-003,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 14 avril à 21h03.
+
+Appareil : application mobile Android
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-004,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 15 avril à 7h28
+Appareil : navigateur Firefox, Linux
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-005,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 16 avril à 18h55.
+
+Appareil : application mobile iOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-006,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 17 avril à 9h10
+Appareil : navigateur Edge, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-007,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 18 avril à 20h22.
+
+Appareil : navigateur Chrome, Android
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-008,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 19 avril à 10h45
+Appareil : navigateur Safari, iOS
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-009,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 20 avril à 16h30.
+
+Appareil : navigateur Firefox, Windows
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-010,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 21 avril à 8h05
+Appareil : application mobile Android
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-011,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 22 avril à 19h15.
+
+Appareil : navigateur Chrome, macOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-012,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 23 avril à 11h20
+Appareil : navigateur Edge, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-013,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 24 avril à 15h50.
+
+Appareil : navigateur Safari, macOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-014,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 25 avril à 9h35
+Appareil : application mobile iOS
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-015,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 26 avril à 21h40.
+
+Appareil : navigateur Firefox, Linux
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-016,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 27 avril à 7h55
+Appareil : navigateur Chrome, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-017,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 28 avril à 14h25.
+
+Appareil : application mobile Android
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-018,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 29 avril à 18h00
+Appareil : navigateur Safari, iOS
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-019,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 30 avril à 10h15.
+
+Appareil : navigateur Edge, Windows
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-020,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 2 mai à 20h50
+Appareil : navigateur Chrome, macOS
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-021,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 3 mai à 8h40.
+
+Appareil : application mobile iOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-022,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 4 mai à 16h05
+Appareil : navigateur Firefox, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-023,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 5 mai à 19h30.
+
+Appareil : navigateur Safari, macOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-024,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 6 mai à 9h25
+Appareil : application mobile Android
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-025,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 7 mai à 13h45.
+
+Appareil : navigateur Chrome, Windows
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-026,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 8 mai à 21h10
+Appareil : navigateur Edge, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-027,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 9 mai à 7h15.
+
+Appareil : navigateur Safari, iOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-028,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 10 mai à 18h35
+Appareil : navigateur Firefox, Linux
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-029,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 11 mai à 11h50.
+
+Appareil : application mobile Android
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-030,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 12 mai à 15h20
+Appareil : navigateur Chrome, macOS
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-031,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 13 mai à 20h05.
+
+Appareil : navigateur Safari, iOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-032,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 14 mai à 8h30
+Appareil : navigateur Edge, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-033,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 15 mai à 17h40.
+
+Appareil : application mobile iOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-034,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 16 mai à 10h55
+Appareil : navigateur Firefox, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-035,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 17 mai à 19h25.
+
+Appareil : navigateur Chrome, Android
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-036,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 18 mai à 9h05
+Appareil : navigateur Safari, macOS
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-037,Nouvelle connexion à votre compte,"Bonjour,
+
+Une connexion a été effectuée depuis un nouvel appareil le 19 mai à 14h15.
+
+Appareil : application mobile Android
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, consultez vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-038,Connexion depuis un nouvel appareil,"Bonjour,
+
+Nous avons détecté une connexion à votre compte depuis un nouvel appareil.
+
+Date : 20 mai à 21h30
+Appareil : navigateur Edge, Windows
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b17-039,Nouvelle connexion détectée,"Bonjour,
+
+Une connexion à votre compte a été effectuée depuis un nouvel appareil le 21 mai à 8h50.
+
+Appareil : navigateur Chrome, macOS
+
+Si c'est bien vous, aucune action n'est nécessaire. Sinon, rendez-vous dans vos paramètres de sécurité : https://example-service[.]tld/account/security
+
+Cordialement,
+Service Sécurité"
+b17-040,Connexion depuis un nouvel appareil,"Bonjour,
+
+Une connexion à votre compte a été détectée depuis un nouvel appareil.
+
+Date : 22 mai à 16h10
+Appareil : navigateur Firefox, Linux
+
+Si c'est bien vous, vous pouvez ignorer ce message. Sinon, consultez : https://example-service[.]tld/account/security
+
+Service Sécurité"
+b18-001,Week-end à la campagne ?,"Coucou,
+
+On pensait partir le week-end du 17 mai à la campagne. Est-ce que ça te dit de venir avec nous ?
+
+Dis-moi si tu es dispo, on pourrait réserver le gîte cette semaine.
+
+Bises,
+Léa"
+b18-002,Déjeuner dimanche ?,"Salut,
+
+Ça te dit de déjeuner à la maison dimanche midi ? Rien de compliqué, une salade et un gâteau.
+
+Dis-moi si tu peux venir.
+
+À bientôt,
+Marc"
+b18-003,Rappel : anniversaire de Julie,"Coucou,
+
+Petit rappel : l'anniversaire de Julie est le 26 avril. On pensait organiser un dîner à la maison le samedi suivant.
+
+Tu peux apporter un dessert ?
+
+Bises,
+Sophie"
+b18-004,Vacances en Bretagne,"Salut,
+
+On a réservé une maison en Bretagne du 3 au 10 août. Il reste une chambre si ça t'intéresse.
+
+Tiens-moi au courant.
+
+Alex"
+b18-005,Partie de cartes vendredi ?,"Coucou,
+
+On se fait une partie de cartes vendredi soir à la maison ? Rien de formel, juste quelques amis.
+
+Dis-moi si tu viens.
+
+Bises,
+Claire"
+b18-006,Photo de la randonnée,"Salut,
+
+Je t'envoie la photo de la randonnée de dimanche. C'était vraiment sympa.
+
+À refaire !
+
+Marc"
+b18-007,On se voit cette semaine ?,"Coucou,
+
+Ça fait longtemps ! On pourrait se voir cette semaine, par exemple jeudi soir.
+
+Dis-moi ce qui t'arrange.
+
+Bises,
+Léa"
+b18-008,Anniversaire de Mamie,"Salut,
+
+Pour les 80 ans de Mamie, on organise un déjeuner le 25 mai à la maison. Tu peux venir ?
+
+Merci de confirmer avant le 15 mai.
+
+Sophie"
+b18-009,Cinéma ce week-end ?,"Coucou,
+
+Il y a un film qui a l'air sympa au cinéma du centre-ville. Ça te dit d'y aller samedi après-midi ?
+
+Bises,
+Claire"
+b18-010,Rappel : dîner chez Paul,"Salut,
+
+Petit rappel pour le dîner chez Paul samedi soir à 19h30. Pense à confirmer si tu viens.
+
+À bientôt,
+Marc"
+b18-011,Besoin d'un coup de main ?,"Coucou,
+
+Je sais que tu déménages bientôt. Tu as besoin d'un coup de main pour les cartons ?
+
+Bises,
+Léa"
+b18-012,Balade en forêt,"Salut,
+
+On prévoit une balade en forêt dimanche matin. Ça te dit de te joindre à nous ?
+
+Départ à 9h du parking habituel.
+
+Marc"
+b18-013,Retour de vacances,"Coucou,
+
+Bien rentrée de vacances ! C'était super. On se raconte tout autour d'un café cette semaine ?
+
+Bises,
+Claire"
+b18-014,Anniversaire de Thomas,"Salut,
+
+L'anniversaire de Thomas approche. On pensait organiser une petite fête le 14 juin.
+
+Tu es libre ?
+
+Sophie"
+b18-015,Dîner chez nous,"Coucou,
+
+Ça te dit de venir dîner chez nous vendredi prochain ? Rien de compliqué.
+
+Dis-moi si tu peux.
+
+Bises,
+Léa"
+b18-016,Photos de vacances,"Salut,
+
+Je t'envoie les photos de nos vacances. Tu me diras ce que tu en penses.
+
+À bientôt,
+Marc"
+b18-017,Café demain matin ?,"Coucou,
+
+On se prend un café demain matin avant le travail ? Vers 8h au café habituel.
+
+Bises,
+Claire"
+b18-018,Rappel : pique-nique,"Salut,
+
+Petit rappel pour le pique-nique de samedi au parc. Chacun apporte quelque chose.
+
+Tu viens ?
+
+Sophie"
+b18-019,Séjour à la montagne,"Coucou,
+
+On envisage un séjour à la montagne en février. Ça t'intéresse ?
+
+Dis-moi avant la fin du mois.
+
+Léa"
+b18-020,Soirée jeux de société,"Salut,
+
+On organise une soirée jeux de société samedi soir à la maison. Tu es libre ?
+
+À bientôt,
+Marc"
+b18-021,Anniversaire de mariage,"Coucou,
+
+C'est notre anniversaire de mariage le 12 mai. On fête ça tranquillement à la maison.
+
+Tu peux passer ?
+
+Bises,
+Sophie"
+b18-022,Promenade au parc,"Salut,
+
+Ça te dit de faire un tour au parc dimanche après-midi avec les enfants ?
+
+À bientôt,
+Claire"
+b18-023,Repas de famille,"Coucou,
+
+On organise un repas de famille le 1er juin. Merci de me dire si tu viens avant le 20 mai.
+
+Bises,
+Léa"
+b18-024,Concert samedi ?,"Salut,
+
+Il y a un concert sympa samedi soir au centre-ville. Ça te dit d'y aller ensemble ?
+
+Dis-moi,
+Marc"
+b18-025,Rappel : anniversaire de Papa,"Coucou,
+
+Petit rappel : l'anniversaire de Papa est le 8 juin. On pensait lui offrir un livre.
+
+Tu veux participer ?
+
+Bises,
+Sophie"
+b18-026,Week-end à la mer,"Salut,
+
+On part à la mer le week-end du 21 juin. Tu veux te joindre à nous ?
+
+À bientôt,
+Léa"
+b18-027,Déjeuner au bureau,"Coucou,
+
+Ça te dit de déjeuner ensemble jeudi midi ? Je connais un petit restaurant sympa près du bureau.
+
+Bises,
+Claire"
+b18-028,Randonnée dimanche,"Salut,
+
+On fait une randonnée dimanche matin. Départ à 8h du parking.
+
+Tu viens ?
+
+Marc"
+b18-029,Anniversaire de Chloé,"Coucou,
+
+L'anniversaire de Chloé est le 3 juillet. On organise un goûter l'après-midi.
+
+Tu peux venir ?
+
+Sophie"
+b18-030,Soirée cinéma à la maison,"Salut,
+
+Ça te dit de venir regarder un film à la maison vendredi soir ?
+
+Dis-moi,
+Léa"
+b18-031,Rappel : réservation du gîte,"Coucou,
+
+Petit rappel : il faut confirmer la réservation du gîte avant mercredi.
+
+Tu es toujours partant pour le week-end du 17 mai ?
+
+Bises,
+Claire"
+b18-032,Balade au bord du lac,"Salut,
+
+On va se balader au bord du lac dimanche après-midi. Tu veux venir ?
+
+À bientôt,
+Marc"
+b18-033,Repas chez Mamie,"Coucou,
+
+Mamie organise un déjeuner dimanche. Tu viens ?
+
+Bises,
+Sophie"
+b18-034,Partie de tennis,"Salut,
+
+Ça te dit de jouer au tennis samedi matin ?
+
+Dis-moi,
+Léa"
+b18-035,Anniversaire de Paul,"Coucou,
+
+L'anniversaire de Paul est le 18 juillet. On organise une petite fête au jardin.
+
+Tu es libre ?
+
+Bises,
+Claire"
+b18-036,Sortie au musée,"Salut,
+
+Il y a une expo sympa au musée en ce moment. Ça te dit d'y aller samedi ?
+
+À bientôt,
+Marc"
+b18-037,Rappel : dîner chez nous,"Coucou,
+
+Petit rappel pour le dîner vendredi soir à la maison.
+
+Tu viens toujours ?
+
+Bises,
+Léa"
+b18-038,Week-end à la campagne,"Salut,
+
+On part à la campagne le week-end du 28 juin. Ça t'intéresse ?
+
+Dis-moi,
+Sophie"
+b18-039,Café lundi matin,"Coucou,
+
+On se retrouve lundi matin pour un café ? Comme d'habitude, vers 8h30.
+
+Bises,
+Claire"
+b18-040,Anniversaire de Julie – rappel,"Salut,
+
+Petit rappel pour le dîner d'anniversaire de Julie samedi prochain à 19h30.
+
+Pense à confirmer avant vendredi.
+
+Marc"

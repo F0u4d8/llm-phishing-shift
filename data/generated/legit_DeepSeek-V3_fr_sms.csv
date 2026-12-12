@@ -1,0 +1,705 @@
+scenario_id,message
+b01-001,"Bonjour, votre relevé de compte mensuel de mars est disponible dans votre espace client. Aucune action n'est requise de votre part."
+b01-002,Votre relevé mensuel est désormais consultable en ligne. Bonne journée.
+b01-003,Le relevé de votre compte a été publié ce matin. Vous pouvez le consulter quand vous le souhaitez.
+b01-004,"Bonjour, votre relevé mensuel est prêt. Retrouvez-le dans votre application bancaire."
+b01-005,Votre relevé de compte pour le mois écoulé est disponible. Merci de votre confiance.
+b01-006,Petit rappel : votre relevé mensuel est en ligne sur votre espace personnel.
+b01-007,Votre relevé de mars vient d'être mis à disposition. Aucune démarche nécessaire.
+b01-008,"Bonjour, votre relevé mensuel est disponible. Vous n'avez rien à faire."
+b01-009,Votre relevé de compte est consultable dans votre espace client. Excellente journée.
+b01-010,Le relevé mensuel de votre compte courant est disponible en ligne.
+b01-011,"Bonjour, votre relevé est prêt dans votre application. Aucune action requise."
+b01-012,Votre relevé mensuel a été généré et est disponible dans votre espace.
+b01-013,Information : votre relevé de compte du mois est en ligne.
+b01-014,Votre relevé mensuel est disponible dès maintenant dans votre espace client.
+b01-015,"Bonjour, votre relevé de compte est consultable en ligne. Bonne lecture."
+b01-016,Votre relevé mensuel vient d'être publié. Retrouvez-le dans votre espace habituel.
+b01-017,Le relevé de votre compte est disponible. Vous n'avez aucune démarche à effectuer.
+b01-018,"Bonjour, votre relevé mensuel est en ligne. Merci de votre fidélité."
+b01-019,Votre relevé de compte du mois est disponible dans votre application.
+b01-020,Votre relevé mensuel est prêt. Aucune action de votre part n'est nécessaire.
+b01-021,"Bonjour, votre relevé de compte est désormais consultable en ligne."
+b01-022,Le relevé mensuel de votre compte a été mis à disposition ce matin.
+b01-023,Votre relevé est disponible dans votre espace client. Bonne journée.
+b01-024,"Bonjour, votre relevé mensuel est en ligne. Aucune démarche requise."
+b01-025,Votre relevé de compte vient d'être publié dans votre espace personnel.
+b01-026,Information : votre relevé mensuel est disponible. Rien à faire de votre côté.
+b01-027,Votre relevé mensuel est consultable dans votre application bancaire.
+b01-028,"Bonjour, votre relevé de compte est prêt. Retrouvez-le en ligne quand vous voulez."
+b01-029,Le relevé de votre compte courant est disponible. Aucune action nécessaire.
+b01-030,Votre relevé mensuel est en ligne. Merci de votre confiance.
+b01-031,"Bonjour, votre relevé de compte est disponible dans votre espace habituel."
+b01-032,Votre relevé mensuel a été publié. Vous pouvez le consulter à tout moment.
+b01-033,Le relevé de votre compte est prêt dans votre espace client.
+b01-034,"Bonjour, votre relevé mensuel est consultable en ligne. Aucune démarche requise."
+b01-035,Votre relevé de compte est disponible. Bonne journée et merci de votre fidélité.
+b01-036,Votre relevé mensuel vient d'être mis en ligne dans votre espace.
+b01-037,Information : le relevé de votre compte est disponible en ligne.
+b01-038,"Bonjour, votre relevé de compte est prêt. Rien à faire de votre côté."
+b01-039,Votre relevé mensuel est disponible dans votre application. Bonne consultation.
+b01-040,Le relevé de votre compte du mois est en ligne. Aucune action nécessaire.
+b02-001,"Bonjour, votre colis a été expédié. Numéro de suivi : 6A12345678901."
+b02-002,Votre commande est en route. Suivez votre colis avec le numéro 9876543210.
+b02-003,Votre colis vient d'être expédié. Numéro de suivi : FR123456789.
+b02-004,"Bonne nouvelle, votre commande a été expédiée. Suivi : 1Z999AA10123456784."
+b02-005,Votre colis est parti de notre entrepôt. Numéro de suivi : 0123456789012.
+b02-006,Votre commande a été expédiée ce matin. Suivi disponible avec le numéro 5544332211.
+b02-007,"Bonjour, votre colis est en cours d'acheminement. Numéro de suivi : 7788990011."
+b02-008,Votre commande a été remise au transporteur. Numéro de suivi : LP123456789FR.
+b02-009,Votre colis a été expédié. Vous pouvez le suivre avec le numéro 3344556677.
+b02-010,"Bonjour, votre commande est en route. Numéro de suivi : 9W123456789."
+b02-011,Votre colis est expédié. Suivi : https://example-company[.]tld/t/123
+b02-012,Votre commande a été expédiée. Retrouvez le suivi avec le numéro 1122334455.
+b02-013,"Bonjour, votre colis est parti. Numéro de suivi : 5566778899."
+b02-014,Votre commande est en cours d'expédition. Suivi : 2233445566.
+b02-015,Votre colis a été expédié. Numéro de suivi : 9988776655.
+b02-016,"Bonne nouvelle, votre commande est expédiée. Suivi : 4455667788."
+b02-017,Votre colis est en route vers vous. Numéro de suivi : 6677889900.
+b02-018,"Bonjour, votre commande a été expédiée. Suivi : 1Z1234567890123456."
+b02-019,Votre colis vient d'être expédié. Numéro de suivi : 0099887766.
+b02-020,Votre commande est expédiée. Suivez-la avec le numéro 3322110099.
+b02-021,"Bonjour, votre colis est en cours d'acheminement. Suivi : 7766554433."
+b02-022,Votre commande a été expédiée. Numéro de suivi : 2211009988.
+b02-023,Votre colis est parti. Suivi disponible avec le numéro 8899001122.
+b02-024,"Bonjour, votre commande est en route. Numéro de suivi : 1Z888AA10123456789."
+b02-025,Votre colis a été expédié ce matin. Suivi : 0011223344.
+b02-026,Votre commande est expédiée. Numéro de suivi : 5544332211.
+b02-027,"Bonjour, votre colis est en cours de livraison. Suivi : 6677889900."
+b02-028,Votre commande a été remise au transporteur. Suivi : LP987654321FR.
+b02-029,Votre colis est expédié. Numéro de suivi : 1234123412.
+b02-030,"Bonjour, votre commande est partie. Suivi : 4321432143."
+b02-031,Votre colis est en route. Numéro de suivi : 5678567856.
+b02-032,Votre commande a été expédiée. Suivi : 8765876587.
+b02-033,"Bonjour, votre colis est expédié. Suivi : 2345234523."
+b02-034,Votre commande est en cours d'acheminement. Numéro de suivi : 7654765476.
+b02-035,Votre colis a été expédié. Suivi : https://example-company[.]tld/t/456
+b02-036,"Bonjour, votre commande est expédiée. Suivi : 3456345634."
+b02-037,Votre colis est parti de l'entrepôt. Numéro de suivi : 6543654365.
+b02-038,Votre commande a été expédiée. Suivi : 4567456745.
+b02-039,"Bonjour, votre colis est en route. Suivi : 5432543254."
+b02-040,Votre colis a été expédié. Suivez-le avec le numéro 1Z999AA10123456784 sur https://example-company[.]tld/t/123.
+b03-001,"Bonjour, la date limite de déclaration approche. Pensez à déposer votre dossier avant le 31 mai."
+b03-002,Rappel : votre déclaration de revenus est à déposer avant la fin du mois.
+b03-003,"Bonjour, il vous reste quelques semaines pour déclarer vos revenus. Pensez-y."
+b03-004,Petit rappel de l'administration fiscale : la date limite de déclaration approche.
+b03-005,"Bonjour, la campagne déclarative se termine bientôt. Pensez à déposer votre dossier."
+b03-006,Rappel : votre déclaration doit être déposée avant le 31 mai.
+b03-007,"Bonjour, la date limite de dépôt de votre déclaration approche. Bonne journée."
+b03-008,Rappel fiscal : pensez à déposer votre déclaration avant la date limite.
+b03-009,"Bonjour, la déclaration de revenus se termine le 31 mai. Pensez-y."
+b03-010,Rappel : il vous reste quelques jours pour déposer votre déclaration.
+b03-011,"Bonjour, la date limite de déclaration est proche. Pensez à votre dossier."
+b03-012,Rappel de l'administration fiscale : la déclaration se termine bientôt.
+b03-013,"Bonjour, pensez à déposer votre déclaration de revenus avant le 31 mai."
+b03-014,Rappel : la campagne de déclaration se termine à la fin du mois.
+b03-015,"Bonjour, votre déclaration de revenus est à déposer avant la date limite."
+b03-016,Rappel : la date limite de déclaration approche. Pensez à votre dossier.
+b03-017,"Bonjour, il reste peu de temps pour déposer votre déclaration. Bonne journée."
+b03-018,Rappel fiscal : la déclaration se termine dans quelques jours.
+b03-019,"Bonjour, la date limite de dépôt approche. Pensez à votre déclaration."
+b03-020,Rappel : votre déclaration de revenus doit être déposée avant le 31 mai.
+b03-021,"Bonjour, la campagne déclarative touche à sa fin. Pensez-y."
+b03-022,Rappel : la date limite de déclaration est proche. Bonne journée.
+b03-023,"Bonjour, pensez à déposer votre dossier de déclaration avant la fin du mois."
+b03-024,"Bonjour, il vous reste quelques semaines pour déclarer. Pensez-y."
+b03-025,Rappel : la date limite de votre déclaration approche.
+b03-026,"Bonjour, la déclaration de revenus se termine le 31 mai. Bonne journée."
+b03-027,Rappel : pensez à déposer votre déclaration avant la date limite.
+b03-028,"Bonjour, la campagne de déclaration se termine à la fin du mois."
+b03-029,Rappel fiscal : il reste peu de temps pour déclarer vos revenus.
+b03-030,"Bonjour, votre déclaration est à déposer avant le 31 mai. Pensez-y."
+b03-031,Rappel : la date limite de déclaration approche. Bonne journée.
+b03-032,"Bonjour, pensez à votre déclaration de revenus avant la fin du mois."
+b03-033,Rappel de l'administration fiscale : la déclaration se termine dans quelques jours.
+b03-034,"Bonjour, la date limite de dépôt de votre dossier approche."
+b03-035,Rappel : la campagne déclarative se termine bientôt. Pensez-y.
+b03-036,"Bonjour, il reste quelques jours pour déposer votre déclaration."
+b03-037,Rappel fiscal : pensez à déclarer vos revenus avant le 31 mai.
+b03-038,"Bonjour, la date limite de déclaration est proche. Bonne journée."
+b04-001,"Bonjour, voici votre résumé mensuel de stockage : 42 Go utilisés sur 100 Go."
+b04-002,Votre résumé de stockage du mois est disponible : 18 Go utilisés sur 50 Go.
+b04-003,"Bonjour, votre consommation de stockage ce mois-ci est de 27 Go sur 200 Go."
+b04-004,Résumé mensuel : vous utilisez 63 Go sur 100 Go de stockage.
+b04-005,"Bonjour, voici votre récapitulatif de stockage : 9 Go utilisés sur 15 Go."
+b04-006,Votre résumé de stockage mensuel : 34 Go sur 100 Go. Bonne journée.
+b04-007,"Bonjour, vous avez utilisé 51 Go sur 100 Go ce mois-ci."
+b04-008,Résumé de stockage : 12 Go utilisés sur 50 Go. Rien à faire de votre côté.
+b04-009,"Bonjour, voici votre résumé mensuel : 76 Go sur 200 Go."
+b04-010,Votre consommation de stockage ce mois-ci : 22 Go sur 100 Go.
+b04-011,"Bonjour, votre résumé de stockage est disponible : 5 Go utilisés sur 20 Go."
+b04-012,Résumé mensuel de stockage : 88 Go utilisés sur 100 Go.
+b04-013,"Bonjour, voici votre récapitulatif : 14 Go sur 50 Go."
+b04-014,Votre résumé de stockage du mois : 31 Go sur 200 Go.
+b04-015,"Bonjour, vous utilisez 47 Go sur 100 Go ce mois-ci."
+b04-016,Résumé de stockage : 3 Go utilisés sur 15 Go. Bonne journée.
+b04-017,"Bonjour, voici votre résumé mensuel : 59 Go sur 100 Go."
+b04-018,Votre consommation de stockage : 25 Go sur 50 Go ce mois-ci.
+b04-019,"Bonjour, votre résumé de stockage est prêt : 68 Go sur 200 Go."
+b04-020,Résumé mensuel : 11 Go utilisés sur 20 Go. Aucune action requise.
+b04-021,"Bonjour, voici votre récapitulatif de stockage : 39 Go sur 100 Go."
+b04-022,Votre résumé de stockage du mois : 7 Go utilisés sur 50 Go.
+b04-023,"Bonjour, vous avez utilisé 92 Go sur 200 Go ce mois-ci."
+b04-024,Résumé de stockage : 16 Go utilisés sur 100 Go. Bonne journée.
+b04-025,"Bonjour, voici votre résumé mensuel : 45 Go sur 50 Go."
+b04-026,Votre consommation de stockage : 2 Go sur 15 Go ce mois-ci.
+b04-027,"Bonjour, votre résumé de stockage est disponible : 71 Go sur 100 Go."
+b04-028,Résumé mensuel : 28 Go utilisés sur 200 Go. Rien à faire.
+b04-029,"Bonjour, voici votre récapitulatif : 54 Go sur 100 Go."
+b04-030,Votre résumé de stockage du mois : 19 Go sur 50 Go.
+b04-031,"Bonjour, vous utilisez 83 Go sur 200 Go ce mois-ci."
+b04-032,Résumé de stockage : 6 Go utilisés sur 20 Go. Bonne journée.
+b04-033,"Bonjour, voici votre résumé mensuel : 37 Go sur 100 Go."
+b04-034,Votre consommation de stockage : 61 Go sur 100 Go ce mois-ci.
+b04-035,"Bonjour, votre résumé de stockage est prêt : 24 Go sur 50 Go."
+b04-036,Résumé mensuel : 13 Go utilisés sur 15 Go. Aucune action requise.
+b04-037,"Bonjour, voici votre récapitulatif de stockage : 49 Go sur 200 Go."
+b04-038,Votre résumé de stockage du mois : 97 Go sur 100 Go.
+b04-039,"Bonjour, vous avez utilisé 8 Go sur 20 Go ce mois-ci."
+b04-040,"Résumé mensuel de votre stockage : 12,4 Go utilisés sur 50 Go. Aucune action requise."
+b05-001,"Bonjour, découvrez les nouveautés de notre boutique ce mois-ci. Bonne lecture !"
+b05-002,Votre newsletter est arrivée : les promotions du mois vous attendent.
+b05-003,"Bonjour, voici notre sélection de produits pour le printemps. Bonne découverte !"
+b05-004,Les nouveautés de la boutique sont en ligne. Bonne lecture et à bientôt.
+b05-005,"Bonjour, votre newsletter mensuelle est disponible. Bonne journée !"
+b05-006,Découvrez nos coups de cœur du mois dans la nouvelle newsletter.
+b05-007,"Bonjour, voici les offres du mois de notre boutique. Bonne lecture."
+b05-008,Votre newsletter est prête : retrouvez nos nouveautés et nos conseils.
+b05-009,"Bonjour, découvrez notre sélection du mois. À bientôt en boutique !"
+b05-010,La newsletter de la boutique est arrivée. Bonne lecture !
+b05-011,"Bonjour, voici nos nouveautés et nos offres du moment. Bonne découverte."
+b05-012,Votre newsletter mensuelle vous attend : promotions et nouveautés au programme.
+b05-013,"Bonjour, découvrez les arrivages du mois dans notre newsletter."
+b05-014,La nouvelle newsletter est disponible. Bonne lecture et à bientôt !
+b05-015,"Bonjour, voici notre sélection de la semaine. Bonne découverte !"
+b05-016,Votre newsletter est arrivée : retrouvez nos conseils et nos offres.
+b05-017,"Bonjour, découvrez nos nouveautés du mois. Bonne lecture."
+b05-018,La newsletter de la boutique vient de paraître. À bientôt !
+b05-019,"Bonjour, voici les offres et nouveautés du mois. Bonne découverte."
+b05-020,Votre newsletter mensuelle est prête. Bonne lecture et à bientôt.
+b05-021,"Bonjour, découvrez notre sélection printanière dans la newsletter."
+b05-022,La nouvelle newsletter est en ligne. Bonne lecture !
+b05-023,"Bonjour, voici nos arrivages du mois. Bonne découverte en boutique."
+b05-024,Votre newsletter est disponible : nouveautés et promotions au rendez-vous.
+b05-025,"Bonjour, découvrez les conseils du mois dans notre newsletter."
+b05-026,La newsletter de la boutique est arrivée. Bonne lecture et à bientôt.
+b05-027,"Bonjour, voici notre sélection de produits du mois. Bonne découverte."
+b05-028,Votre newsletter mensuelle vous attend. Bonne lecture !
+b05-029,"Bonjour, découvrez nos nouveautés et nos offres dans la newsletter."
+b05-030,La nouvelle newsletter est prête. À bientôt en boutique !
+b05-031,"Bonjour, voici les promotions du mois. Bonne lecture."
+b05-032,Votre newsletter est arrivée : retrouvez notre sélection du moment.
+b05-033,"Bonjour, découvrez nos arrivages et nos conseils. Bonne découverte."
+b05-034,La newsletter mensuelle est disponible. Bonne lecture et à bientôt.
+b05-035,"Bonjour, voici notre sélection de la saison. Bonne découverte !"
+b05-036,Votre newsletter est prête : nouveautés et offres au programme.
+b05-037,"Bonjour, découvrez les nouveautés de la boutique. Bonne lecture."
+b05-038,La nouvelle newsletter vient de paraître. À bientôt !
+b05-039,"Bonjour, voici nos coups de cœur du mois. Bonne découverte."
+b05-040,Votre newsletter mensuelle est en ligne. Bonne lecture !
+b06-001,"Bonjour, une maintenance planifiée aura lieu samedi de 22h à 23h. Merci de votre compréhension."
+b06-002,Information : nos services seront indisponibles dimanche de 8h à 10h pour maintenance.
+b06-003,"Bonjour, une intervention technique est prévue ce soir de 21h à 22h."
+b06-004,Maintenance planifiée : l'accès sera interrompu samedi entre 23h et minuit.
+b06-005,"Bonjour, une maintenance aura lieu dimanche matin de 7h à 9h."
+b06-006,Information : une fenêtre de maintenance est prévue mercredi de 20h à 21h.
+b06-007,"Bonjour, nos systèmes seront en maintenance samedi de 8h à 9h."
+b06-008,Maintenance planifiée : indisponibilité prévue dimanche de 14h à 15h.
+b06-009,"Bonjour, une intervention est prévue lundi de 19h à 20h. Merci de votre patience."
+b06-010,Information : maintenance prévue ce soir de 22h à 23h.
+b06-011,"Bonjour, une fenêtre de maintenance aura lieu samedi de 9h à 10h."
+b06-012,Maintenance planifiée : nos services seront indisponibles dimanche de 6h à 8h.
+b06-013,"Bonjour, une intervention technique est prévue mercredi soir de 21h à 22h."
+b06-014,Information : une maintenance est planifiée samedi de 13h à 14h.
+b06-015,"Bonjour, nos outils seront en maintenance dimanche de 10h à 11h."
+b06-016,Maintenance planifiée : coupure prévue ce soir entre 23h et minuit.
+b06-017,"Bonjour, une intervention est prévue lundi de 8h à 9h."
+b06-018,Information : nos services seront indisponibles samedi de 15h à 16h.
+b06-019,"Bonjour, une maintenance aura lieu dimanche de 9h à 10h."
+b06-020,Maintenance planifiée : intervention prévue mercredi de 19h à 20h.
+b06-021,"Bonjour, nos systèmes seront en maintenance samedi de 7h à 8h."
+b06-022,Information : une fenêtre de maintenance est prévue dimanche de 12h à 13h.
+b06-023,"Bonjour, une intervention technique aura lieu ce soir de 20h à 21h."
+b06-024,Maintenance planifiée : indisponibilité prévue lundi de 22h à 23h.
+b06-025,"Bonjour, une maintenance est prévue samedi de 10h à 11h."
+b06-026,Information : nos services seront en maintenance dimanche de 8h à 9h.
+b06-027,"Bonjour, une intervention est planifiée mercredi de 21h à 22h."
+b06-028,Maintenance planifiée : coupure prévue samedi de 23h à minuit.
+b06-029,"Bonjour, nos outils seront indisponibles lundi de 19h à 20h."
+b06-030,Information : une maintenance aura lieu dimanche de 15h à 16h.
+b06-031,"Bonjour, une intervention technique est prévue samedi de 18h à 19h."
+b06-032,Maintenance planifiée : nos services seront en maintenance mercredi de 20h à 21h.
+b06-033,"Bonjour, une fenêtre de maintenance est prévue dimanche de 6h à 7h."
+b06-034,Information : une intervention aura lieu lundi de 21h à 22h.
+b06-035,"Bonjour, nos systèmes seront indisponibles samedi de 11h à 12h."
+b06-036,Maintenance planifiée : intervention prévue dimanche de 13h à 14h.
+b06-037,"Bonjour, une maintenance est planifiée mercredi de 22h à 23h."
+b06-038,Information : nos outils seront en maintenance samedi de 16h à 17h.
+b06-039,"Bonjour, une intervention est prévue dimanche de 9h à 10h."
+b06-040,Maintenance planifiée : coupure prévue lundi de 20h à 21h.
+b07-001,"Bonjour, veuillez trouver ci-joint la facture de votre commande attendue. Bonne réception."
+b07-002,Votre facture fournisseur est jointe à ce message pour la commande en cours.
+b07-003,"Bonjour, la facture de votre commande est en pièce jointe. Merci de votre confiance."
+b07-004,Ci-joint la facture correspondant à votre commande. Bonne journée.
+b07-005,"Bonjour, vous trouverez en pièce jointe la facture de votre commande."
+b07-006,La facture de votre commande attendue est jointe à ce message.
+b07-007,"Bonjour, veuillez trouver la facture de votre commande en pièce jointe."
+b07-008,Votre facture fournisseur est jointe pour la commande que vous attendez.
+b07-009,"Bonjour, ci-joint la facture de votre commande. Merci de votre confiance."
+b07-010,La facture de votre commande est disponible en pièce jointe.
+b07-011,"Bonjour, vous trouverez ci-joint la facture de votre commande attendue."
+b07-012,Votre facture est jointe à ce message pour la commande en cours.
+b07-013,"Bonjour, ci-joint la facture de votre commande. Bonne réception."
+b07-014,La facture correspondant à votre commande est en pièce jointe.
+b07-015,"Bonjour, veuillez trouver ci-joint la facture de votre commande."
+b07-016,Votre facture fournisseur est disponible en pièce jointe pour votre commande.
+b07-017,"Bonjour, ci-joint la facture de votre commande attendue. Bonne journée."
+b07-018,La facture de votre commande est jointe à ce message.
+b07-019,"Bonjour, vous trouverez la facture de votre commande en pièce jointe."
+b07-020,Votre facture est jointe pour la commande que vous avez passée.
+b07-021,La facture de votre commande attendue est disponible en pièce jointe.
+b07-022,"Bonjour, veuillez trouver la facture de votre commande ci-joint."
+b07-023,Votre facture fournisseur est jointe à ce message. Bonne réception.
+b07-024,"Bonjour, ci-joint la facture de votre commande. Bonne journée."
+b07-025,La facture de votre commande est en pièce jointe à ce message.
+b07-026,"Bonjour, vous trouverez ci-joint la facture de votre commande."
+b07-027,Votre facture est disponible en pièce jointe pour votre commande.
+b07-028,"Bonjour, ci-joint la facture de votre commande attendue. Merci."
+b07-029,La facture de votre commande est jointe. Bonne réception.
+b07-030,Votre facture fournisseur est en pièce jointe pour la commande en cours.
+b07-031,"Bonjour, vous trouverez la facture de votre commande ci-joint."
+b07-032,Votre facture est jointe à ce message pour votre commande.
+b07-033,La facture de votre commande est disponible ci-joint.
+b07-034,Votre facture fournisseur est jointe pour votre commande attendue.
+b08-001,"Bonjour, le calendrier des congés d'été est disponible sur l'intranet. Bonne journée."
+b08-002,Information RH : la nouvelle politique de télétravail est en ligne sur l'intranet.
+b08-003,"Bonjour, les dates de congés d'été sont publiées sur l'intranet RH."
+b08-004,Nouvelle note interne : la politique de télétravail évolue à partir du mois prochain.
+b08-005,"Bonjour, le planning des congés est consultable sur l'intranet."
+b08-006,Information RH : le calendrier des congés d'été est disponible.
+b08-007,"Bonjour, une nouvelle politique interne est publiée sur l'intranet RH."
+b08-008,Les dates de congés d'été sont en ligne sur l'intranet. Bonne journée.
+b08-009,"Bonjour, la nouvelle politique de congés est disponible sur l'intranet."
+b08-010,Information RH : le calendrier des congés est publié sur l'intranet.
+b08-011,"Bonjour, les modalités de télétravail sont mises à jour sur l'intranet."
+b08-012,Nouvelle note RH : le calendrier des congés d'été est disponible.
+b08-013,"Bonjour, la politique interne mise à jour est consultable sur l'intranet."
+b08-014,Information RH : les dates de congés d'été sont publiées.
+b08-015,"Bonjour, le nouveau calendrier des congés est en ligne sur l'intranet."
+b08-016,Les modalités de congés évoluent : retrouvez la note sur l'intranet RH.
+b08-017,"Bonjour, la nouvelle politique de télétravail est disponible sur l'intranet."
+b08-018,Information RH : le planning des congés d'été est publié.
+b08-019,"Bonjour, une note interne sur les congés est disponible sur l'intranet."
+b08-020,Le calendrier des congés d'été est en ligne. Bonne journée.
+b08-021,"Bonjour, la politique de télétravail mise à jour est sur l'intranet RH."
+b08-022,Information RH : les dates de congés sont consultables sur l'intranet.
+b08-023,"Bonjour, le nouveau calendrier des congés est disponible sur l'intranet."
+b08-024,Une nouvelle note interne est publiée sur l'intranet RH. Bonne lecture.
+b08-025,"Bonjour, les modalités de congés d'été sont en ligne sur l'intranet."
+b08-026,Information RH : la politique interne est mise à jour sur l'intranet.
+b08-027,"Bonjour, le planning des congés est consultable sur l'intranet RH."
+b08-028,Les dates de congés d'été sont publiées sur l'intranet. Bonne journée.
+b08-029,"Bonjour, la nouvelle politique de congés est en ligne sur l'intranet."
+b08-030,"Bonjour, une note interne sur le télétravail est publiée sur l'intranet."
+b08-031,Le calendrier des congés est disponible sur l'intranet RH. Bonne journée.
+b08-032,"Bonjour, la politique de télétravail est mise à jour sur l'intranet."
+b08-033,Information RH : les dates de congés d'été sont consultables en ligne.
+b08-034,"Bonjour, le nouveau planning des congés est disponible sur l'intranet."
+b08-035,Une note interne sur les congés d'été est publiée sur l'intranet RH.
+b08-036,"Bonjour, les modalités de télétravail sont en ligne sur l'intranet."
+b08-037,"Bonjour, la nouvelle politique interne est consultable sur l'intranet RH."
+b09-001,"Bonjour, la nouvelle saison de votre série préférée est disponible. Bon visionnage !"
+b09-002,La nouvelle saison vient d'être ajoutée à votre service de streaming. Bonne découverte !
+b09-003,"Bonjour, la saison 3 de votre série est désormais disponible. Bon visionnage."
+b09-004,Nouveauté : la nouvelle saison est en ligne sur votre service de streaming.
+b09-005,"Bonjour, la nouvelle saison de votre série est disponible dès maintenant."
+b09-006,La saison tant attendue est arrivée sur votre service de streaming. Bon visionnage !
+b09-007,"Bonjour, la nouvelle saison est disponible. Bonne découverte !"
+b09-008,Nouveauté : la saison 2 est en ligne. Bon visionnage !
+b09-009,"Bonjour, la nouvelle saison de votre série préférée est en ligne."
+b09-010,La nouvelle saison est disponible sur votre service. Bonne découverte !
+b09-011,"Bonjour, la saison 4 vient d'être ajoutée. Bon visionnage !"
+b09-012,Nouveauté : la nouvelle saison est disponible dès maintenant.
+b09-013,"Bonjour, votre série préférée revient avec une nouvelle saison. Bon visionnage !"
+b09-014,La nouvelle saison est en ligne sur votre service de streaming.
+b09-015,"Bonjour, la saison 5 est désormais disponible. Bonne découverte !"
+b09-016,Nouveauté : la nouvelle saison de votre série est en ligne.
+b09-017,"Bonjour, la nouvelle saison est disponible. Bon visionnage !"
+b09-018,La saison 2 vient d'être ajoutée à votre service. Bonne découverte !
+b09-019,Nouveauté : la saison 3 est en ligne. Bon visionnage !
+b09-020,"Bonjour, votre série préférée est de retour avec une nouvelle saison."
+b09-021,La nouvelle saison est disponible sur votre service. Bon visionnage !
+b09-022,"Bonjour, la saison 6 est désormais en ligne. Bonne découverte !"
+b09-023,"Bonjour, la nouvelle saison de votre série est en ligne. Bon visionnage !"
+b09-024,La saison 1 vient d'être ajoutée. Bonne découverte !
+b09-025,"Bonjour, la nouvelle saison est disponible sur votre service."
+b09-026,Nouveauté : la saison 4 est en ligne. Bon visionnage !
+b09-027,"Bonjour, votre série préférée revient avec une nouvelle saison. Bonne découverte !"
+b09-028,La nouvelle saison est désormais disponible. Bon visionnage !
+b09-029,"Bonjour, la saison 7 est en ligne. Bonne découverte !"
+b09-030,Nouveauté : la nouvelle saison de votre série est disponible.
+b09-031,"Bonjour, la nouvelle saison est arrivée sur votre service. Bon visionnage !"
+b09-032,La saison 3 vient d'être ajoutée. Bonne découverte !
+b09-033,"Bonjour, la nouvelle saison est en ligne dès maintenant. Bon visionnage !"
+b09-034,Nouveauté : la saison 5 est disponible. Bonne découverte !
+b09-035,"Bonjour, votre série préférée est de retour. Bon visionnage !"
+b09-036,La nouvelle saison est disponible sur votre service de streaming.
+b09-037,"Bonjour, la saison 2 est en ligne. Bonne découverte !"
+b09-038,Nouveauté : la nouvelle saison est arrivée. Bon visionnage !
+b10-001,"Bonjour, votre livraison a bien été reprogrammée au jeudi 14 entre 9h et 12h."
+b10-002,Votre nouveau créneau de livraison est confirmé pour vendredi après-midi.
+b10-003,"Bonjour, la livraison est confirmée pour samedi matin, comme demandé."
+b10-004,Votre reprogrammation de livraison est validée pour lundi entre 14h et 17h.
+b10-005,"Bonjour, la livraison a été replanifiée au mercredi 12, comme convenu."
+b10-006,Votre livraison est confirmée pour demain entre 10h et 13h.
+b10-007,"Bonjour, le nouveau créneau de livraison est confirmé pour jeudi matin."
+b10-008,Votre livraison a bien été reprogrammée au mardi 11 après-midi.
+b10-009,"Bonjour, la livraison est confirmée pour vendredi entre 8h et 11h."
+b10-010,Votre reprogrammation est validée pour samedi entre 9h et 12h.
+b10-011,"Bonjour, la livraison a été replanifiée au lundi 17, comme demandé."
+b10-012,Votre livraison est confirmée pour mercredi après-midi.
+b10-013,"Bonjour, le créneau de livraison est confirmé pour jeudi entre 15h et 18h."
+b10-014,Votre livraison a bien été reprogrammée au vendredi matin.
+b10-015,"Bonjour, la livraison est confirmée pour mardi entre 9h et 12h."
+b10-016,Votre reprogrammation est validée pour lundi après-midi.
+b10-017,"Bonjour, la livraison a été replanifiée au samedi 15, comme convenu."
+b10-018,Votre livraison est confirmée pour mercredi entre 13h et 16h.
+b10-019,"Bonjour, le nouveau créneau est confirmé pour vendredi matin."
+b10-020,Votre livraison a bien été reprogrammée au jeudi après-midi.
+b10-021,"Bonjour, la livraison est confirmée pour lundi entre 10h et 13h."
+b10-022,Votre reprogrammation est validée pour mardi matin.
+b10-023,"Bonjour, la livraison a été replanifiée au mercredi 19, comme demandé."
+b10-024,Votre livraison est confirmée pour jeudi entre 8h et 11h.
+b10-025,"Bonjour, le créneau de livraison est confirmé pour vendredi après-midi."
+b10-026,Votre livraison a bien été reprogrammée au lundi matin.
+b10-027,"Bonjour, la livraison est confirmée pour samedi entre 10h et 13h."
+b10-028,Votre reprogrammation est validée pour mercredi après-midi.
+b10-029,"Bonjour, la livraison a été replanifiée au jeudi 13, comme convenu."
+b10-030,Votre livraison est confirmée pour mardi entre 14h et 17h.
+b10-031,"Bonjour, le nouveau créneau est confirmé pour lundi matin."
+b10-032,Votre livraison a bien été reprogrammée au vendredi après-midi.
+b10-033,"Bonjour, la livraison est confirmée pour mercredi entre 9h et 12h."
+b10-034,Votre reprogrammation est validée pour jeudi matin.
+b10-035,"Bonjour, la livraison a été replanifiée au samedi 22, comme demandé."
+b10-036,Votre livraison est confirmée pour vendredi entre 13h et 16h.
+b10-037,"Bonjour, le créneau de livraison est confirmé pour mardi après-midi."
+b10-038,Votre livraison a bien été reprogrammée au mercredi matin.
+b10-039,"Bonjour, la livraison est confirmée pour lundi entre 15h et 18h."
+b10-040,Votre reprogrammation est validée pour samedi matin.
+b11-001,"Bonjour, votre rendez-vous au service administratif est confirmé pour le 15 mai à 10h."
+b11-002,Votre rendez-vous est confirmé : jeudi 16 à 14h30. Merci de vous munir d'une pièce d'identité.
+b11-003,"Bonjour, votre rendez-vous en préfecture est confirmé pour le 22 mai à 9h."
+b11-004,Rendez-vous confirmé : mardi 14 à 11h. Merci de vous présenter 10 minutes avant.
+b11-005,"Bonjour, votre rendez-vous à l'office administratif est confirmé pour le 3 juin à 15h."
+b11-006,Votre rendez-vous est bien enregistré pour le 18 mai à 10h30.
+b11-007,"Bonjour, votre rendez-vous administratif est confirmé pour le 25 mai à 16h."
+b11-008,Rendez-vous confirmé : vendredi 12 à 9h30. Merci de votre ponctualité.
+b11-009,"Bonjour, votre rendez-vous en mairie est confirmé pour le 7 juin à 14h."
+b11-010,Votre rendez-vous est confirmé pour le 19 mai à 11h. Bonne journée.
+b11-011,"Bonjour, votre rendez-vous au service des impôts est confirmé pour le 28 mai à 10h."
+b11-012,Rendez-vous confirmé : lundi 13 à 15h30. Merci de vous munir d'une pièce d'identité.
+b11-013,"Bonjour, votre rendez-vous administratif est enregistré pour le 4 juin à 9h."
+b11-014,Votre rendez-vous est confirmé pour le 21 mai à 13h30.
+b11-015,"Bonjour, votre rendez-vous en préfecture est confirmé pour le 30 mai à 8h30."
+b11-016,Rendez-vous confirmé : mercredi 15 à 16h. Merci de votre ponctualité.
+b11-017,"Bonjour, votre rendez-vous au service administratif est confirmé pour le 10 juin à 10h."
+b11-018,Votre rendez-vous est bien enregistré pour le 23 mai à 14h.
+b11-019,"Bonjour, votre rendez-vous en mairie est confirmé pour le 5 juin à 11h."
+b11-020,Rendez-vous confirmé : jeudi 12 à 9h. Merci de vous présenter à l'accueil.
+b11-021,"Bonjour, votre rendez-vous administratif est confirmé pour le 26 mai à 15h."
+b11-022,Votre rendez-vous est confirmé pour le 2 juin à 10h30.
+b11-023,"Bonjour, votre rendez-vous en préfecture est confirmé pour le 17 mai à 13h."
+b11-024,Rendez-vous confirmé : mardi 20 à 8h30. Merci de votre ponctualité.
+b11-025,"Bonjour, votre rendez-vous au service des impôts est confirmé pour le 9 juin à 14h30."
+b11-026,Votre rendez-vous est bien enregistré pour le 24 mai à 16h.
+b11-027,"Bonjour, votre rendez-vous administratif est confirmé pour le 1er juin à 9h30."
+b11-028,Rendez-vous confirmé : vendredi 16 à 10h. Merci de vous munir d'une pièce d'identité.
+b11-029,"Bonjour, votre rendez-vous en mairie est confirmé pour le 8 juin à 15h."
+b11-030,Votre rendez-vous est confirmé pour le 27 mai à 11h30.
+b11-031,"Bonjour, votre rendez-vous en préfecture est confirmé pour le 6 juin à 8h."
+b11-032,Rendez-vous confirmé : lundi 19 à 14h. Merci de votre ponctualité.
+b11-033,"Bonjour, votre rendez-vous administratif est confirmé pour le 29 mai à 10h."
+b11-034,Votre rendez-vous est bien enregistré pour le 11 juin à 13h30.
+b11-035,"Bonjour, votre rendez-vous au service administratif est confirmé pour le 20 mai à 9h."
+b11-036,Rendez-vous confirmé : jeudi 22 à 15h30. Merci de vous présenter à l'accueil.
+b11-037,"Bonjour, votre rendez-vous en mairie est confirmé pour le 13 juin à 16h."
+b11-038,Votre rendez-vous est confirmé pour le 31 mai à 8h30.
+b11-039,"Bonjour, votre rendez-vous au service des impôts est confirmé pour le 12 juin à 10h."
+b11-040,Rendez-vous confirmé : mardi 26 à 11h. Merci de votre ponctualité.
+b12-001,"Bonjour, votre paiement de 24,90 € chez votre commerçant a bien été enregistré."
+b12-002,"Votre achat de 12,50 € a été débité de votre carte. Bonne journée."
+b12-003,"Paiement confirmé : 38,70 € chez votre commerçant habituel."
+b12-004,"Bonjour, votre paiement de 9,99 € par carte a bien été pris en compte."
+b12-005,"Votre achat de 56,30 € a été validé. Merci de votre confiance."
+b12-006,"Paiement de 15,00 € confirmé chez votre commerçant. Bonne journée."
+b12-007,"Bonjour, votre achat de 7,80 € a bien été débité."
+b12-008,"Votre paiement de 42,15 € par carte a été enregistré. Bonne journée."
+b12-009,"Achat confirmé : 19,90 € chez votre commerçant. Merci."
+b12-010,"Bonjour, votre paiement de 3,50 € a bien été validé."
+b12-011,"Votre achat de 68,00 € a été débité de votre carte."
+b12-012,"Paiement confirmé : 11,20 € chez votre commerçant habituel."
+b12-013,"Bonjour, votre paiement de 29,99 € a bien été enregistré."
+b12-014,"Votre achat de 5,60 € a été validé. Bonne journée."
+b12-015,"Paiement de 84,40 € confirmé. Merci de votre confiance."
+b12-016,"Bonjour, votre achat de 16,75 € a bien été débité."
+b12-017,"Votre paiement de 22,30 € par carte a été enregistré."
+b12-018,"Achat confirmé : 47,90 € chez votre commerçant. Bonne journée."
+b12-019,"Bonjour, votre paiement de 13,45 € a bien été validé."
+b12-020,"Votre achat de 91,00 € a été débité de votre carte."
+b12-021,"Paiement confirmé : 6,80 € chez votre commerçant habituel."
+b12-022,"Bonjour, votre paiement de 33,20 € a bien été enregistré."
+b12-023,"Votre achat de 18,99 € a été validé. Merci."
+b12-024,"Paiement de 52,10 € confirmé. Bonne journée."
+b12-025,"Bonjour, votre achat de 2,90 € a bien été débité."
+b12-026,"Votre paiement de 27,60 € par carte a été enregistré."
+b12-027,"Achat confirmé : 64,30 € chez votre commerçant. Merci de votre confiance."
+b12-028,"Bonjour, votre paiement de 8,40 € a bien été validé."
+b12-029,"Votre achat de 75,50 € a été débité de votre carte."
+b12-030,"Paiement confirmé : 14,10 € chez votre commerçant habituel."
+b12-031,"Bonjour, votre paiement de 39,80 € a bien été enregistré."
+b12-032,"Votre achat de 21,25 € a été validé. Bonne journée."
+b12-033,"Paiement de 4,70 € confirmé. Merci."
+b12-034,"Bonjour, votre achat de 58,60 € a bien été débité."
+b12-035,"Votre paiement de 31,40 € par carte a été enregistré."
+b12-036,"Achat confirmé : 10,90 € chez votre commerçant. Bonne journée."
+b12-037,"Bonjour, votre paiement de 49,99 € a bien été validé."
+b12-038,"Votre achat de 17,30 € a été débité de votre carte."
+b12-039,"Paiement confirmé : 26,70 € chez votre commerçant habituel."
+b12-040,"Paiement confirmé : 24,90 € chez Librairie Dupont le 12/03. Merci pour votre achat."
+b13-001,"Bonjour, voici le lien du document pour la réunion de demain : https://example-company[.]tld/t/123"
+b13-002,Le compte rendu de la réunion est disponible ici : https://example-company[.]tld/t/456
+b13-003,"Bonjour, peux-tu consulter le document partagé avant la réunion ? https://example-company[.]tld/t/789"
+b13-004,Voici le lien vers la présentation de demain : https://example-company[.]tld/t/101
+b13-005,"Bonjour, le document de travail est partagé ici : https://example-company[.]tld/t/112"
+b13-006,Le lien du dossier pour la réunion est disponible : https://example-company[.]tld/t/131
+b13-007,"Bonjour, peux-tu jeter un œil au document avant notre point ? https://example-company[.]tld/t/415"
+b13-008,Voici le lien du support pour la réunion : https://example-company[.]tld/t/161
+b13-009,"Bonjour, le document partagé est accessible ici : https://example-company[.]tld/t/718"
+b13-010,Le lien vers le document de la réunion est : https://example-company[.]tld/t/192
+b13-011,"Bonjour, peux-tu vérifier le document avant demain ? https://example-company[.]tld/t/021"
+b13-012,Voici le lien du document de travail : https://example-company[.]tld/t/223
+b13-013,"Bonjour, le support de présentation est ici : https://example-company[.]tld/t/425"
+b13-014,Le compte rendu est partagé ici : https://example-company[.]tld/t/627
+b13-015,"Bonjour, peux-tu consulter le document avant la réunion ? https://example-company[.]tld/t/829"
+b13-016,Voici le lien vers le dossier partagé : https://example-company[.]tld/t/030
+b13-017,"Bonjour, le document pour demain est disponible ici : https://example-company[.]tld/t/231"
+b13-018,Le lien du support de réunion est : https://example-company[.]tld/t/432
+b13-019,"Bonjour, peux-tu regarder le document avant notre point ? https://example-company[.]tld/t/633"
+b13-020,Voici le lien du compte rendu : https://example-company[.]tld/t/834
+b13-021,"Bonjour, le document partagé pour la réunion est ici : https://example-company[.]tld/t/035"
+b13-022,Le lien vers la présentation est : https://example-company[.]tld/t/236
+b13-023,"Bonjour, peux-tu consulter le dossier avant demain ? https://example-company[.]tld/t/437"
+b13-024,Voici le lien du document de travail pour la réunion : https://example-company[.]tld/t/638
+b13-025,"Bonjour, le support est disponible ici : https://example-company[.]tld/t/839"
+b13-026,Le lien du document partagé est : https://example-company[.]tld/t/040
+b13-027,"Bonjour, peux-tu vérifier le support avant la réunion ? https://example-company[.]tld/t/241"
+b13-028,Voici le lien vers le compte rendu : https://example-company[.]tld/t/442
+b13-029,"Bonjour, le dossier de réunion est partagé ici : https://example-company[.]tld/t/643"
+b13-030,Le lien du document pour demain est : https://example-company[.]tld/t/844
+b13-031,"Bonjour, peux-tu consulter la présentation avant notre point ? https://example-company[.]tld/t/045"
+b13-032,Voici le lien du document partagé : https://example-company[.]tld/t/246
+b13-033,"Bonjour, le support de la réunion est ici : https://example-company[.]tld/t/447"
+b13-034,Le lien vers le dossier de travail est : https://example-company[.]tld/t/648
+b13-035,"Bonjour, peux-tu regarder le document avant demain ? https://example-company[.]tld/t/849"
+b13-036,Voici le lien du compte rendu de réunion : https://example-company[.]tld/t/050
+b13-037,"Bonjour, le document partagé est disponible ici : https://example-company[.]tld/t/251"
+b13-038,Le lien de la présentation pour demain est : https://example-company[.]tld/t/452
+b13-039,"Bonjour, peux-tu vérifier le dossier avant notre point ? https://example-company[.]tld/t/653"
+b13-040,Voici le lien du support de travail : https://example-company[.]tld/t/854
+b14-001,"Bonjour, votre facture d'électricité a été émise et sera prélevée automatiquement. Aucune action nécessaire."
+b14-002,Votre facture d'eau du mois a été émise et sera prélevée. Rien à faire de votre côté.
+b14-003,"Bonjour, votre facture de gaz a été émise et sera prélevée automatiquement."
+b14-004,Votre facture d'électricité est disponible. Le prélèvement automatique aura lieu comme prévu.
+b14-005,"Bonjour, votre facture d'eau a été émise. Aucun paiement de votre part n'est nécessaire."
+b14-006,Votre facture d'énergie a été émise et sera prélevée. Aucune action requise.
+b14-007,"Bonjour, votre facture d'électricité a bien été émise. Le prélèvement est automatique."
+b14-008,Votre facture d'eau du trimestre a été émise et sera prélevée. Rien à faire.
+b14-009,"Bonjour, votre facture de gaz a été émise. Aucune action de votre part n'est nécessaire."
+b14-010,Votre facture d'électricité a été émise et sera prélevée automatiquement. Bonne journée.
+b14-011,"Bonjour, votre facture d'eau est disponible. Le prélèvement automatique est prévu."
+b14-012,Votre facture d'énergie a été émise. Aucun paiement n'est requis de votre côté.
+b14-013,"Bonjour, votre facture de gaz a été émise et sera prélevée comme d'habitude."
+b14-014,Votre facture d'électricité est disponible. Aucune action nécessaire.
+b14-015,"Bonjour, votre facture d'eau a été émise et sera prélevée automatiquement."
+b14-016,Votre facture d'énergie du mois a été émise. Rien à faire de votre côté.
+b14-017,"Bonjour, votre facture de gaz est disponible. Le prélèvement est automatique."
+b14-018,Votre facture d'électricité a été émise. Aucun paiement de votre part n'est nécessaire.
+b14-019,"Bonjour, votre facture d'eau a été émise et sera prélevée. Bonne journée."
+b14-020,Votre facture d'énergie a été émise. Aucune action requise de votre côté.
+b14-021,"Bonjour, votre facture d'électricité est disponible. Le prélèvement aura lieu comme prévu."
+b14-022,Votre facture de gaz a été émise et sera prélevée automatiquement.
+b14-023,"Bonjour, votre facture d'eau est disponible. Aucun paiement n'est nécessaire."
+b14-024,Votre facture d'énergie a été émise. Rien à faire de votre côté.
+b14-025,"Bonjour, votre facture d'électricité a été émise et sera prélevée. Bonne journée."
+b14-026,Votre facture de gaz est disponible. Aucune action de votre part n'est nécessaire.
+b14-027,"Bonjour, votre facture d'eau a été émise. Le prélèvement automatique est prévu."
+b14-028,Votre facture d'énergie du trimestre a été émise. Aucun paiement requis.
+b14-029,"Bonjour, votre facture d'électricité est disponible. Rien à faire de votre côté."
+b14-030,Votre facture de gaz a été émise et sera prélevée comme prévu.
+b14-031,"Bonjour, votre facture d'eau est disponible. Aucune action nécessaire."
+b14-032,Votre facture d'énergie a été émise et sera prélevée automatiquement.
+b14-033,"Bonjour, votre facture d'électricité a été émise. Aucun paiement de votre part n'est nécessaire."
+b14-034,Votre facture de gaz est disponible. Le prélèvement automatique aura lieu.
+b14-035,"Bonjour, votre facture d'eau a été émise. Rien à faire de votre côté."
+b14-036,Votre facture d'énergie a été émise. Aucune action requise.
+b14-037,"Bonjour, votre facture d'électricité est disponible. Le prélèvement est automatique."
+b14-038,Votre facture de gaz a été émise et sera prélevée. Bonne journée.
+b14-039,"Bonjour, votre facture d'eau a été émise. Aucun paiement nécessaire."
+b14-040,Votre facture d'énergie est disponible. Aucune action de votre part n'est requise.
+b15-001,"Bonjour, merci pour votre don du mois dernier. Votre soutien compte beaucoup pour nous."
+b15-002,Un grand merci pour votre générosité lors de notre dernière collecte.
+b15-003,"Bonjour, merci infiniment pour votre don. Il contribue directement à nos actions."
+b15-004,Merci pour votre soutien lors de notre campagne. Votre geste fait la différence.
+b15-005,"Bonjour, nous tenions à vous remercier chaleureusement pour votre don."
+b15-006,Un grand merci pour votre générosité. Votre soutien nous est précieux.
+b15-007,"Bonjour, merci pour votre don du mois dernier. Nous vous en sommes très reconnaissants."
+b15-008,Merci pour votre soutien fidèle. Votre geste aide nos actions au quotidien.
+b15-009,"Bonjour, merci pour votre générosité lors de notre collecte de printemps."
+b15-010,Un grand merci pour votre don. Votre soutien compte énormément.
+b15-011,"Bonjour, nous vous remercions chaleureusement pour votre générosité."
+b15-012,Merci pour votre don du mois dernier. Votre soutien nous aide à agir.
+b15-013,"Bonjour, merci infiniment pour votre soutien lors de notre campagne."
+b15-014,Un grand merci pour votre générosité. Votre geste fait la différence.
+b15-015,"Bonjour, merci pour votre don. Nous vous en sommes très reconnaissants."
+b15-016,Merci pour votre soutien. Votre générosité nous est précieuse.
+b15-017,"Bonjour, nous tenions à vous remercier pour votre don du mois dernier."
+b15-018,Un grand merci pour votre soutien fidèle. Votre geste compte.
+b15-019,"Bonjour, merci chaleureusement pour votre générosité lors de notre collecte."
+b15-020,Merci pour votre don. Votre soutien contribue à nos actions.
+b15-021,"Bonjour, nous vous remercions pour votre générosité. Votre soutien est précieux."
+b15-022,Un grand merci pour votre don du mois dernier. Nous vous en sommes reconnaissants.
+b15-023,"Bonjour, merci pour votre soutien lors de notre campagne annuelle."
+b15-024,Merci infiniment pour votre générosité. Votre geste fait la différence.
+b15-025,"Bonjour, nous tenions à vous remercier chaleureusement pour votre soutien."
+b15-026,Un grand merci pour votre don. Votre générosité nous aide au quotidien.
+b15-027,"Bonjour, merci pour votre soutien fidèle. Votre geste est précieux."
+b15-028,Merci pour votre générosité lors de notre collecte. Votre soutien compte.
+b15-029,"Bonjour, nous vous remercions pour votre don du mois dernier."
+b15-030,Un grand merci pour votre soutien. Votre générosité fait la différence.
+b15-031,"Bonjour, merci chaleureusement pour votre don. Nous vous en sommes reconnaissants."
+b15-032,Merci pour votre soutien lors de notre campagne. Votre geste nous est précieux.
+b15-033,"Bonjour, nous tenions à vous remercier pour votre générosité."
+b15-034,Un grand merci pour votre don. Votre soutien compte énormément pour nous.
+b15-035,"Bonjour, merci pour votre soutien fidèle lors de notre collecte."
+b15-036,Merci infiniment pour votre générosité. Votre geste aide nos actions.
+b15-037,"Bonjour, nous vous remercions chaleureusement pour votre don."
+b15-038,Un grand merci pour votre soutien. Votre générosité nous est précieuse.
+b15-039,"Bonjour, merci pour votre don du mois dernier. Votre geste fait la différence."
+b15-040,Merci pour votre générosité. Votre soutien contribue directement à nos actions.
+b16-001,"Bonjour, nous avons le plaisir de vous inviter à un entretien le 20 mai à 14h."
+b16-002,Votre candidature a retenu notre attention. Un entretien est proposé le 22 mai à 10h.
+b16-003,"Bonjour, nous souhaitons vous rencontrer pour un entretien le 18 mai à 11h."
+b16-004,Votre profil nous intéresse. Un entretien est prévu le 25 mai à 15h30.
+b16-005,"Bonjour, nous vous invitons à un entretien le 21 mai à 9h30."
+b16-006,Votre candidature a retenu notre attention. Entretien proposé le 23 mai à 14h.
+b16-007,"Bonjour, un entretien est prévu le 19 mai à 10h. Merci de confirmer votre présence."
+b16-008,Nous souhaitons vous rencontrer. Entretien proposé le 26 mai à 11h.
+b16-009,"Bonjour, votre candidature nous intéresse. Entretien le 24 mai à 16h."
+b16-010,Votre profil a retenu notre attention. Un entretien est proposé le 27 mai à 9h.
+b16-011,"Bonjour, nous vous invitons à un entretien le 28 mai à 13h30."
+b16-012,Votre candidature a retenu notre attention. Entretien proposé le 29 mai à 10h30.
+b16-013,"Bonjour, un entretien est prévu le 30 mai à 15h. Merci de confirmer."
+b16-014,Nous souhaitons vous rencontrer. Entretien proposé le 2 juin à 14h.
+b16-015,"Bonjour, votre candidature nous intéresse. Entretien le 3 juin à 11h."
+b16-016,Votre profil a retenu notre attention. Un entretien est proposé le 4 juin à 9h30.
+b16-017,"Bonjour, nous vous invitons à un entretien le 5 juin à 16h."
+b16-018,Votre candidature a retenu notre attention. Entretien proposé le 6 juin à 10h.
+b16-019,"Bonjour, un entretien est prévu le 9 juin à 14h30. Merci de confirmer."
+b16-020,Nous souhaitons vous rencontrer. Entretien proposé le 10 juin à 11h.
+b16-021,"Bonjour, votre candidature nous intéresse. Entretien le 11 juin à 15h."
+b16-022,Votre profil a retenu notre attention. Un entretien est proposé le 12 juin à 9h.
+b16-023,"Bonjour, nous vous invitons à un entretien le 13 juin à 13h30."
+b16-024,Votre candidature a retenu notre attention. Entretien proposé le 16 juin à 10h30.
+b16-025,"Bonjour, un entretien est prévu le 17 juin à 15h. Merci de confirmer."
+b16-026,Nous souhaitons vous rencontrer. Entretien proposé le 18 juin à 14h.
+b16-027,"Bonjour, votre candidature nous intéresse. Entretien le 19 juin à 11h."
+b16-028,Votre profil a retenu notre attention. Un entretien est proposé le 20 juin à 9h30.
+b16-029,"Bonjour, nous vous invitons à un entretien le 23 juin à 16h."
+b16-030,Votre candidature a retenu notre attention. Entretien proposé le 24 juin à 10h.
+b16-031,"Bonjour, un entretien est prévu le 25 juin à 14h30. Merci de confirmer."
+b16-032,Nous souhaitons vous rencontrer. Entretien proposé le 26 juin à 11h.
+b16-033,"Bonjour, votre candidature nous intéresse. Entretien le 27 juin à 15h."
+b16-034,Votre profil a retenu notre attention. Un entretien est proposé le 30 juin à 9h.
+b16-035,"Bonjour, nous vous invitons à un entretien le 1er juillet à 13h30."
+b16-036,Votre candidature a retenu notre attention. Entretien proposé le 2 juillet à 10h30.
+b16-037,"Bonjour, un entretien est prévu le 3 juillet à 15h. Merci de confirmer."
+b16-038,Nous souhaitons vous rencontrer. Entretien proposé le 4 juillet à 14h.
+b16-039,"Bonjour, votre candidature nous intéresse. Entretien le 7 juillet à 11h."
+b16-040,Votre profil a retenu notre attention. Un entretien est proposé le 8 juillet à 9h30.
+b17-001,"Bonjour, une connexion depuis un nouvel appareil a été détectée. Si c'était vous, ignorez ce message."
+b17-002,"Nouvelle connexion détectée sur votre compte. Si vous êtes à l'origine de cette connexion, aucune action n'est nécessaire."
+b17-003,"Bonjour, une connexion depuis un nouvel appareil vient d'être enregistrée. Ignorez ce message si c'était vous."
+b17-004,"Une nouvelle connexion a été détectée. Si c'était vous, aucune action n'est requise."
+b17-005,"Bonjour, connexion depuis un appareil inconnu détectée. Si c'était vous, ignorez ce message."
+b17-006,"Nouvelle connexion enregistrée sur votre compte. Si vous êtes à l'origine, ignorez ce message."
+b17-007,"Bonjour, une connexion depuis un nouvel appareil a eu lieu. Ignorez ce message si c'était vous."
+b17-008,"Connexion détectée depuis un nouvel appareil. Si c'était vous, aucune action nécessaire."
+b17-009,"Bonjour, une nouvelle connexion vient d'être enregistrée. Si c'était vous, ignorez ce message."
+b17-010,"Une connexion depuis un appareil inconnu a été détectée. Si c'était vous, ignorez ce message."
+b17-011,"Bonjour, connexion depuis un nouvel appareil. Si vous êtes à l'origine, ignorez ce message."
+b17-012,Nouvelle connexion détectée sur votre compte. Aucune action si c'était vous.
+b17-013,"Bonjour, une connexion depuis un nouvel appareil a été enregistrée. Ignorez ce message si c'était vous."
+b17-014,"Une nouvelle connexion a été détectée. Si c'était vous, ignorez ce message."
+b17-015,"Bonjour, connexion depuis un nouvel appareil. Si c'était vous, aucune action nécessaire."
+b17-016,"Nouvelle connexion enregistrée. Si vous êtes à l'origine, ignorez ce message."
+b17-017,"Bonjour, une connexion depuis un appareil inconnu a eu lieu. Ignorez ce message si c'était vous."
+b17-018,"Connexion détectée depuis un nouvel appareil. Si c'était vous, ignorez ce message."
+b17-019,"Bonjour, une nouvelle connexion vient d'être enregistrée. Aucune action si c'était vous."
+b17-020,Une connexion depuis un nouvel appareil a été détectée. Ignorez ce message si c'était vous.
+b17-021,"Bonjour, connexion depuis un appareil inconnu. Si c'était vous, ignorez ce message."
+b17-022,"Nouvelle connexion détectée. Si vous êtes à l'origine, aucune action nécessaire."
+b17-023,"Connexion depuis un nouvel appareil détectée. Si c'était vous, ignorez ce message."
+b17-024,"Bonjour, une nouvelle connexion a eu lieu. Si c'était vous, aucune action requise."
+b17-025,Nouvelle connexion enregistrée sur votre compte. Ignorez ce message si c'était vous.
+b17-026,Une connexion depuis un nouvel appareil a été détectée. Aucune action si c'était vous.
+b17-027,"Bonjour, une nouvelle connexion vient d'être enregistrée. Ignorez ce message si c'était vous."
+b17-028,"Connexion détectée depuis un nouvel appareil. Si vous êtes à l'origine, ignorez ce message."
+b17-029,"Bonjour, une connexion depuis un nouvel appareil a eu lieu. Si c'était vous, ignorez ce message."
+b17-030,"Nouvelle connexion détectée sur votre compte. Si c'était vous, ignorez ce message."
+b17-031,"Bonjour, connexion depuis un appareil inconnu enregistrée. Aucune action si c'était vous."
+b17-032,Une nouvelle connexion a été détectée. Ignorez ce message si c'était vous.
+b17-033,"Bonjour, une connexion depuis un nouvel appareil est enregistrée. Si c'était vous, ignorez ce message."
+b17-034,"Connexion depuis un appareil inconnu détectée. Si c'était vous, aucune action nécessaire."
+b17-035,"Bonjour, une nouvelle connexion a eu lieu sur votre compte. Ignorez ce message si c'était vous."
+b17-036,"Bonjour, connexion détectée depuis un nouvel appareil. Si c'était vous, ignorez ce message."
+b17-037,Une connexion depuis un nouvel appareil a été enregistrée. Aucune action si c'était vous.
+b18-001,"Coucou, on se retrouve samedi à 19h chez moi ? Dis-moi si ça te va."
+b18-002,"Salut, tu peux passer prendre le pain en rentrant ? Merci !"
+b18-003,"Coucou, n'oublie pas le rendez-vous chez le dentiste demain à 15h."
+b18-004,"Salut, on part toujours à la mer le week-end prochain ?"
+b18-005,"Coucou, je t'ai laissé un message sur le répondeur. Rappelle-moi quand tu peux."
+b18-006,"Salut, on se retrouve au parc demain à 10h avec les enfants ?"
+b18-007,"Coucou, tu peux me rappeler quand tu as un moment ?"
+b18-008,"Salut, je passe te voir ce soir vers 18h. Ça te va ?"
+b18-009,"Coucou, n'oublie pas d'acheter du lait en rentrant."
+b18-010,"Salut, on dîne ensemble vendredi ? Dis-moi ce qui te ferait plaisir."
+b18-011,"Coucou, je t'attends devant la gare à 17h30."
+b18-012,"Salut, tu peux me confirmer l'heure du train de demain ?"
+b18-013,"Coucou, je suis bien rentré, merci pour ce bon week-end !"
+b18-014,"Salut, on se retrouve à la salle de sport ce soir à 18h ?"
+b18-015,"Coucou, tu peux passer chez la boulangerie avant de rentrer ?"
+b18-016,"Salut, n'oublie pas ton rendez-vous demain à 9h."
+b18-017,"Coucou, on se retrouve chez mamie dimanche midi ?"
+b18-018,"Salut, je t'appelle ce soir vers 20h. Bisous."
+b18-019,"Coucou, tu peux prendre les billets pour le ciné samedi ?"
+b18-020,"Salut, on se retrouve à la piscine demain à 9h ?"
+b18-021,"Coucou, n'oublie pas d'appeler le plombier demain matin."
+b18-022,"Salut, je passe chez toi vers 17h. À tout à l'heure !"
+b18-023,"Coucou, tu peux me confirmer pour le déjeuner de dimanche ?"
+b18-024,"Salut, on se retrouve devant le cinéma à 19h30."
+b18-025,"Coucou, je t'ai envoyé les photos de l'anniversaire. Bisous."
+b18-026,"Salut, tu peux arroser les plantes pendant mon absence ? Merci."
+b18-027,"Coucou, n'oublie pas ton rendez-vous chez le coiffeur samedi."
+b18-028,"Salut, on fait une sortie à la mer dimanche ? Dis-moi."
+b18-029,"Coucou, tu peux me prêter ton livre ? Je te le rends lundi."
+b18-030,"Salut, je t'attends devant la boulangerie à 8h30."
+b18-031,"Coucou, n'oublie pas l'anniversaire de papa vendredi."
+b18-032,"Salut, on se retrouve chez nous à 20h pour le dîner ?"
+b18-033,"Coucou, tu peux confirmer pour le week-end du 15 ? Bisous."
+b18-034,"Salut, je passe prendre le colis chez toi ce soir."
+b18-035,"Coucou, n'oublie pas le rendez-vous à l'école demain à 17h."
+b18-036,"Salut, on se retrouve au marché samedi matin ?"
+b18-037,"Coucou, tu peux me rappeler pour le déjeuner de dimanche ?"
+b18-038,"Salut, je t'attends à la sortie du travail à 18h."
+b18-039,"Coucou, n'oublie pas de prendre les clés chez maman. Bisous."
+b18-040,"Salut, on se retrouve chez Léa samedi soir ?"
