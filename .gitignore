@@ -26,3 +26,4 @@ __pycache__/
 !results/numbers_v3.txt
 !results/a4_a7_a9_summary.txt
 !results/a4_human_linkrates.csv
+!results/resource_stats.csv

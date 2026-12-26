@@ -23,6 +23,8 @@ A lightweight CPU detector is trained on one domain and tested on another. A dom
 | `revision/rerun_fixed.py` | v1 (CSNT) corrected experiment |
 | `revision/rerun_v2.py`, `rerun_v2_ext.py` | v2 main grid and extensions (Rep B, PCA-CORAL, importance weighting, few-shot, multi-source) |
 | `revision/checks_a1_a2.py`, `analysis_a5_a10.py`, `a4_linkrates.py`, `a6_a8.py`, `a7.py`, `a9.py` | Review analyses A1–A10 |
+| `revision/resource_stats.py` | Per-file quality report (duplicates, link rate, length, sentence reuse) → `results/resource_stats.csv` |
+| `revision/scenario_split.py`, `scenario_split_ci.py` | Scenario-disjoint target splits, and removal of punctuation left by deleted links |
 | `revision/make_figs*.py`, `numbers_v3.py`, `summarize_a4_a7_a9.py` | Figures and every number quoted in the papers |
 | `revision/*.sh` | The run queues actually used |
 | `results/revision/` | v1 results |
@@ -51,6 +53,12 @@ python3 revision/rerun_v2_ext.py --nolinks    # Rep B and extended methods (set 
 python3 revision/checks_a1_a2.py --nolinks
 python3 revision/analysis_a5_a10.py results/v2_nolinks
 python3 revision/make_figs_v2.py && python3 revision/make_figs_v3.py
+python3 revision/resource_stats.py
+python3 revision/scenario_split.py            # random vs scenario-disjoint target splits
+python3 revision/scenario_split.py --clean --repA
+python3 revision/scenario_split.py --clean --repB
+python3 revision/scenario_split.py --clean --humanlegit --repA
+python3 revision/scenario_split_ci.py         # confidence intervals for the four runs above
 ```
 Other protocols use the flags `--truncate`, `--lenmatch`, `--linkmatch`, `--humanlegit` (see each script's docstring and `revision/*.sh`). v1: `python3 revision/rerun_fixed.py && python3 revision/make_figs.py`. Full runs take about 1–3 h each on an 8-core Apple M3.
 
@@ -59,6 +67,11 @@ Other protocols use the flags `--truncate`, `--lenmatch`, `--linkmatch`, `--huma
 - Legitimate messages belong to exactly one domain.
 - The source side uses scenarios s01–s09 and topics b01–b09; the target side uses s10–s18 and b10–b18.
 - The target is split 50/50 into an unlabelled pool (used for adaptation) and a held-out test half (used for every score). The seeds control this split.
+
+**Known limits of these controls**
+- The random 50/50 target split shares scenarios between the pool and the test half. With 100 labelled target messages, the multilingual encoder scores 0.89 MCC on transfers into generated domains under the random split, but 0.57 when pool and test scenarios are disjoint. Prefer the scenario-disjoint split when target labels are used.
+- The GPT-5.5 and Opus 4.8 phishing files reuse many sentences (57–90% of sentence occurrences; see `results/resource_stats.csv`).
+- Deleting links leaves a trailing colon in 73% of generated phishing SMS, against 3% of legitimate SMS. Use `--clean` to remove it; the effect on naive transfer is small.
 
 ## Licence
 - **Code:** MIT (`LICENSE`).
