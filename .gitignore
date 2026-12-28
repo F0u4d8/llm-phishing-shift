@@ -27,3 +27,8 @@ __pycache__/
 !results/a4_a7_a9_summary.txt
 !results/a4_human_linkrates.csv
 !results/resource_stats.csv
+!results/scenario_cv_stats.csv
+!results/strong/
+!results/strong/strong_2x2.csv
+!results/strong/strong_cv.csv
+!results/strong/strong_cv_stats.csv
